@@ -92,6 +92,7 @@
 - No time limit (can revive someone who died years ago)
 
 **Limitations:**
+- **Does not need the body** (author, 2026-11-29): Gallan comes back although his body fell to the sea floor; Diominiciel and Perlereina come back although they turned to dust
 - **Maximum 2 uses per user**
 - **After 2 resurrections (originals - Kami, Jashin):** the USER dies and his body disappears
   - Hide told Kami exactly this, and it is TRUE (corrected 2026-10-06; previously recorded as a lie)
@@ -255,6 +256,7 @@ Their power **fragments into 3 parts:**
    - Key to power inheritance
 
 **IMPORTANT:**
+- **Reincarnation is not immediate** (author, 2026-11-29). Kami died 18 years before Arc 1; the beam that brings Arjan and Lopney falls 15 years before Arc 1. The delay needs no explanation on page
 - After **2 resurrections**, power is permanently destroyed
   - No reincarnation possible
   - Power ceases to exist entirely
