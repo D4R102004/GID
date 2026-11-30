@@ -97,6 +97,23 @@ Each arc opens with a short flashback on its **arc boss** and has an **event fro
 
 **Arc bosses:** 1 Yurisha · 2 Light · 3 Mauricio · 4 Marjenis · 5 Perlereina · 6 Jashin (arc boss ≠ final villain of the arc: e.g. Angel is the Arc 4 twist villain)
 
+**Format markers (2026-11-29):**
+- **Arc title page at the threshold**, the moment the characters cross into a new world: Arc 1 when Gallan finds the twins (end of Prologue) · Arc 2 when they enter Free · Arc 3 when they sail on Yurisha's ship · Arc 4 on arrival in Vista Alegre · Arc 5 when they set out to assault Pristania HQ · Arc 6 when peace is achieved. Sequence: threshold image → title page → boss flashback → present
+- **Boss flashbacks in black margins** (darkness); **interludes in white**
+- **When the boss falls, everything turns white** and the interlude begins (the interlude marks the end of the boss, not of the arc; the next title page marks the end of the arc). Rhymes with the Prologue's white beam. **Reserve the fade to white for this:** change the "cut to white" ending of Lyzander's Arc 2 flashback (the attack 5 years ago)
+
+**Arc openings decided (2026-11-29):**
+- **Arc 5:** the duel of Kami and Meiji, **from Perlereina's point of view** (17, in the stands). Beats: pride while Kami dominates → Meiji transforms (she doesn't understand it) → Kami loses his composure and fights savagely → the final blow → **her face of terror**. Cut. This is the **first full showing of the duel**. Before it, the duel is talked about but not shown; optional seeds: Kamino's legend that "Meiji became a demon to win" (Arc 3), the stadium marks when Yonoa teaches Lyzander to fly (Arc 4), Megami's "I saw him die" (end of Arc 4). Arc 5 itself starts on the day of the assault on Pristania HQ
+- **Arc 6:** Jashin's **years in the dark** inside the seal: waking at Kami's death, his 40% lodged in Hirohiko, seeing the world through Gyrus's eyes without acting, sensing Lopney, killing Hide through Hirohiko, and Megami's voice at the end of Arc 4 (*she's alive*). Sets up the villain
+
+**Interludes (Zenshin, Megami and Jashin) — now SIX (2026-11-29; was five, none after Jashin):**
+1. Creation of the three (after Yurisha)
+2. Their relationship (after Light)
+3. The three cities test (after Mauricio)
+4. The destruction of the facility; Zenshin names himself Kami (after Marjenis)
+5. **The confession, the grave and the facility** (after Paladio/Perlereina). At the **end of Arc 4** Megami tells Free the confession **in one or two lines only** ("Kami confessed what he did to his brother, and I left"); she does **not** say where Jashin's body is. The interlude **shows the full scene**: "If I'm to clean the world, I must clean myself first", Megami tries to kill him, Kami doesn't defend himself, **2-year-old Perlereina walks in** (right after the reader has seen her die) → she digs up Jashin, alive and comatose, and **hugs him** → Kami arrives ("It's my responsibility") and takes the body (last time the three are together) → alone in the facility ruins she finds an intact chamber with a **baby in stasis, monitor M-150** (pays off the Arc 3 monitors) → she changes her face for good and **names herself Rajin (雷神)**, mirroring Interlude 4's "Zenshin names himself Kami". **Condition:** in her end-of-Arc 4 account Megami **omits the grave and where she found Meiji** (she may say she adopted him, not that he came from the Ryakujin ruins)
+6. **Kami alone with the sealed Jashin** (after Jashin), the night before the duel: *"¿Quieres saber cuál es mi verdadero deseo?"* (silent panel: Jashin still, no answer) *"Que los tres estemos juntos. Para siempre."* Jashin, sealed and unconscious, **never hears it**. Rhymes with the Inverse World ("your heart wants something else") and with Jashin granting Gyrus his siblings. Bookends Interlude 1
+
 ## ARC TITLES (Plot details in individual character arcs and 03_Story/Arc_Summaries)
 
 **Arc 1:** A Wondrous Island
