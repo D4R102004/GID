@@ -83,14 +83,17 @@ AGE_ARC_1: 40s (about Terror's age)
 - She used her abilities to survive
 - The **Vista Alegre police** found out and **confiscated her clinic** (consistent with Marjenis' police and their hatred of nouryokusha; BELLSAW_JAMES_WHANNELL_CHARACTER_PROFILE.md)
 
+### **Uragaeshi (before Free)**
+- Met him **in Vista Alegre, before Free existed** (author, 2026-12-21). Their love story began because **he became interested in her power** (he has no Nouryoku): **a working relationship that escalated**
+- **Policia** was born before Free was founded; they **joined Free together**
+
 ### **Joining Free**
-- Joined hoping to **earn a place to live** and to **bring about change**; she did not see Kami as viable either
+- Joined with Uragaeshi, hoping to **earn a place to live** and to **bring about change**; she did not see Kami as viable either
 - One of the very first members. **Terror, Elysia and Uragaeshi became the first Free Elite (三傑)**; Tairin was Head of Security
 
-### **Uragaeshi**
-- Met him **inside Free**. Their love story began because **he became interested in her power** (he has no Nouryoku)
-- They bonded genuinely as part of the Elite: **a working relationship that escalated**
-- Daughters: Policia, then Suilan
+### **Uragaeshi in Free**
+- They bonded with Tairin and Terror inside Free: **two couples who arrived together and became one group** (the Elite under Tairin)
+- Daughters: Policia (born before Free), then Suilan (born in Free)
 
 ### **The 3-Year War and Uragaeshi's "Death"**
 - Uragaeshi was captured by Pristania and presumed dead ("the Martyr of Free"); Suilan was a baby

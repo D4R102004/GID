@@ -252,7 +252,7 @@ All dates are calculated from these reference points.
 
 ### **War Begins**
 - Pristania (led by Kamigami) seeks vengeance
-- Free (led by Meiji, ages 17-20) fights for survival and ideology
+- Free (led by Meiji, ages 16-19) fights for survival and ideology
 - Brutal conflict, heavy casualties both sides
 
 ### **Key Participants**

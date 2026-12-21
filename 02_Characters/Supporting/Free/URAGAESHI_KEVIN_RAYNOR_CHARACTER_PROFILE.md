@@ -85,12 +85,13 @@ AGE_ARC_1: late 40s (a bit older than Terror and Elysia)
 ### **Intelligence**
 - Joined an **intelligence agency**, wanting to become a secret agent
 - Got in, but realized it was not what he wanted: **he wanted liberty**
-- **Joined Free** for that reason
+- Met **Elysia** in **Vista Alegre**, before Free existed: he became interested in her power; a working relationship that escalated (author, 2026-12-21)
+- **Joined Free with her**, for that reason
 
 ### **Free and Elysia**
 - One of the very first members. **Terror, Elysia and Uragaeshi became the first Free Elite (三傑)**; Tairin was Head of Security
 - **The Elite's spy**: espionage and covert operations
-- Met **Elysia** in Free. He became interested in her power; a working relationship that escalated
+- Already a couple when they joined; the friendship with Tairin and Terror was born inside Free (founding years, the 3-Year War)
 - Daughters: Policia, then Suilan
 
 ### **Capture and Experimentation (3-Year War)**

@@ -11,7 +11,7 @@ AGE_ARC_1: ~34
 
 ## **BASIC INFO**
 
-**Full Name:** Meiji (芽生二 - "Second Sprout")
+**Full Name:** Meiji Sugimori (芽生二 - "Second Sprout"); surname from Kensuke Sugimori, who raised him. Lyzander carries it from him
 **Nickname:** Psycho (最高 - "Supreme")
 **Age:** ~34 years old (Arc 1 start)
 **Status:** Founder and leader of Free, Kami's killer, Ryakujin weapon (unaware)
@@ -48,7 +48,7 @@ AGE_ARC_1: ~34
 - Became a "god-killer" overnight
 - Immediate emotional aftermath: shock, horror, emptiness
 
-**Age 17-20:** The 3-Year War (Pristania vs. Free)
+**Age 16-19:** The 3-Year War (Pristania vs. Free)
 - Reluctant leader watching colleagues die
 - Witnessed brutal atrocities on both sides
 - Grew increasingly anguished and isolated
@@ -58,7 +58,7 @@ AGE_ARC_1: ~34
 - Influenced by Rajin's grief and his own exhaustion
 - Sees it as necessary, not defeat
 
-**Age 20-34:** 15 years of cold war peace
+**Age 19-34:** 15 years of cold war peace
 - Became increasingly reclusive and hermit-like
 - Found some happiness (boyfriend, adopted son, friends)
 - Secluded from best friend for 15 years (story-relevant)
@@ -450,10 +450,10 @@ AGE_ARC_1: ~34
 
 ### **His Adopted Son:**
 
-**Identity:** One of the 5 main characters (to be profiled later)
+**Identity:** Lyzander Sugimori (LYZANDER_SUGIMORI_CHARACTER_PROFILE.md)
 
 **Background:**
-- **War victim** - adopted after the 3-Year War
+- **War victim** - found as a baby during the 3-Year War, in a town razed by a Free-Pristania battle (Lyzander profile)
 - Represents Meiji's attempt to do good after causing so much death
 - Parental relationship (not just symbolic)
 
@@ -608,7 +608,7 @@ AGE_ARC_1: ~34
 
 ### **His Role:**
 
-**As Leader (Age 17-20):**
+**As Leader (Age 16-19):**
 - **Reluctant participant** - didn't want war
 - **Witnessed colleagues die** - people he cared about
 - **Commanded forces** - many died under his orders

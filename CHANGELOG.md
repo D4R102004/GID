@@ -1,5 +1,16 @@
 # GID LORE CHANGELOG
 
+## 2026-12-21 (Free founding timeline)
+**Files changed:** URAGAESHI, ELYSIA, MEIJI, LYZANDER profiles, Timeline.md
+
+**Decisions (author):**
+- FIXED: Policia (21) was born before Free was founded (~19 years before Arc 1), but Elysia and Uragaeshi "met inside Free". Now **they met in Vista Alegre before Free existed** (he became interested in her power; a working relationship that escalated) and **joined Free together**. Policia born before Free, Suilan inside it
+- The original Elite stays old friends: **two couples who arrived at the founding** (Tairin–Terror, Elysia–Uragaeshi); the friendship of the four was born inside Free and the 3-Year War. Both couples break because of Pristania and reunite at the end (Arc 4 / Arc 5)
+- CORRECTED: Meiji's war ages 17-20 → **16-19** (Kami dies when he is 16; treaty at 19); peace 19-34 (Meiji profile, Timeline)
+- CHANGED: why Meiji adopts Lyzander. Removed "wanted a son / knew a biological child would be difficult (being gay)" (an adult's reasoning; Meiji was ~16). Now: he found him in the rubble and couldn't leave him there (Lyzander profile)
+- ADDED: Meiji's full name is **Meiji Sugimori** (from Kensuke, who raised him); Lyzander carries it from him
+- CORRECTED: Meiji's profile said Lyzander was adopted "after the 3-Year War"; Lyzander's profile has him found as a baby during it. Now "during"; adopted son named
+
 ## 2026-10-13 (Aoi profile)
 **Files changed:** AOI_MIZUKI_KONDO_CHARACTER_PROFILE.md (new, 02_Characters/Supporting/Vista_alegre/), Factions.md, SHIGO, PERLEREINA, GALLAN, HIROHIKO, GORO profiles, GID_QUICK_REF_FINAL.md
 
