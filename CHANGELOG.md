@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-21 (Meiji's contingency rule)
+**Files changed:** MEIJI profile, Power_System.md, GID_MASTER_LORE.md
+
+- CLARIFIED (author): the contingency reacts only to an **awake** god-tier power. Kami's power is **dormant** in Arjan and Lopney until Arc 5, so meeting Meiji in Arc 2 triggers nothing. Removed "will activate when they meet / 'Why is this happening again?'"
+
 ## 2026-12-21 (Free founding timeline)
 **Files changed:** URAGAESHI, ELYSIA, MEIJI, LYZANDER profiles, Timeline.md
 

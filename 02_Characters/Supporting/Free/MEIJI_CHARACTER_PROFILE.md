@@ -267,7 +267,7 @@ AGE_ARC_1: ~34
 
 **Activation Trigger:**
 - Detects Kami's or Jashin's power signature
-- **Will activate against Arjan/Lopney** (they carry Kami's fragments)
+- **Reacts to Arjan/Lopney** (they carry Kami's fragments) **only when Kami's power is AWAKE in them** (Arc 5). Dormant in Arcs 1-4, so meeting them in Arc 2 triggers nothing (author, 2026-12-21)
 - **Will activate against Perlereina** (if she absorbs Kami's 40%)
 
 **Transformation:**
@@ -750,7 +750,7 @@ AGE_ARC_1: ~34
 - His entire existence was designed to kill Kami
 - His ideology, while genuine to him, was cultivated
 - He's fighting for free will while being the ultimate puppet
-- Meeting Arjan/Lopney will trigger his contingency (foreshadowing)
+- Arjan/Lopney carry Kami's power: once it awakens (Arc 5), his contingency can react to them
 - His mother is Kami's widow (the irony is devastating)
 
 ---
@@ -830,10 +830,8 @@ AGE_ARC_1: ~34
 
 ### **His Relationship to Arjan/Lopney:**
 
-**When They Meet:**
-- **His contingency will activate** (they carry Kami's power)
-- **Foreshadowing:** Reveals their true nature
-- **Meiji's confusion:** "Why is this happening again?"
+**When They Meet (Arc 2):**
+- **Nothing happens:** Kami's power is dormant in them, and the contingency only reacts to an awake god-tier power (author, 2026-12-21)
 - **Audience knows:** They're Kami's reincarnations
 
 **His Reaction:**
