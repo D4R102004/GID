@@ -258,6 +258,7 @@ Pristania strikes while Free is weakest. Its **teleporter detector** (a large de
 - **Gyrus** reaches the camp: something told him they'd be there.
 - **The conquest (the next day):** with much of the city in ruins and no police, **Pristania takes Vista Alegre with the fanatics of Kamino**. The people of Vista Alegre (Kouji, Iris, Lukas, Derek) will take a role in freeing their city later.
 - **Planning the assault on Pristania HQ:** the rescue of Meiji and everything they know. **Uragaeshi doesn't know where HQ is**; **Mei reveals herself** and explains everything; **Gyrus recovers his memories** (the day before the assault). **Arc 5 begins when they set out.**
+- **Pristania's war council (the antechamber of Arc 5)** (author, 2026-12-23). Mirror of Free's planning: Pristania takes stock of the operation. **Gains:** Vista Alegre conquered with Kamino's fanatics; the police destroyed. **Losses:** Shigo (killed by Cristopher), Bellsaw, Angel, Air; **Claudia** in a coma. **Cristopher's death** is told here (the bomb trap in front of Meiji). Free's forces are assessed. **Diominiciel learns that Perlereina had Angel lure Gabriella and Lyzander into the trap**, against his ceasefire: the first crack between the siblings before Arc 5. *(Exact placement relative to Free's planning: open.)*
 
 ---
 

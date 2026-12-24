@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Angel; Pristania's war council)
+**Files changed:** ANGEL, DIOMINICIEL profiles, ARC_4_SUMMARY, ARC_5_SUMMARY
+
+- ANGEL: personality written as a synthesis of facts already in the file (chosen by Kami, his lover and successor; a devotee of a person, not an ideology; contempt for humankind under the smile). **Hates Meiji for taking the love of his life** (author)
+- NEW BEAT (author): **Pristania's war council**, the antechamber of Arc 5, mirroring Free's planning: gains (Vista Alegre), losses (Shigo, Bellsaw, Angel, Air; Claudia in a coma), **Cristopher's death told here**, Free's forces assessed. **Diominiciel learns Perlereina ordered Angel's trap**, against his ceasefire. Placement relative to Free's planning: open
+
 ## 2026-12-23 (Claudia gaps)
 **Files changed:** CLAUDIA, LYZANDER profiles, ARC_5_SUMMARY
 

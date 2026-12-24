@@ -106,7 +106,12 @@ AGE_ARC_1: 43
 - **Contempt for humankind** beneath the friendly surface: he speaks of the human race as **disgusting** (author, from his speech)
 - **Never lost his glamour**, even after losing his money (author)
 
-[TBD: temperament, ideology (fanatic like Bellsaw? something else?), what he wants, how he treats people who have nothing to give him]
+**Who he is (synthesis of the facts above, 2026-12-23):**
+- **A man who was chosen once.** An orphan the world discriminated against, robbed and laughed at, until **Kami** saw him: educated him, made him his friend, then his lover, and picked him as his successor. Three days before Kami was to present him to Pristania, Meiji killed Kami, and Angel fell to the street
+- **What he wants:** to keep faith with Kami. He sees himself as Kami's **successor**, and every act for Pristania is an **offering** to the man he loved. Not a fanatic of an ideology, like Bellsaw: a **devotee of a person**
+- **Temperament:** carefree, eloquent, glamorous even in rags; the smile is a tool. Underneath, **contempt for humankind**, which never gave him anything Kami didn't
+- **Meiji:** hated as **the man who took the love of his life** (author, 2026-12-23). Killing Meiji's son is his way of collecting on that death
+- **People with nothing to give:** he was one of them. Gabriella's kindness (the metal arm) shakes him, but doesn't stop him
 
 ---
 
@@ -184,7 +189,7 @@ AGE_ARC_1: 43
 - See Backstory
 
 ### **Meiji:**
-- Killed Kami in the public duel; for Angel it is an **assassination** (author). **At the trap he knows Lyzander is Meiji's son** and **offers him to Kami** (author's line). [TBD: his feelings toward Meiji himself. See Editor's Flags]
+- Killed Kami in the public duel; for Angel it is an **assassination** (author). **At the trap he knows Lyzander is Meiji's son** and **offers him to Kami** (author's line). He **hates Meiji for taking the love of his life** (author, 2026-12-23)
 
 ### **The Kamigami (Diominiciel, Hirohiko, Perlereina):**
 - Kami's children, whom he did not want to fight over power. [TBD: do they know Angel exists, and did they ever hear of Kami's plan?]
@@ -215,7 +220,7 @@ AGE_ARC_1: 43
 - **One of the only two people who know Angel exists** (author)
 - They **speak little**: **Perlereina is the one who deals with Angel** (author). Diominiciel sees him as **an asset**, but also a little as **what his father wanted**, so he holds **some affection** for him. **An ally at the end of the day** (author)
 - Diominiciel orders **nothing be done to Gabriella** while Claudia tries to persuade her. **Perlereina has Angel lure Gabriella and Lyzander into a trap anyway**, and Angel does not know of the order (author). Diominiciel himself never breaks it
-- [TBD: does Diominiciel learn that Perlereina ordered it, given that he knows Angel exists?]
+- **Diominiciel learns** that Perlereina ordered the trap, **after Angel's death**, at Pristania's war council before Arc 5 (author, 2026-12-23) (ARC_4_SUMMARY)
 
 ### **Claudia Whannell (Dragoon):**
 - Fellow Emperor. She is **not present** at Gabriella's death and learns of it, and of how it happened, only after waking. **Angel is already dead by then**

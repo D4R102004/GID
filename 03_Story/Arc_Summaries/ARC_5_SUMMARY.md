@@ -208,7 +208,7 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 - **GALLAN / GLAYNE:** remove the Arc 3 confrontation; add the machine, Gloria, the simultaneous deaths.
 - **MARSELLA:** her final words to Yonoa ("You're too naive…") vs the new version (Yonoa defenseless, Lyon intervenes); the old beat where she examines the twins and deduces they are Kami.
 - **PERLEREINA, DIOMINICIEL:** Paladio and the transfer as above.
-- **ARC_4_SUMMARY.md:** add Cristopher's death in front of Meiji (end of Arc 4); Megami's account with what she reveals and what she omits.
+- **ARC_4_SUMMARY.md:** ~~add Cristopher's death in front of Meiji~~ told at Pristania's war council (end of Arc 4, 2026-12-23); Megami's account with what she reveals and what she omits.
 - **LYZANDER (Arc 2 flashback):** its "cut to white" ending must change (the fade to white is reserved for the interludes).
 - **Power_System.md:** the "no inherent stamina cost" rule (Paladio tires).
 
