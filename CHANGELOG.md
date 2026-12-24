@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Paladio's final technique)
+**Files changed:** ARC_5_SUMMARY, ARC_5_WORKING_NOTES
+
+- "I'll turn you into a honeycomb": Perlereina rises backwards and hurls Kami no Yari in every direction; the twins cross it with Kami no Tate and strike her together
+
 ## 2026-12-23 (Cristopher's news; the knife)
 **Files changed:** ARC_5_SUMMARY, ARC_3_SUMMARY
 

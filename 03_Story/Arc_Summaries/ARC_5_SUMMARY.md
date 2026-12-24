@@ -2,7 +2,7 @@
 
 **Document Version:** 1.0
 **Last Updated:** 2026-12-01
-**Status:** Full synopsis from the author (sessions 2026-11-29 to 2026-12-01; raw notes in `04_Development/ARC_5_WORKING_NOTES.md`); no chapters written yet. The final technique against Paladio and two small beats are not fixed (see Open Items).
+**Status:** Full synopsis from the author (sessions 2026-11-29 to 2026-12-01; raw notes in `04_Development/ARC_5_WORKING_NOTES.md`); no chapters written yet. Two small beats are not fixed (the final technique was fixed 2026-12-23) (see Open Items).
 
 ---
 
@@ -102,7 +102,8 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 - **Meiji's fury: the contingency** (the chimera). A more even fight, but Paladio is still superior. Paladio: apart, Perlereina and Diominiciel could never match Kami; together they equal him, surpass him, and can beat the man who beat Kami. **She believes she is the fusion (or heir) of the two siblings.**
 - **The twins awaken.** Having been hit by Kami's power awakens theirs. They don't understand what is happening, but they protect Meiji and the others, and figure it out by instinct during the fight and through their interactions with Perlereina. **They do not learn here that they are Kami's reincarnations.**
 - **Paladio vs the twins.** When Lopney looks at her, Paladio can't use any power, so she fights to stay out of Lopney's line of sight. Sporadic help from the others: **Ichiro poses as Lopney** to take a blow; **Yonoa fires a tornado**; **Lyzander sets the floor on fire**. Mainly Arjan and Lopney vs Perlereina.
-- Perlereina tires, falls to her knees, realizes she can't go on. **[Final technique: TBD]**
+- Perlereina tires, falls to her knees, realizes she can't go on. 
+- **Paladio's final technique (Perlereina's ultimate):** "I'll turn you into a honeycomb" (author's original: *"Te voy a hacer un panal de abejas"*). She rises backwards into the air and hurls a mass of **Kami no Yari** wildly in every direction, to destroy everything. **The twins' final blow:** they cross the rain of spears behind **Kami no Tate**, reach her and strike her together (author, 2026-12-23).
 - Defeated, she tries to take **Meiji** with her in a last fit of rage. **Yonoa saves him.** Paladio crashes and falls dead. Meiji ends battered and defeated.
 - **Fade to white → Interlude 5** (see Quick Ref): the confession (2-year-old Perlereina walks in), the grave (Megami hugs Jashin; Kami takes the body), the facility (the baby in stasis, M-150), and Mei naming herself **Rajin**.
 
@@ -216,7 +217,7 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 
 ## **OPEN ITEMS**
 
-- **The final technique** against Paladio.
+- ~~**The final technique** against Paladio.~~ Fixed (2026-12-23): the honeycomb; Kami no Tate.
 - ~~**Cristopher's death:** does Meiji tell Free?~~ **Yes** (author, 2026-12-23). At the reunion, as he is freed (author, 2026-12-23)
 - **Protos's sphere breaking** (Kensuke's last gift): a beat for Lyzander?
 - **The vision of the dying brothers:** as boys? With Gloria?

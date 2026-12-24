@@ -47,7 +47,7 @@
 7. Meiji's fury: he transforms (contingency). A more even fight, but Paladio is still superior. Paladio: apart, Perlereina and Diominiciel couldn't match Kami; together they equal him, surpass him, and can beat Meiji who beat Kami. Paladio believes she is the fusion (or heir) of the two siblings.
 8. **The twins awaken**: being hit by Kami's power awakens theirs. They don't understand what is happening but protect Meiji and the others, and figure it out by instinct during the fight and through their interactions with Perlereina. They do NOT learn they are Kami's reincarnations here.
 9. **Paladio vs the twins.** Lopney's gaze leaves her unable to use powers, so Paladio moves out of her line of sight. Sporadic help: Ichiro poses as Lopney to take a blow; Yonoa fires a tornado; Lyzander sets the floor on fire. Mainly Arjan and Lopney vs Perlereina.
-10. Perlereina tires, falls to her knees, realizes she can't go on. **[Final technique: TBD]**
+10. Perlereina tires, falls to her knees, realizes she can't go on. **Final technique (2026-12-23):** the honeycomb (Kami no Yari in every direction); the twins cross it with Kami no Tate (see ARC_5_SUMMARY)
 11. Defeated, she tries to take Meiji with her in a last fit of rage. Yonoa saves him. Paladio crashes and falls dead. Meiji ends battered and defeated.
 12. Fade to white → **Interlude 5**: the confession, the grave, M-150, "Rajin" (see Quick Ref).
 
@@ -76,5 +76,5 @@
 - **Cristopher's death:** Meiji saw it (end of Arc 4) and Free doesn't know. Does Meiji tell them at the reunion, or does he wait?
 - **Protos's sphere breaking** (Kensuke's last gift): a beat for Lyzander? Not decided.
 - **Jashin's body:** in a hidden room of HQ; nobody in Pristania knows where; nobody finds it in Arc 5.
-- Final technique against Paladio.
+- ~~Final technique against Paladio.~~ Fixed 2026-12-23.
 - Arc 4 summary: add Cristopher's death before Meiji (end of Arc 4).
