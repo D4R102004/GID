@@ -86,7 +86,7 @@ AGE_ARC_4: ~17 (Ichiro's age)
 - **Mentor and student**
 - To Iris, Mariana is the captain of Karauma's "eyes" cell inside the police; she **does not know Mariana is García** (MARIANA profile)
 - When it comes out that **Mariana is García**, Iris is **surprised**, but **determined to help her and follow her to the end**
-- **She is not present** when Mariana dies
+- Mariana survives Arc 4 in a coma (author, 2026-12-23)
 
 ### **Lukas (Mariana's last spirit):**
 - **Names Iris successor of Karauma** before he dies (killed by Perlereina at Marjenis' grave)
@@ -112,7 +112,7 @@ AGE_ARC_4: ~17 (Ichiro's age)
 3. **A mission with Mariana against Shiro** [TBD: details]
 4. **The coalition:** after Mariana is exposed (by Space) and Marjenis' public reveal, Iris follows Mariana
 5. **The assault on the police:** the author is considering having her **fight Perlereina** [TBD]
-6. **Mariana's death:** Iris is not present. **Lukas names her successor of Karauma** before Perlereina kills him
+6. **After the assault:** Mariana in a coma, **Lukas** survives and runs Karauma (author, 2026-12-23). (The old "Lukas names Iris successor before dying" no longer applies)
 
 ### **Kamino occupation (end of Arc 4 - Arc 5):**
 - Has to **stay hidden**
@@ -145,7 +145,7 @@ AGE_ARC_4: ~17 (Ichiro's age)
 1. **The mission with Mariana against Shiro** (Arc 4): when, and what happens. Not yet in Mariana's or Shiro's profiles
 2. **Iris vs. Perlereina** in the assault: whether it happens, and how a ~17-year-old survives a Kamigami
 3. **The cloth** in her outfit: where it is worn
-4. **How Lukas names her** successor, given she is absent at Mariana's death
+4. ~~How Lukas names her successor~~ Dropped: Lukas lives (2026-12-23)
 5. **Her parents:** names, whether they know of her power
 
 ---
@@ -163,7 +163,7 @@ AGE_ARC_4: ~17 (Ichiro's age)
 ❌ An adult (she is ~17)
 ❌ Knowing Mariana is García before the exposure
 ❌ Getting along with Derek
-❌ Being at Mariana's death
+❌ Killing off Mariana or Lukas (both survive Arc 4)
 
 ---
 

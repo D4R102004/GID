@@ -1630,11 +1630,11 @@ Below them, the rest of the force.
 - **Members in the police:** Commander Mariana, who poses as the captain of the "eyes" cell; Lieutenant Iris (knows Mariana is Karauma, not that she is García)
 - **Trade with Pristania:** through **DeathCake**, the company Shigo secretly owns. Karauma does not know its partner is Pristania. **Gabriella (Metal Knight)** knows the goods reach Pristania but not who the intermediary is
 - **Name:** 空馬, *kara-uma* in kun'yomi and *ku-ba* (**Cuba**) in on'yomi. Based on **Cuba's clandestine struggle of the 1930s**
-- **Arc 4:** Space (Karin had been investigating Karauma) exposes Mariana as a Nouryokusha, and it comes out that she is García; after Marjenis' public reveal, Karauma joins the police in **Marjenis' coalition**. Shattered in the Free/Pristania assault; Mariana dies
-- [TBD: Karauma after Mariana's death]
+- **Arc 4:** Space (Karin had been investigating Karauma) exposes Mariana as a Nouryokusha, and it comes out that she is García; after Marjenis' public reveal, Karauma joins the police in **Marjenis' coalition**. Shattered in the Free/Pristania assault; Mariana in a coma, Lukas provisional boss (author, 2026-12-23)
+- [TBD: Karauma after the assault, under Lukas]
 
 ### **ARC 4 OUTCOME**
-- The coalition (police + Karauma) falls to the Free/Pristania assault; Marjenis dies; Goro destroys Mariana's spirits; after the assault Perlereina comes for Marjenis' body and kills Lukas, and Mariana dies
+- The coalition (police + Karauma) falls to the Free/Pristania assault; Marjenis dies; Goro destroys Mariana's spirits; after the assault Perlereina comes for Marjenis' body and beats Lukas without killing him; Mariana survives in a coma
 - Angel's mecha destroys a large part of the city
 - **Pristania engineers Kamino into an army of fanatics and conquers Vista Alegre**
 - **Just before Arc 6:** Hirohiko lifts the occupation; Kouji becomes Chief

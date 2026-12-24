@@ -9,7 +9,8 @@
 - **Ellipses:** Gallan doesn't recognize Glayne because he **never sees the ellipses**, only explosion marks. Open question closed
 - **Cristopher's death:** Meiji **does** tell Free (moment to place)
 - **Ichiro's knife:** he gives it to Lopney in Arc 3 (moment to place); beat noted in ARC_3_SUMMARY
-- STILL OPEN: Paladio's final technique; how Mariana and Lukas survive (author: they live)
+- **Mariana and Lukas live** (too many deaths). Perlereina beats Lukas at Marjenis' grave but doesn't kill him (she only wants the body); Mariana survives in a coma; Lukas runs Karauma. Aligned: MARIANA, PERLEREINA, MARJENIS, IRIS, Quick Ref, Timeline, Factions, Open Questions, ARC_4. Iris's succession via a dying Lukas dropped
+- STILL OPEN: Paladio's final technique
 
 ## 2026-12-23 (author answers on open contradictions)
 **Files changed:** MARSELLA, PERLEREINA, AOI, AIR, GALLAN profiles, GID_QUICK_REF_FINAL.md, ARC_1_SUMMARY.md, Timeline.md, Critical_Secrets_Tracker.md
