@@ -1,11 +1,11 @@
 # GID LORE CHANGELOG
 
 ## 2026-12-23 (Cristopher's death)
-**Files changed:** CRISTOPHER profile
+**Files changed:** CRISTOPHER, PERLEREINA, MEIJI profiles
 
 - DECIDED (author): the bombs were **Pristania's trap**: if Meiji did not break out, Cristopher would be blown up in front of him
 - CORRECTED: Cristopher **does not free Meiji**. He opens a hole in the wall and tries to get him out; the bombs go off first. Meiji stays captive until Arc 5
-- STILL OPEN: who set the trap, whether Perlereina knew, what triggers it
+- DECIDED (author): the trap was set by **Pristania as a whole** (deliberately no single name). **Perlereina, Diominiciel and Glayne knew.** Trigger: **a timer**. Perlereina leaves because she can't bear torturing someone in front of another; she knows the bombs will go off
 
 ## 2026-12-21 (Meiji's contingency rule)
 **Files changed:** MEIJI profile, Power_System.md, GID_MASTER_LORE.md

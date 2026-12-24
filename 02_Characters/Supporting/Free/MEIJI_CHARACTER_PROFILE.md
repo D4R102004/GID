@@ -442,7 +442,7 @@ AGE_ARC_1: ~34
 - Meiji has been Pristania's captive since the end of Arc 2, held inside Kensuke's Protos Sphere (freed in Arc 5)
 - **Cristopher is captured holding off Perlereina so Arjan and Lopney can escape**
 - Perlereina, wrongly believing Meiji can break the sphere, brings Cristopher before him and **tortures him in front of Meiji**, then breaks down and leaves the room
-- Half dead, Cristopher **breaks a hole in the wall to free Meiji**; hidden Pristania bombs detonate and **he dies in front of Meiji**
+- Half dead, Cristopher **breaks a hole in the wall and tries to get Meiji out**; before he can, Pristania's **timed bombs** (a trap: if Meiji didn't break out, Cristopher would die in front of him) detonate and **he dies in front of Meiji**. Meiji stays captive
 - **One of the saddest moments in the story**
 - Compounds his existing grief (Kami, the war, now Cristopher)
 - *(Full scene: PERLEREINA_DEI_CHARACTER_PROFILE.md, "The Cristopher Incident")*

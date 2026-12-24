@@ -568,8 +568,9 @@ AGE_ARC_1: ~35
 - **Why she takes him alive:** Meiji is held inside the Protos Sphere Kensuke cast around him at the end of Arc 2. Perlereina **wrongly believes Meiji can break out of it**, and her plan to force him is to bring a member of Free before him
 - **The torture:** she throws Cristopher to the floor in front of the captive Meiji and **tortures him cruelly**
 - **She breaks:** partway through she realizes she **hates what she is doing**; tears come as she thinks of her father, and of Meiji. She **abruptly leaves the room**. She does not execute him
-- **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** to free Meiji. He succeeds
-- **The bombs:** at that moment it is revealed that Pristania had planted **a set of hidden bombs** in the room. They detonate and Cristopher is **blown to pieces in front of Meiji**
+- **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** and tries to get Meiji out. **He does not make it in time**
+- **The bombs:** **timed bombs** hidden in the room. **The whole scene was Pristania's trap**: if Meiji did not break out, Cristopher would be blown up in front of him. Set by Pristania as a whole (deliberately no single name). **Perlereina, Diominiciel and Glayne knew.** They detonate and Cristopher is **blown to pieces in front of Meiji**, mid-rescue
+- **Her moment of humanity:** what she can't bear is **torturing a person in front of another**; that is why she leaves. She knows the bombs will go off (author, 2026-12-23)
 - [TBD: who planted the bombs and why; whether Perlereina knew about them; whether the hole/explosion has any consequence for Meiji's captivity (he stays captive until Arc 5)]
 
 **Impact:**
@@ -800,7 +801,7 @@ AGE_ARC_1: ~35
 
 1. **Portal color/aesthetic** - What do her portals look like visually?
 2. **Arc 2 specifics** - What brings her into the plot initially?
-3. ~~**Cristopher's death method**~~ **RESOLVED 2026-10-02** (see The Cristopher Incident). Open: who planted the bombs, and whether she knew
+3. ~~**Cristopher's death method**~~ **RESOLVED 2026-10-02** (see The Cristopher Incident). Bombs: Pristania's timed trap; she, Diominiciel and Glayne knew (2026-12-23)
 4. **Meiji captivity** - How long does she hold him? What does she do?
 5. **Her final battle** - Who confronts her in her insane state?
 6. **Her death scene** - Who kills her? Final words? Or just madness?

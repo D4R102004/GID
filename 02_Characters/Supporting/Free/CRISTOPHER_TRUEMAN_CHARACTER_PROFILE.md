@@ -538,11 +538,13 @@ AGE_ARC_1: ~25
 - **The ambush:** after Cristopher kills Shigo at the cemetery, Perlereina arrives (having just defeated Aoi). Cristopher **holds her off so Arjan and Lopney can escape**, and she captures him. *(Other profiles stress Arjan because of the mentor bond; on the page he saves both twins.)*
 - **Why she takes him alive:** Meiji is held inside the Protos Sphere Kensuke cast around him at the end of Arc 2. Perlereina **wrongly believes Meiji can break out of it**, and her plan to force him is to bring a member of Free before him
 - **The torture:** she throws Cristopher to the floor in front of the captive Meiji and **tortures him cruelly**
-- **She breaks:** partway through she realizes she **hates what she is doing**; tears come as she thinks of her father, and of Meiji. She **abruptly leaves the room**. She does not execute him
+- **She breaks:** partway through she realizes she **hates what she is doing**: she can't bear torturing someone in front of another person. Tears come as she thinks of her father, and of Meiji. She **abruptly leaves the room**. She does not execute him, but she knows the timed bombs will
 - **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** and tries to get Meiji out. **He does not make it in time** (author, 2026-12-23)
 - **The bombs:** **Pristania** had planted **hidden bombs** in the room. **The whole scene was a trap:** if they failed to make Meiji break out, they would blow Cristopher up in front of him (author, 2026-12-23). They detonate and Cristopher is **blown to pieces in front of Meiji**, mid-rescue
 - **Consequence:** none for the captivity. Meiji stays captive until Arc 5
-- [TBD: who in Pristania set the trap; whether Perlereina knew about it when she left the room; what triggers the detonation (timer, someone outside, the breach)]
+- **Who:** **Pristania as a whole**, deliberately left vague: no single name is given (author, 2026-12-23). **Perlereina, Diominiciel and Glayne all knew**
+- **Trigger:** a **timer**
+- **Perlereina's moment of humanity:** what she can't bear is **torturing a person in front of another**. That is why she leaves. She knows the bombs will go off; leaving does not save him
 
 **His Final Moment:**
 - Heroic sacrifice (complete redemption)
