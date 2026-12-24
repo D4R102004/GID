@@ -357,7 +357,7 @@ All dates are calculated from these reference points.
 - They are unaware of:
   - Their true nature (Kami reincarnations)
   - Gallan's past (Pristania Apostle)
-  - The war and factions
+  - Their own place in the war and the factions (they know the general history: Pristania, Free, Kami, Meiji, the war; author 2026-12-23)
 - Free HQ hidden in island cliffs (unknown to Gallan) - **built 5 years ago**
 - Pristania HQ in Vista Alegre ruins
 - Cold war between factions continues

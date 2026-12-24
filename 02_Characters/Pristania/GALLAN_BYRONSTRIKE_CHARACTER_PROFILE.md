@@ -118,7 +118,7 @@ AGE_ARC_1: ~35
 ### **Verbal Slips (Revealing His Past):**
 - **Mid-sentence catches:** "Back in my days you would've been—" *(stops himself)*
 - **Vague references:** Mentions "my brother" or "my uncle that lives in town" (deflects questions)
-- **Never says:** Pristania explicitly, any names from his past, specific war details
+- **Never says:** his own link to Pristania, any names from his past, specific war details. He **does** name Pristania, Free, Kami and Meiji as general history and warns the twins to stay away from both factions (Ch. 2)
 - **What he admits:** He's from Vista Alegre (true)
 - **When pressed about the island:** "Wanted to live here. Nothing bad with it."
 
@@ -544,7 +544,7 @@ AGE_ARC_1: ~35
 ✅ Vague deflections when pressed ("my brother," "back in my days")
 
 ### **Dialogue Don'ts:**
-❌ Never says "Pristania" explicitly
+❌ Never reveals his own past in Pristania (he names the factions only as history and as places to avoid)
 ❌ Never mentions names from his past
 ❌ No grand speeches (he's reserved)
 ❌ Doesn't overshare emotions (internalizes guilt)

@@ -32,7 +32,7 @@
 
 ### **Core Premise**
 
-Arjan and Lopney (both 15) have lived their entire lives on an isolated tropical island with their adoptive father Gallan, unaware of his dark past as a Pristania Apostle or the supernatural faction war that once consumed the world. When a professional assassin named Yurisha attacks them, their island sanctuary is shattered, forcing them to confront deadly violence for the first time. 
+Arjan and Lopney (both 15) have lived their entire lives on an isolated tropical island with their adoptive father Gallan, unaware of his dark past as a Pristania Apostle (they know the world's general history: Pristania, Free, Kami, Meiji, the war; not their own place in it) or the supernatural faction war that once consumed the world. When a professional assassin named Yurisha attacks them, their island sanctuary is shattered, forcing them to confront deadly violence for the first time. 
 
 Months later, when Gallan mysteriously departs, the siblings discover a stranger searching their home and overhear a phone call suggesting their father has been captured. Following the stranger through the forest at night, they unwittingly discover Free's hidden headquarters built into the island's cliffs—entering a world of supernatural conflict they never knew existed.
 
