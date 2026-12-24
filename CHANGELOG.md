@@ -1,5 +1,13 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Claudia gaps)
+**Files changed:** CLAUDIA profile
+
+- Does **not** appear in Arcs 1 and 3 (author)
+- Relationship with Shigo: **mutual disdain**, copied from SHIGO (it was already established there)
+- Powers: added **gales** (author); the rest of her cloud kit was already listed
+- On waking she **learns Angel existed** and was a secret Emperor (author). Who tells her: open
+
 ## 2026-12-23 (profile review)
 **Files changed:** HIROHIKO, GLAYNE, LYZANDER, BELLSAW, YURISHA profiles, Timeline.md
 

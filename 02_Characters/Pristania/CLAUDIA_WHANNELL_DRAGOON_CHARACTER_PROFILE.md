@@ -123,6 +123,7 @@ AGE_ARC_1: 21
 - **Clones:** she can turn parts of her cloud into **clones of herself**
 - **Flight**
 - **Disperse** her body
+- **Gales:** she can create strong winds (author, 2026-12-23) *(ironic, since strong wind is her own weakness)*
 
 **Author's assessment:** devastating, top tier. The protagonists have to *figure out how to beat a cloud*. Not invincible.
 
@@ -193,12 +194,11 @@ AGE_ARC_1: 21
 - [TBD: their relationship]
 
 ### **Shigo (Takeshi Kondo):**
-- Fellow Emperor. [TBD: her relationship with Shigo]
+- Fellow Emperor. **Mutual disdain:** she sees him as immature and doesn't respect him; he answers with haughtiness (SHIGO profile). In Arc 2 he finishes off Light behind her back after she left him alive
 
 ### **Angel Velasco ("Angel", secret 4th Emperor):**
 - **She does not know he exists.** Only Perlereina and Diominiciel do (see ANGEL_CHARACTER_PROFILE.md). **On Perlereina's order** (not Diominiciel's: his ceasefire is not broken by him), Angel lures Gabriella and Lyzander into a trap in the Arc 4 finale and kills Gabriella. His information also let Perlereina ambush her earlier
-- **Angel dies in the Arc 4 finale**, frozen by Lyzander, so he is long dead by the time Claudia wakes. She learns of Gabriella's death and how it happened [TBD: who tells her, and whether she learns Angel existed and was a secret Emperor]
-- [TBD: her relationship with Shigo]
+- **Angel dies in the Arc 4 finale**, frozen by Lyzander, so he is long dead by the time Claudia wakes. She learns of Gabriella's death and how it happened She **does learn** that Angel existed and was a secret Emperor (author, 2026-12-23). [TBD: who tells her]
 
 ---
 
@@ -219,9 +219,9 @@ AGE_ARC_1: 21
 
 ## **ARC ROLE**
 
-### **Arc 1:** [TBD]
+### **Arc 1:** Does not appear (author, 2026-12-23)
 ### **Arc 2:** Arrives at Free HQ with Shigo in the climax (Arc 2 summary). **Beats Light** (Free Elite, already worn down by Arjan) and **leaves him alive**, consistent with her not killing. **Shigo finishes him off behind her back** and takes his DNA *(cross-reference: LIGHT_RAYDEL_LINARES_CHARACTER_PROFILE.md)*. [TBD: whether and when she learns Light died]
-### **Arc 3:** [TBD]
+### **Arc 3:** Does not appear (author, 2026-12-23). She is in Vista Alegre, a nurse at the hospital
 
 ### **Arc 4 - "Into the City of the Misbegotten" (Vista Alegre):**
 - One of the **main antagonists** (with Bellsaw and Shigo)
@@ -357,7 +357,7 @@ AGE_ARC_1: 21
 7. How her Nouryoku awoke in childhood; her training
 8. Emperor and civilian outfits; the umbrella
 9. Her mother's name and story
-10. Her relationship with Shigo
+10. ~~Her relationship with Shigo~~ Mutual disdain (SHIGO profile)
 
 ---
 
