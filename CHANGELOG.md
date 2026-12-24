@@ -1,5 +1,12 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Mariana's spirits synced with Arc 4)
+**Files changed:** MARIANA, IRIS profiles, ARC_4_SUMMARY
+
+- **MARIANA:** spirit roster updated to the Arc 4 version (Sadie replaces Samuel, Tadeo replaces Teresa); table of each spirit's ability, social role and Arc 4 fate, copied from ARC_4_SUMMARY; new open question on whether the fallen spirits can return
+- **IRIS:** removed the stale "Lukas names her successor before dying"; her place in Karauma now open
+- **ARC_4_SUMMARY:** closed the Lukas/Mariana survival checkbox
+
 ## 2026-12-23 (Marjenis' body, Perlereina and Angel, Jashin's body)
 **Files changed:** PERLEREINA, MARJENIS, MARIANA, JASHIN, GALLAN profiles, Open_Questions
 

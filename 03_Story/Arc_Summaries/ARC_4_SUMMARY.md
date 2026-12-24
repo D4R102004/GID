@@ -377,7 +377,7 @@ Pristania strikes while Free is weakest. Its **teleporter detector** (a large de
 ## **OPEN ITEMS**
 
 - [ ] **The Metal Knight leak:** keep it, and place it before the capture?
-- [ ] **Lukas and Mariana:** live or die (canon had both dying in Arc 4; for now both survive)?
+- [x] **Lukas and Mariana:** both survive (author, 2026-12-23)
 - [ ] **Day count** between events (aftermath, Ichiro's recovery, the operation day, Free's arrival, the conquest).
 - [ ] **Order inside Part 2.**
 - [ ] **Lyon and Marsella at HQ:** confirm placement (after the capture).

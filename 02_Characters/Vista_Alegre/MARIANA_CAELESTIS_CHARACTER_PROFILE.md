@@ -60,7 +60,18 @@ AGE_ARC_1: ~36
 
 ### **Nouryoku: Victoria**
 
-**The six:** **Mariana** (the original), **Lukas**, **Rosalía**, **García**, **Samuel** and **Teresa**.
+**The six:** **Mariana** (the original), **Lukas**, **Rosalía**, **García**, **Sadie** and **Tadeo**. (Sadie replaces the old Samuel and Tadeo the old Teresa: ARC_4_SUMMARY)
+
+| Spirit | Ability | Place in society | Arc 4 |
+|---|---|---|---|
+| **Mariana** | Counterattack | Police commander | Stabbed by Goro; coma |
+| **Lukas** | Senses presence | Karauma contact (Arjan and Iris visit him about the trade) | Survives Goro (sent on) and Perlereina; Karauma's provisional boss |
+| **Rosalía** | Dust that regenerates spirits | TV news anchor | First to fall to Goro |
+| **García** | Monster form (costs him more than he expects) | Karauma's boss | Puts Perlereina on the ropes; knocked out by Glayne's ellipses |
+| **Sadie** | "Maldición" | [TBD] | Charges Goro in rage and is taken out |
+| **Tadeo** | Wings | [TBD] | Dies saving Sadie |
+
+Source: ARC_4_SUMMARY (beats 4 and 5, and its notes). With Rosalía gone, nobody can restore the fallen spirits.
 
 **What the spirits are:**
 - **Her power itself.** Parts of her, as if your powers had names and could talk to you. **They are not the dead** (unlike the spirits of Masaki or Gloria)
@@ -69,7 +80,7 @@ AGE_ARC_1: ~36
 - **Inside her body:** they help her with their different abilities. She can be looking one way while a spirit inside her looks another
 - **Outside her body:** they take **human form**, with **their own personality** and some trait resembling Mariana
 - **Shared field of vision** across all six bodies
-- **Each body has a place in society**, and all serve Mariana. **García** is the boss of Karauma; **Mariana** is the police commander [TBD: Lukas, Rosalía, Samuel, Teresa]
+- **Each body has a place in society**, and all serve Mariana. **García** is the boss of Karauma; **Mariana** is the police commander; **Rosalía** is a TV anchor; **Lukas** deals with Karauma's contacts [TBD: Sadie, Tadeo]
 - She tries to keep her spirits with her, for the advantages it gives
 - **Rosalía** spreads a **dust that regenerates the body of a spirit**. This is **not resurrection**: the spirit never died, it only lost its form. She **cannot revive Mariana**. (Distinct from the gods' Resurrection: Power_System.md)
 - **Death:** when **all** her spirits are gone, **Mariana dies**
@@ -148,7 +159,7 @@ Modeled on mafias and clandestine armies:
 - **Iris knows Mariana is Karauma** (to her, Mariana is the captain of the "eyes" cell inside the police). **She does not know Mariana is García**
 
 ### **Her spirits:**
-- Lukas, Rosalía, García, Samuel, Teresa: deep mutual affection [TBD: each personality]
+- Lukas, Rosalía, García, Sadie, Tadeo: deep mutual affection (Tadeo dies saving Sadie; Sadie charges in rage) [TBD: each personality]
 
 ---
 
@@ -157,7 +168,7 @@ Modeled on mafias and clandestine armies:
 ### **Arc 4 - "Into the City of the Misbegotten":**
 1. **Exposed:** **Karin had been investigating Karauma** before Bellsaw kidnapped her. **Space appears at the police headquarters and exposes Mariana as a Nouryokusha user**; from there it comes out that **Mariana is García**. She explains she infiltrated because Marjenis is not doing what is right; she wants an end to police brutality
 2. **The coalition:** after Marjenis' public reveal, Mariana believes him; **Karauma and the police unite**
-3. **The assault:** during the Free/Pristania attack on the police, **Goro defeats her and destroys almost all her spirits** (working for Pristania in his betrayal phase). The fight exists to show **Goro's efficacy as an assassin**. Mariana falls into a **coma**. *(Order in Goro's arc: assault → Diominiciel captures the beaten Ichiro and delivers him to Goro → reconciliation → L411D → Goro's death)*
+3. **The assault:** during the Free/Pristania attack on the police, **Goro defeats her and destroys almost all her spirits**: Rosalía first, Tadeo saving Sadie, then Sadie; Mariana is stabbed. García falls separately to Glayne after fighting Perlereina; Lukas, sent on before the fight, is the only one left (working for Pristania in his betrayal phase). The fight exists to show **Goro's efficacy as an assassin**. Mariana falls into a **coma**. *(Order in Goro's arc: assault → Diominiciel captures the beaten Ichiro and delivers him to Goro → reconciliation → L411D → Goro's death)*
 4. **After the assault Marjenis is buried.** **Lukas**, the only surviving spirit, stays to **guard Marjenis' body**, afraid Pristania will desecrate it again
 5. **Perlereina comes for the body.** She **beats Lukas but doesn't kill him**: she only wants the body. With Lukas alive, **Mariana survives, in a coma**; Lukas is Karauma's provisional boss (author, 2026-12-23)
 
@@ -186,7 +197,8 @@ Modeled on mafias and clandestine armies:
 
 ## **OPEN QUESTIONS**
 
-1. **The spirits:** personalities, looks, abilities, and the social roles of Lukas, Rosalía, Samuel and Teresa
+1. **The spirits:** personalities and looks of all; social roles of Sadie and Tadeo; what Sadie's "Maldición" does
+7. **The fallen spirits:** gone for good, or can they come back if Mariana wakes? (Rosalía, who regenerates them, is among the fallen)
 2. ~~**Why Perlereina wants Marjenis' body.**~~ RESOLVED: **Why the body:** to build a **robot with Marjenis' ability (Devirtud)** to break the Protos Sphere around Meiji (the original idea, Shigo copying it, died with Shigo). **Free invades before anything is done** (author, 2026-12-23)
 3. **The spirits' rules in combat** (inside/outside, Rosalía): to be set when the Goro fight is written
 4. **Iris:** her fate in Arc 4

@@ -3,7 +3,7 @@
 ---
 ROLE: Ally (Arc 4)
 FACTION: Vista Alegre Police (Lieutenant under Mariana) / Karauma (member; later its leader)
-STATUS: Survives. Inherits Karauma (named successor by Lukas); Commander under Chief Kouji Morales
+STATUS: Survives; Commander under Chief Kouji Morales. [TBD: her place in Karauma now that Lukas lives and runs it] (2026-12-23)
 AGE_ARC_4: ~17 (Ichiro's age)
 ---
 
@@ -89,7 +89,7 @@ AGE_ARC_4: ~17 (Ichiro's age)
 - Mariana survives Arc 4 in a coma (author, 2026-12-23)
 
 ### **Lukas (Mariana's last spirit):**
-- **Names Iris successor of Karauma** before he dies (killed by Perlereina at Marjenis' grave)
+- Survives Perlereina at Marjenis' grave and runs Karauma provisionally (2026-12-23). (The old "names Iris successor before dying" no longer applies)
 
 ### **Arjan:**
 - They meet in Arc 4 and **keep each other's secrets**: his (Derek's informant), hers (Karauma, Nouryokusha). **Their relationship begins there**
