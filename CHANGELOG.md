@@ -1,11 +1,12 @@
 # GID LORE CHANGELOG
 
 ## 2026-12-23 (Marjenis' body, Perlereina and Angel, Jashin's body)
-**Files changed:** PERLEREINA, MARJENIS, MARIANA, JASHIN profiles, Open_Questions
+**Files changed:** PERLEREINA, MARJENIS, MARIANA, JASHIN, GALLAN profiles, Open_Questions
 
 - **Why Perlereina wants Marjenis' body:** to build a robot with Devirtud and break the Protos Sphere around Meiji (Shigo's copy plan died with him). Free invades before anything is done
 - **Perlereina and Angel:** she doesn't question Kami's choice, didn't know about the romance, and is very sad at Angel's death (a devotee of Pristania)
 - **Jashin's body:** Diominiciel and Perlereina don't know whose body is behind the wall
+- **Gloria's possession of Gallan:** not a Nouryoku. **Supernatural**: Gloria is a vengeful spirit (GALLAN)
 
 ## 2026-12-23 (profile gaps: Shigo, Karin, Diominiciel, Air, Gabriella)
 **Files changed:** SHIGO, KARIN, DIOMINICIEL, AIR, GABRIELLA profiles

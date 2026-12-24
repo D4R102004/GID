@@ -501,7 +501,7 @@ AGE_ARC_1: ~35
   - After Arjan defeats Glayne, Arjan stays to watch him and sends Lopney to find "Dad"
   - Lopney finds Gallan bound to a strange machine, head hanging. He wakes suddenly and chains her foot to it; the machine activates
   - A device will drag both to the sea floor after a set time. The only way out is the other's death
-  - Gallan is possessed by the spirit of Gloria, who wants revenge on him. The possession is a Nouryoku [TBD: whose]
+  - Gallan is possessed by the spirit of Gloria, who wants revenge on him. **Not a Nouryoku: supernatural.** Gloria is a **vengeful spirit**; it simply happens (author, 2026-12-23). Glayne exploits it, chaining the possessed Gallan to the machine so the twins can't rescue him
   - Lopney awakens her Nouryoku during the fight and nullifies the possession, freeing Gallan
   - With no time left, Gallan stabs himself so the device stops detecting his pulse and frees Lopney. He falls to the sea floor
 - **Arc 6 - Resurrected:**
