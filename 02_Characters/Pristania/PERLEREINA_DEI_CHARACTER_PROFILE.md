@@ -291,6 +291,23 @@ AGE_ARC_1: ~35
 
 ---
 
+### **PALADIO (Arc 5)** (author, 2026-12-23; source ARC_5_SUMMARY, Power_System)
+
+- **Name:** Paru + Dioni
+- **How:** Diominiciel acts as the bridge and transfers Kami's 40% from his corpse to Perlereina; Diominiciel and the corpse turn to dust
+- **Look:** Kami's eyes; a more divine appearance
+- **Powers:** Kami's four abilities (Kami no Yari, Kami no Tate, Kami no Sabaki, Flight) plus her own portals
+- **Strength:** beats base Meiji and keeps the advantage against his contingency. She believes she is the fusion, or the heir, of both siblings
+- **Weakness:** under Lopney's gaze she can't use any power, so she fights to stay out of her line of sight
+
+**Techniques:**
+- **Spear barrage:** she raises her hand forward and fires **Kami no Yari** forward again and again at her opponents
+- **Rain of Judgment:** she raises her fist and opens and closes it, calling down **multiple Kami no Sabaki** from the sky onto her opponents
+- **Final technique (her ultimate):** laughing, she rises backwards into the air and hurls a mass of **Kami no Yari** wildly in every direction, to destroy everything. Line: 蜂の巣にしてやる (*hachi no su ni shite yaru*) in Japanese; Spanish/English TBD
+- **End:** the twins cross the spears with Kami no Tate and strike her together. She tries to take Meiji with her; Yonoa saves him; she dies
+
+---
+
 ## **KEY RELATIONSHIPS**
 
 ### **Kami (Her Father - Deceased):**

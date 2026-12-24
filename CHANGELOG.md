@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Perlereina: Paladio section)
+**Files changed:** PERLEREINA
+
+- New Paladio section in Powers: origin, look, powers, strength, weakness, and techniques (spear barrage, rain of Judgment, the ultimate), and her end
+
 ## 2026-12-23 (Paladio's line)
 **Files changed:** ARC_5_SUMMARY
 
