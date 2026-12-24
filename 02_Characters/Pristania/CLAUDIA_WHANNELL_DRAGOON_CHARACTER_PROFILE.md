@@ -198,7 +198,7 @@ AGE_ARC_1: 21
 
 ### **Angel Velasco ("Angel", secret 4th Emperor):**
 - **She does not know he exists.** Only Perlereina and Diominiciel do (see ANGEL_CHARACTER_PROFILE.md). **On Perlereina's order** (not Diominiciel's: his ceasefire is not broken by him), Angel lures Gabriella and Lyzander into a trap in the Arc 4 finale and kills Gabriella. His information also let Perlereina ambush her earlier
-- **Angel dies in the Arc 4 finale**, frozen by Lyzander, so he is long dead by the time Claudia wakes. She learns of Gabriella's death and how it happened She **does learn** that Angel existed and was a secret Emperor (author, 2026-12-23). [TBD: who tells her]
+- **Angel dies in the Arc 4 finale**, frozen by Lyzander, so he is long dead by the time Claudia wakes. She learns of Gabriella's death and how it happened She **does learn** that Angel existed and was a secret Emperor (author, 2026-12-23). **Lyzander tells her** (author, 2026-12-23): he visits her at the hospital (tension: she is Pristania and tried to kill Yonoa). He tells her how Gabriella died: **Angel's trap**, a secret Emperor she never knew existed, on **Perlereina's** order. Her own side did it, after she had refused to kill Gabriella. She gives him back the half he missed: who Gabriella was in her Vista Alegre years as "Misty"'s friend (perhaps that she talked about him). Then **Yonoa** comes to apologize
 
 ---
 
@@ -253,7 +253,7 @@ AGE_ARC_1: 21
 ### **Arc 5 - "A Sanctuary of Peace and Order":**
 - In a coma during the assault on Pristania HQ. Wakes **after** it
 - **At the end of Arc 5, Hirohiko becomes the leader of Pristania** (author). **Shortly after, Claudia wakes**
-- **She learns everything** (author): Gabriella's death and how it happened. **Angel died in the Arc 4 finale** [TBD: who tells her]
+- **She learns everything** (author): Gabriella's death and how it happened. **Angel died in the Arc 4 finale**. **Lyzander tells her** (see Relationships, Angel)
 - Her father is dead; Perlereina, Diominiciel, Glayne and every Apostle are dead or defeated
 - **She decides to keep helping Pristania, now that there is peace between the organizations** (author), under Hirohiko's command
 

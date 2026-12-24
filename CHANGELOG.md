@@ -1,12 +1,12 @@
 # GID LORE CHANGELOG
 
 ## 2026-12-23 (Claudia gaps)
-**Files changed:** CLAUDIA profile
+**Files changed:** CLAUDIA, LYZANDER profiles, ARC_5_SUMMARY
 
 - Does **not** appear in Arcs 1 and 3 (author)
 - Relationship with Shigo: **mutual disdain**, copied from SHIGO (it was already established there)
 - Powers: added **gales** (author); the rest of her cloud kit was already listed
-- On waking she **learns Angel existed** and was a secret Emperor (author). Who tells her: open
+- On waking she **learns Angel existed** and was a secret Emperor (author). **Lyzander tells her** how Gabriella died; she gives him who Gabriella was in her Vista Alegre years; then Yonoa apologizes. Added to ARC_5 montage, CLAUDIA, LYZANDER
 
 ## 2026-12-23 (profile review)
 **Files changed:** HIROHIKO, GLAYNE, LYZANDER, BELLSAW, YURISHA profiles, Timeline.md

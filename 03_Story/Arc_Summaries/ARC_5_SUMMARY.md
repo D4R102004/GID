@@ -118,7 +118,7 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 - **Hirohiko goes to Kamino**, reveals himself as Dr. Hero and Kami's son, and takes charge of the city.
 - **Ichiro and Shiro** bury Goro together.
 - **Lyzander confesses to Yonoa.**
-- **Claudia wakes.** **Yonoa apologizes to Claudia.**
+- **Claudia wakes.** **Lyzander tells her how Gabriella died** (Angel's trap, on Perlereina's order); she tells him who Gabriella was in her Vista Alegre years. Then **Yonoa apologizes to Claudia** (author, 2026-12-23).
 - **Lopney visits Aoi** and tells her Perlereina is dead. Aoi ends up returning to Pristania.
 - **Tairin** finds her peace: back with Terror, staying in Free.
 - **Yonoa** was already Shogun, named by her father; she assumes only after the peace.

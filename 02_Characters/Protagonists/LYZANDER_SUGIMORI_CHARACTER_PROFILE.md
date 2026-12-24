@@ -1060,6 +1060,7 @@ AGE_ARC_1: ~19
 - **Confrontation** between friends turned enemies
 - Gabriella's death **adds grief and tension**
 - **Ends reconciled** with Lyon (author, 2026-12-23)
+- **Montage:** visits Claudia when she wakes and tells her how Gabriella died; she tells him who Gabriella was in her Vista Alegre years (author, 2026-12-23)
 
 **The Confession:**
 - End of Arc 5: Feelings emerge
