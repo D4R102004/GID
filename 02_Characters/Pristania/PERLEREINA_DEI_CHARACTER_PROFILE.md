@@ -571,7 +571,6 @@ AGE_ARC_1: ~35
 - **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** and tries to get Meiji out. **He does not make it in time**
 - **The bombs:** **timed bombs** hidden in the room. **The whole scene was Pristania's trap**: if Meiji did not break out, Cristopher would be blown up in front of him. Set by Pristania as a whole (deliberately no single name). **Perlereina, Diominiciel and Glayne knew.** They detonate and Cristopher is **blown to pieces in front of Meiji**, mid-rescue
 - **Her moment of humanity:** what she can't bear is **torturing a person in front of another**; that is why she leaves. She knows the bombs will go off (author, 2026-12-23)
-- [TBD: who planted the bombs and why; whether Perlereina knew about them; whether the hole/explosion has any consequence for Meiji's captivity (he stays captive until Arc 5)]
 
 **Impact:**
 - **Meiji's grief** - watches his boyfriend tortured and killed (one of saddest moments)
