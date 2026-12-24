@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Paladio's line)
+**Files changed:** ARC_5_SUMMARY
+
+- Japanese line fixed: 蜂の巣にしてやる (hachi no su ni shite yaru); Spanish/English line TBD. She laughs as she rises
+
 ## 2026-12-23 (Paladio's final technique)
 **Files changed:** ARC_5_SUMMARY, ARC_5_WORKING_NOTES
 
