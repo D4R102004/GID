@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Rules pointer; Tairin Arcs 3-4)
+**Files changed:** CLAUDE_INSTRUCTIONS.md, TAIRIN
+
+- CLAUDE_INSTRUCTIONS points to BIBLE_RULES.md
+- **TAIRIN:** stays at Free in Arc 3; in Arc 4 she mourns Gabriella, reconciles with Terror, and fights even more fervently for the cause
+
 ## 2026-12-23 (Bible rules)
 **Files changed:** BIBLE_RULES.md (new)
 

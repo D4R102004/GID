@@ -1,5 +1,7 @@
 # GID PROJECT - INSTRUCTIONS FOR CLAUDE
 
+> **Read and follow `BIBLE_RULES.md` before editing anything.** (author, 2026-12-23)
+
 ## FOR YOU (THE USER) - HOW TO AVOID ERRORS ON YOUR PART
 
 ### 1. **Character Profile Headers - Use a Template**

@@ -721,7 +721,7 @@ Joined Free as one of the very first members alongside:
 ---
 
 ### **Arc 3 (5 Souls to the Rescue):**
-- Role TBD
+- Stays at Free (author, 2026-12-23)
 
 ---
 
@@ -739,7 +739,7 @@ Joined Free as one of the very first members alongside:
 
 **Tairin's Reaction:**
 - Joy and devastation together
-- [TBD in Arc 4 development]
+- She **mourns her daughter**, **reconciles with Terror**, and comes out of it **fighting even more fervently for the cause** (author, 2026-12-23). (See ARC_4_SUMMARY)
 
 **Reunion with Terror:**
 - Through Lyzander, they learn Gabriella felt guilty for their separation and wished to reunite them
