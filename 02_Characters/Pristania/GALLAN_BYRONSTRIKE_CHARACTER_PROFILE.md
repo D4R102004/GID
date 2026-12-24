@@ -506,7 +506,7 @@ AGE_ARC_1: ~35
 - **Arc 6 - Resurrected:**
   - Arjan and Lopney revive him with the Resurrection (see Power_System.md)
   - Gyrus (Hirohiko), his master and best friend, finds him freshly revived
-  - [TBD: where/how he appears, his condition (revived as he was before death), how he and Hirohiko react]
+  - He appears **in front of his children** (the resurrection doesn't need the body). Gyrus sees Perlereina's corpse turn to dust as Kami's power vanishes, goes to find the twins, and finds his best friend (author, 2026-12-23)
 
 ---
 

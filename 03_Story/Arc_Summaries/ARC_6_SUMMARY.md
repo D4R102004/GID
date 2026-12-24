@@ -86,7 +86,7 @@ This is the coda: the arc of the gods after the arc of the humans. The other pro
 - Jashin confesses who he is. "Your father didn't even tell you his real name?"
 - **Gyrus discovers he can imagine any ability** inside the Inverse World. Still, **Jashin is superior.**
 - Jashin: why protect a world that only gave you misfortune? You're lying to yourself: **what you really want is to be with your siblings again.**
-- **Jashin's sacrifice:** he spends **both resurrections** on **Diominiciel and Perlereina**, and deliberately not on Megami. His body turns to dust.
+- **Jashin's sacrifice:** he spends **both resurrections** on **Diominiciel and Perlereina**, and deliberately not on Megami: he still loves her, but he does it **out of regard for Hirohiko**; Megami has nothing to do with it (author, 2026-12-23). His body turns to dust.
 - The siblings come back **as adults, with no memories and no Jashin powers**.
 
 ### **PART 7 — INTERLUDE 6 AND THE END**

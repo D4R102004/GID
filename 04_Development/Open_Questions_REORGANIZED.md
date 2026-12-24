@@ -254,12 +254,12 @@
 
 ### Glayne
 - [x] **Arc 3 confrontation — Does he fight Arjan/Lopney when they find Gallan's cell, or let them take him?** — **RESOLVED:** removed: no Arc 3 confrontation (2026-12-23)
-- [ ] **Arc 5 Ellipse vs. Sphere — Who does Glayne fight? Combat specifics?**
+- [x] **Arc 5 Ellipse vs. Sphere — Who does Glayne fight? Combat specifics?** — **RESOLVED:** Arjan vs Glayne, "exceed 100%" (ARC_5); the rest is chapter-level
 - [x] **How much does Perlereina know about his personal vendetta against Gallan?** — **RESOLVED:** all of it (ARC_3)
   - Does she sanction the capture on principle without knowing it's personal?
 
 ### Jashin
-- [ ] **Does Jashin still love Megami/Rajin after everything?**
+- [x] **Does Jashin still love Megami/Rajin after everything?** — **RESOLVED:** yes; he spends the resurrections on the Kamigami out of regard for Hirohiko (JASHIN; author 2026-12-23)
   - Would he recognize her if they met?
 - [x] **What are his goals post-awakening beyond freedom?** — **RESOLVED:** take Gyrus's body and unleash chaos on the world (ARC_6)
 
@@ -274,7 +274,7 @@
 
 ## POWER SYSTEM
 
-- [ ] **How do Arjan/Lopney eventually access Kami's four abilities?**
+- [x] **How do Arjan/Lopney eventually access Kami's four abilities?** — **RESOLVED:** all four at once in Arc 5, learned gradually (author, 2026-12-23)
   - Decided 2026-09-19: they gain all four when Kami's part awakens and use them in the Arc 6 duel
   - [TBD: what triggers the awakening, and when in Arc 5-6]
 - [ ] **Evolution truth (Kiryuin line) — How is it proven?**

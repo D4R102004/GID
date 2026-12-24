@@ -1,5 +1,13 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Gallan's revival; the four abilities; Jashin's choice)
+**Files changed:** GALLAN, Power_System, ARC_6_SUMMARY, Open_Questions
+
+- GALLAN Arc 6: appears before his children; Gyrus finds him
+- The twins gain Kami's four abilities at once in Arc 5 and learn them gradually
+- Jashin still loves Megami; he spends the resurrections on the Kamigami out of regard for Hirohiko
+- Closed: Glayne's Arc 5 fight (Arjan, "exceed 100%")
+
 ## 2026-12-23 (Gallan's captivity; Glayne the uncle)
 **Files changed:** GALLAN, ARC_4_SUMMARY, Open_Questions
 

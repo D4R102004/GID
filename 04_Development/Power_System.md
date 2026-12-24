@@ -110,7 +110,7 @@
 - They use it together (both speak the words). Arc 6: they revive Gallan with it
 - This counts as the 2nd resurrection: Kami's power is destroyed entirely, including any 40% held by an absorber
 - Arjan and Lopney keep their own Nouryoku (spheres, nullification). They lose only Kami's abilities: Spear, Shield, Judgment, Flight, Resurrection
-- They gain access to all four core abilities when Kami's part awakens, and use all of them in their Arc 6 duel [TBD: what triggers the awakening, and when]
+- They gain access to all four core abilities when Kami's part awakens, and use all of them in their Arc 6 duel They gain **all four at once** when hit by Paladio's power in Arc 5, and **learn to use them gradually** (author, 2026-12-23)
 - [TBD: How/when they learn about the Resurrection ability]
 
 ---
