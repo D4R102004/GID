@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Megami's account; the 40% rule)
+**Files changed:** ARC_4_SUMMARY, Power_System, Open_Questions
+
+- **Arjan and Lopney are present** when Mei reveals herself and explains everything (end of Arc 4)
+- **The two 40% splits** (Kami, Jashin) are how the power works, not a coincidence
+
 ## 2026-12-23 (Rules pointer; Tairin Arcs 3-4)
 **Files changed:** CLAUDE_INSTRUCTIONS.md, TAIRIN
 

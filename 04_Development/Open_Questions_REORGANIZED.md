@@ -354,7 +354,7 @@
 - [ ] **Whose Nouryoku is the possession of Gallan by Gloria's spirit (Arc 5)?** — No possession ability exists in the files. Glayne's is Ellipse Manipulation (and Arjan already defeated him). Another user? A real spirit? Lopney's nullification ends it
 - [ ] **Gallan's resurrection logistics** — his body falls to the sea floor chained to the machine; the Resurrection restores him as he was before death (stabbed; the device reads his pulse). Where/how does he appear so Gyrus finds him?
 - [ ] **Arc 3 rescue vs. Arc 5 capture** — Team A rescues Gallan in Arc 3, but in Arc 5 he is bound to a machine in Pristania HQ. Does the Arc 3 rescue fail, or is he recaptured?
-- [ ] **Were Arjan and Lopney present at Megami's account (Arc 5)?** — Needed for their Arc 6 argument about the rule
+- [x] **Were Arjan and Lopney present at Megami's account?** YES (end of Arc 4, at the planning; author 2026-12-23) — Needed for their Arc 6 argument about the rule
 - [x] **Arjan's theory about Hide's motive** — RESOLVED (2026-10-06): Hide told the truth for the originals; the rule just does not apply to heirs. No motive needed
 
 ---

@@ -302,6 +302,7 @@ Their power **fragments into 3 parts:**
 - Kami's power fragmented (Arjan 30%, Lopney 30%, corpse 40%)
 - Seal still holds but Jashin is semi-conscious
 - 40% of Jashin's power escaped, possessed Hirohiko
+- **The two 40% splits (Kami's corpse, Jashin's escaped consciousness) are not a coincidence: that is how the power works** (author, 2026-12-23)
 - 60% remains with comatose body in Pristania chamber
 
 **Break Conditions:**
