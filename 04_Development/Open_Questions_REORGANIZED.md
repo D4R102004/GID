@@ -267,7 +267,7 @@
 - [x] **Goro Kiryuin's exact Nouryoku name** — **RESOLVED:** Fukusei (GORO profile)
 - [ ] **Shiro Kiryuin's evolution circumstances** — How did he nearly die and survive?
 - [ ] **How did Shiro learn about Ichiro's existence?**
-- [ ] **Does Ichiro evolve? If so, how and when?**
+- [x] **Does Ichiro evolve? If so, how and when?** — **RESOLVED:** yes, Kanzen Saimin at Goro's death (ARC_4)
 - [ ] **Yurisha's background** — Who is she? How does she know Goro Kiryuin?
 
 ---
@@ -289,13 +289,13 @@
 - [x] **Taeko's fate** — Still with Shigeru? Estranged? Deceased? — **RESOLVED:** deceased (author, 2026-12-23)
 - [ ] **Marsella's background** — How did she come to Jitsumoto? Former Pristania connection?
 - [ ] **How involved is Jitsumoto in Arcs 3-5?**
-- [ ] **When/how does Yonoa become Shogun?**
+- [x] **When/how does Yonoa become Shogun?** — **RESOLVED:** named by her father; assumes after the peace (ARC_5)
 
 ### Pristania
 - [ ] **Technological Units' full combat capabilities** (Space; **Air resolved 2026-10-13**, see AIR_41R_CHARACTER_PROFILE.md; **Sea resolved 2026-10-10**, see SEA_S34_CHARACTER_PROFILE.md; **Land resolved 2026-10-13**, see LAND_L411D_CHARACTER_PROFILE.md)
 - [x] **4th Emperor succession** — RESOLVED 2026-09-19: **Angel Velasco**, in secret; he takes Kami's Emperor seat but not the leadership of Pristania
 - [ ] **Marsella de Sores' recruitment** — When/how does she join Pristania?
-- [ ] **Lyon's complicated story** — How does a Free member end up connected to Pristania?
+- [x] **Lyon's complicated story** — How does a Free member end up connected to Pristania? — **RESOLVED:** Marsella's son; she takes him from Free in Arc 2 and he joins Pristania (ARC_2-ARC_4)
 
 ---
 ---
@@ -319,7 +319,7 @@
 ## THE RYAKUJIN
 
 - [x] **Current status** — Do they still exist as an organization? — **RESOLVED:** Ryakujin: no longer exist; maybe in a sequel (author, 2026-12-23)
-- [ ] **Late-story reveals** — Do they appear in Arc 6 as a new threat?
+- [x] **Late-story reveals** — Do they appear in Arc 6 as a new threat? — **RESOLVED:** no: the Ryakujin no longer exist; maybe a sequel (author, 2026-12-23)
 - [x] **Did the facility massacre end them entirely, or did survivors scatter?** — **RESOLVED:** yes, for this story (author, 2026-12-23)
 
 ## POWER SYSTEM DETAILS

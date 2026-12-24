@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Open_Questions: 4 more resolved)
+**Files changed:** Open_Questions_REORGANIZED
+
+- Ichiro evolves (Kanzen Saimin, Arc 4); Yonoa becomes Shogun after the peace (Arc 5); Lyon's story (Arcs 2-4); no Ryakujin return
+
 ## 2026-12-23 (Jashin's goal and window; the dust)
 **Files changed:** ARC_6_SUMMARY, Open_Questions
 
