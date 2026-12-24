@@ -45,7 +45,7 @@
 
 ## ARC 2 BLOCKERS
 
-- [ ] **Lopney framed as Pristania agent — By whom? Why?**
+- [x] **Lopney framed as Pristania agent — By whom? Why?** — **RESOLVED:** Shiro, as Kensuke (author, 2026-12-23)
   - Deliberate sabotage by someone inside Free?
   - A misunderstanding of her background?
   - How is she cleared? Who vouches for her?
@@ -56,11 +56,11 @@
   - Do Arjan/Lopney witness it, or discover it after the fact?
   - How does Free react to losing him?
 
-- [ ] **Meiji's capture — How and when in Arc 2?**
+- [x] **Meiji's capture — How and when in Arc 2?** — **RESOLVED:** Arc 2 climax: Zafiro (Shiro) takes him (ARC_2)
   - Who captures Meiji?
   - Before or after Gallan's capture?
 
-- [ ] **How do Arjan/Lopney transition from Arc 1 to Arc 2?**
+- [x] **How do Arjan/Lopney transition from Arc 1 to Arc 2?** — **RESOLVED:** they follow the hooded stranger (Shiro) into Free HQ (ARC_2)
   - Do they flee the island after the Yurisha attack?
   - Do they discover Free HQ first, then get pulled into Arc 2?
   - Does Gallan's departure/capture trigger the move?
@@ -73,20 +73,20 @@
 
 ## ARC 3 BLOCKERS
 
-- [ ] **Gallan and Hirohiko reunion — What happens?**
+- [x] **Gallan and Hirohiko reunion — What happens?** — **RESOLVED:** when Gallan is revived: Gyrus goes to find the twins and finds his best friend (ARC_6; author 2026-12-23)
   - Does Hirohiko (as Gyrus/Dr. Araki) remember Gallan?
   - Emotional beats — guilt, recognition, forgiveness?
   - Does Gallan know Hirohiko has amnesia going in?
   - Later reunion decided 2026-09-19: in Arc 6, Gyrus finds a freshly revived Gallan (see ARC 6)
 
-- [ ] **The two-track rescue — Logistics and structure**
+- [x] **The two-track rescue — Logistics and structure** — **RESOLVED:** never happens as planned: the ship is wrecked and they end up in Kamino (ARC_3)
   - Team A: Arjan/Lopney → rescue Gallan
   - Team B: Lyzander/Yonoa/Ichiro → rescue Meiji
   - Do both teams know about each other's missions?
   - Do the tracks converge before Arc 3's end?
   - Who leads each track tactically?
 
-- [ ] **Glayne's role during Arc 3**
+- [x] **Glayne's role during Arc 3** — **RESOLVED:** the race, the reveal, executes Mauricio; no confrontation with Gallan (ARC_3)
   - Is he present at Pristania during the rescue?
   - Does he confront Gallan directly in Arc 3, or hold off until Arc 5?
   - Does Gallan try to reach him, or avoid him?
@@ -100,7 +100,7 @@
   - Does Cristopher know he's going to die, or is it sudden?
   - His final words to Arjan?
 
-- [ ] **Gabriella's death — remaining details** (captive/escaped, discovery and death scene RESOLVED: see GABRIELLA_CENTERFOX_CHARACTER_PROFILE.md)
+- [x] **Gabriella's death — remaining details** (captive/escaped, discovery and death scene RESOLVED: see GABRIELLA_CENTERFOX_CHARACTER_PROFILE.md) — **RESOLVED:** Tairin learns on arriving with Free; Arc 4 order in ARC_4 (2026-12-23)
   - Tairin: how and when does she learn her daughter lived and died?
   - ~~**Angel:** new Emperor, no profile yet~~ **RESOLVED 2026-09-19** (see ANGEL_CHARACTER_PROFILE.md)
   - Order of Arc 4 events between finding the Metal Knight and Gabriella's death, incl. the fall of the Vista Alegre police
@@ -143,17 +143,17 @@
   - Hirohiko leads while Jashin is still inside him (unaware) until Arc 6: consequences for the peace
   - What happens to the surviving Emperors (Claudia stays; Shigo: TBD)
 
-- [ ] **Hirohiko vs. Diominiciel — "Something complicated happens"**
+- [x] **Hirohiko vs. Diominiciel — "Something complicated happens"** — **RESOLVED:** Gyrus vs Diominiciel in the Inverse World (ARC_5)
   - How does Jashin empower Gyrus for this fight?
   - What exactly makes it "complicated"? (Hesitation? Partial memory? Emotional collapse?)
   - Who survives and in what state?
 
-- [ ] **Perlereina's descent into madness — Triggers and progression**
+- [x] **Perlereina's descent into madness — Triggers and progression** — **RESOLVED:** she loses her head on finding Glayne fallen; puts Arjan in the machine room (ARC_5)
   - Loss of Glayne? Diominiciel? Both?
   - Does she lose it during battle or after?
   - Who is her final victim before she dies?
 
-- [ ] **Glayne's death**
+- [x] **Glayne's death** — **RESOLVED:** dies in Perlereina's arms at the same moment Gallan stabs himself (ARC_5)
   - Who kills him? (Arjan? Lopney? Perlereina's madness?)
   - Does he have final words for Gallan?
   - Does he express regret, or die unrepentant?
@@ -162,12 +162,12 @@
 
 ## CHARACTER DEVELOPMENT BLOCKERS
 
-- [ ] **When does Lopney's nullification fully awaken?**
+- [x] **When does Lopney's nullification fully awaken?** — **RESOLVED:** Arc 5, breaking Gloria's possession (ARC_5)
   - Arc 1 (under extreme stress) or Arc 2 (when she feels completely powerless)?
   - What's the trigger event?
   - Her reaction — relief, horror, irony?
 
-- [ ] **When do Arjan/Lopney learn they're Kami's reincarnations?**
+- [x] **When do Arjan/Lopney learn they're Kami's reincarnations?** — **RESOLVED:** Arc 5 their power awakens; the archives tell them everything in Arc 6 (ARC_5, ARC_6)
   - Which arc?
   - Who tells them — or do they figure it out?
   - Their immediate reaction to each other upon learning
@@ -183,29 +183,29 @@
 
 ## PLOT & STRUCTURE
 
-- [ ] **How are the five protagonists assembled for the first time?**
+- [x] **How are the five protagonists assembled for the first time?** — **RESOLVED:** end of Arc 2, as the advance party (ARC_2)
   - Do all five meet at the start of Arc 3, or does assembly happen gradually?
   - Who introduces who? Is there friction at first meeting?
 
-- [ ] **Cristopher's specific Arc 3 role**
+- [x] **Cristopher's specific Arc 3 role** — **RESOLVED:** with Elysia he finds Gallan's boat and is sent to help, off-page (ARC_3)
   - He travels after the protagonists — why? What does he contribute?
   - Any solo scenes that develop his character before Arc 4?
 
-- [ ] **Shiro vs. Ichiro battle resolution (Arc 5)**
+- [x] **Shiro vs. Ichiro battle resolution (Arc 5)** — **RESOLVED:** in ARC_5
   - Who wins? Draw?
   - Do they reconcile or remain enemies after?
   - Emotional climax of the Kiryuin brothers' arc?
 
-- [ ] **Yonoa vs. Marsella — Battle outcome (Arc 5)**
+- [x] **Yonoa vs. Marsella — Battle outcome (Arc 5)** — **RESOLVED:** Yonoa forgives her and stands defenseless; Marsella tries to kill her; Lyon intervenes and knocks her out (ARC_5)
   - Who wins?
   - Marsella's fate?
   - How does Yonoa process learning about Shigeru's genocide order?
 
-- [ ] **Hirohiko memory restoration scene (Arc 4)**
+- [x] **Hirohiko memory restoration scene (Arc 4)** — **RESOLVED:** Gyrus recovers his memories the day before the assault (ARC_4)
   - What triggers Jashin to restore Hirohiko's memories?
   - Hirohiko's immediate reaction to learning the truth about himself?
 
-- [ ] **Marsella & Lyon reunion details**
+- [x] **Marsella & Lyon reunion details** — **RESOLVED:** when she takes him from Free in Arc 2; happens off-page (author, 2026-12-23)
   - Exact circumstances?
   - Marsella's emotional state?
   - Lyon's reaction to learning the truth about his faction/past?
@@ -222,7 +222,7 @@
   - Immediately, or after a period of anger and distance?
 
 ### Gallan
-- [ ] **Why did Gallan choose this specific island?**
+- [x] **Why did Gallan choose this specific island?** — **RESOLVED:** pure coincidence (see Free HQ specifics)
   - Coincidence?
   - Did he know about the cave?
   - Did he know (or suspect) Free would build HQ there?
@@ -232,30 +232,30 @@
 - [ ] **When/how does Gallan reveal his past to the kids — if he gets to do it voluntarily?**
 
 ### Meiji
-- [ ] **When does Meiji first meet Arjan/Lopney?** (Arc 2 or Arc 3?)
-- [ ] **Does his contingency programming activate around them?**
+- [x] **When does Meiji first meet Arjan/Lopney?** (Arc 2 or Arc 3?) — **RESOLVED:** Arc 2 climax (author, 2026-12-23)
+- [x] **Does his contingency programming activate around them?** — **RESOLVED:** No: their power is dormant until Arc 5 (2026-12-23)
   - They carry Kami's power — would proximity trigger something?
-- [ ] **When does he learn he's a Ryakujin weapon?** Which arc? How?
+- [x] **When does he learn he's a Ryakujin weapon?** Which arc? How? — **RESOLVED:** Arc 6, in the archives (2026-12-23)
 - [ ] **Meiji's Arc 2 travel destinations** — where does he go and why?
 
 ### Rajin / Megami
-- [ ] **When (if ever) do the Kamigami learn she's alive and inside Free?**
-- [ ] **Does she tell Meiji the truth about her identity?** When? His reaction?
-- [ ] **Does she learn about Arjan/Lopney's existence?**
+- [x] **When (if ever) do the Kamigami learn she's alive and inside Free?** — **RESOLVED:** Arc 5, Megami vs Perlereina (ARC_5)
+- [x] **Does she tell Meiji the truth about her identity?** When? His reaction? — **RESOLVED:** Meiji learns Rajin is Megami in Arc 5 (ARC_5)
+- [x] **Does she learn about Arjan/Lopney's existence?** — **RESOLVED:** yes; she is with them at the Arc 4 planning (ARC_4)
   - Would she recognize them as Kami's fragments?
 
 ### The Kamigami
 - [ ] **Diominiciel's personality and individual arc beyond "eldest scientist"**
   - Personal relationships? What does he want beyond Pristania's mission?
-- [ ] **When do the Kamigami first encounter Arjan/Lopney?**
+- [x] **When do the Kamigami first encounter Arjan/Lopney?** — **RESOLVED:** they learn of the twins while planning Meiji's capture (2026-12-23)
   - Do they sense their father's power in them?
 - [ ] **Does Diominiciel have an Apostle in Arc 1?** (Perlereina has Glayne, Hirohiko had Gallan)
 - [ ] **Where do the Kamigami personally reside?** Together or separately?
 
 ### Glayne
-- [ ] **Arc 3 confrontation — Does he fight Arjan/Lopney when they find Gallan's cell, or let them take him?**
+- [x] **Arc 3 confrontation — Does he fight Arjan/Lopney when they find Gallan's cell, or let them take him?** — **RESOLVED:** removed: no Arc 3 confrontation (2026-12-23)
 - [ ] **Arc 5 Ellipse vs. Sphere — Who does Glayne fight? Combat specifics?**
-- [ ] **How much does Perlereina know about his personal vendetta against Gallan?**
+- [x] **How much does Perlereina know about his personal vendetta against Gallan?** — **RESOLVED:** all of it (ARC_3)
   - Does she sanction the capture on principle without knowing it's personal?
 
 ### Jashin
@@ -264,7 +264,7 @@
 - [ ] **What are his goals post-awakening beyond freedom?**
 
 ### Minor Characters
-- [ ] **Goro Kiryuin's exact Nouryoku name**
+- [x] **Goro Kiryuin's exact Nouryoku name** — **RESOLVED:** Fukusei (GORO profile)
 - [ ] **Shiro Kiryuin's evolution circumstances** — How did he nearly die and survive?
 - [ ] **How did Shiro learn about Ichiro's existence?**
 - [ ] **Does Ichiro evolve? If so, how and when?**
@@ -285,8 +285,8 @@
 ## FACTIONS
 
 ### Jitsumoto
-- [ ] **The Daimyos** — Names, number, specialties, roles (one fights Terror and another fights Elysia in the Arc 2 climax)
-- [ ] **Taeko's fate** — Still with Shigeru? Estranged? Deceased?
+- [ ] **The Daimyos** — They still exist (author, 2026-12-23). Open: names, number, specialties, roles (one fights Terror and another fights Elysia in the Arc 2 climax)
+- [x] **Taeko's fate** — Still with Shigeru? Estranged? Deceased? — **RESOLVED:** deceased (author, 2026-12-23)
 - [ ] **Marsella's background** — How did she come to Jitsumoto? Former Pristania connection?
 - [ ] **How involved is Jitsumoto in Arcs 3-5?**
 - [ ] **When/how does Yonoa become Shogun?**
@@ -314,19 +314,19 @@
 - [ ] **Pristania HQ interior** — What does it look like inside the ruins?
 - [ ] **Jitsumoto Territory** — Compound layout, daily life, size
 - [x] **Free HQ specifics** — RESOLVED (2026-10-09): pure coincidence (Kensuke unconscious during the move; Shiro learned later it was Gallan's island; Pristania used it). Built ~5 years before Arc 1. No Free member knows Gallan lives there. Supplied from the same distant settlement Gallan used
-- [ ] **Pristania's timing** — Shiro was inside Free for 5 years and Pristania knew the island. Why strike only in Arc 2? (teleporter powered by Gallan? Gallan leaving the island? something else?)
+- [x] **Pristania's timing** — Shiro was inside Free for 5 years and Pristania knew the island. Why strike only in Arc 2? (teleporter powered by Gallan? Gallan leaving the island? something else?) — **RESOLVED:** the teleporter powered by Gallan (ARC_2)
 
 ## THE RYAKUJIN
 
-- [ ] **Current status** — Do they still exist as an organization?
+- [x] **Current status** — Do they still exist as an organization? — **RESOLVED:** Ryakujin: no longer exist; maybe in a sequel (author, 2026-12-23)
 - [ ] **Late-story reveals** — Do they appear in Arc 6 as a new threat?
-- [ ] **Did the facility massacre end them entirely, or did survivors scatter?**
+- [x] **Did the facility massacre end them entirely, or did survivors scatter?** — **RESOLVED:** yes, for this story (author, 2026-12-23)
 
 ## POWER SYSTEM DETAILS
 
 - [ ] **Jashin's Sealing ability mechanics** — Exact limitations?
 - [ ] **Shiro Kiryuin's Nouryoku specifics** beyond "Copycat"
-- [ ] **Ichiro Kiryuin's exact Nouryoku name** (currently "Saimin/Hypnosis")
+- [x] **Ichiro Kiryuin's exact Nouryoku name** (currently "Saimin/Hypnosis") — **RESOLVED:** Saimin (ICHIRO profile)
 
 ## FACTIONS — BACKGROUND DETAIL
 
@@ -350,10 +350,10 @@
 - [ ] **Jashin's separation from Gyrus** — physical manifestation, visual moment (decided 2026-09-19: Jashin plans to take control of Gyrus's body to unleash chaos; scene to be developed later)
 - [x] **Gyrus vs. Jashin final confrontation** — RESOLVED (2026-10-06): Inverse World duel; Jashin wins, then spends both resurrections reviving Diominiciel and Perlereina (no memories) and dies. See JASHIN_CHARACTER_PROFILE.md
 - [ ] **Story ending** — Arc 6 climax decided (Arjan vs. Lopney duel, Gallan revived, Jashin freed, Jashin's sacrifice). Open: what Jashin does between release and the duel; the aftermath with the revived siblings
-- [ ] **How does Gyrus discover what happened?** — He sees Perlereina's corpse turn to dust. He does not know Arjan and Lopney exist; Jashin may guide him
-- [ ] **Whose Nouryoku is the possession of Gallan by Gloria's spirit (Arc 5)?** — No possession ability exists in the files. Glayne's is Ellipse Manipulation (and Arjan already defeated him). Another user? A real spirit? Lopney's nullification ends it
-- [ ] **Gallan's resurrection logistics** — his body falls to the sea floor chained to the machine; the Resurrection restores him as he was before death (stabbed; the device reads his pulse). Where/how does he appear so Gyrus finds him?
-- [ ] **Arc 3 rescue vs. Arc 5 capture** — Team A rescues Gallan in Arc 3, but in Arc 5 he is bound to a machine in Pristania HQ. Does the Arc 3 rescue fail, or is he recaptured?
+- [x] **How does Gyrus discover what happened?** — He sees Perlereina's corpse turn to dust. He does not know Arjan and Lopney exist; Jashin may guide him — **RESOLVED:** he finds the twins and the freshly revived Gallan (ARC_6)
+- [x] **Whose Nouryoku is the possession of Gallan by Gloria's spirit (Arc 5)?** — No possession ability exists in the files. Glayne's is Ellipse Manipulation (and Arjan already defeated him). Another user? A real spirit? Lopney's nullification ends it — **RESOLVED:** not a Nouryoku: supernatural, Gloria is a vengeful spirit (author, 2026-12-23)
+- [x] **Gallan's resurrection logistics** — his body falls to the sea floor chained to the machine; the Resurrection restores him as he was before death (stabbed; the device reads his pulse). Where/how does he appear so Gyrus finds him? — **RESOLVED:** the resurrection doesn't need the body; he appears before his children (ARC_6; author 2026-12-23)
+- [x] **Arc 3 rescue vs. Arc 5 capture** — Team A rescues Gallan in Arc 3, but in Arc 5 he is bound to a machine in Pristania HQ. Does the Arc 3 rescue fail, or is he recaptured? — **RESOLVED:** obsolete: there is no Arc 3 rescue (ARC_3)
 - [x] **Were Arjan and Lopney present at Megami's account?** YES (end of Arc 4, at the planning; author 2026-12-23) — Needed for their Arc 6 argument about the rule
 - [x] **Arjan's theory about Hide's motive** — RESOLVED (2026-10-06): Hide told the truth for the originals; the rule just does not apply to heirs. No motive needed
 

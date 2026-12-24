@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Open_Questions cleanup)
+**Files changed:** Open_Questions_REORGANIZED
+
+- 38 questions marked RESOLVED with their source (arc summaries, profiles or the author's answers today)
+- New author answers: Meiji meets the twins at the Arc 2 climax; Marsella and Lyon reunite off-page when she takes him from Free (Arc 2); Taeko is dead; the Daimyos still exist; the Ryakujin no longer exist (maybe a sequel)
+
 ## 2026-12-23 (MASTER_LORE: contingency wording)
 **Files changed:** GID_MASTER_LORE
 
