@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (MASTER_LORE: contingency wording)
+**Files changed:** GID_MASTER_LORE
+
+- Kami duel: the contingency triggers only against Kami's awake power (was "god-tier powers")
+- Closed "does it activate against the twins?": no, their power is dormant until Arc 5
+
 ## 2026-12-23 (Megami's account; the 40% rule)
 **Files changed:** ARC_4_SUMMARY, Power_System, Open_Questions
 

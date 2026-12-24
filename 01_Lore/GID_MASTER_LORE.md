@@ -169,7 +169,7 @@ The Ryakujin send all three to different human cities to test their combat effec
 **The Duel:**
 - **Location:** Stadium, public to faction members (Pristania, Free, Jitsumoto), hidden from civilians
 - **Opening:** Kami dominates (veteran experience)
-- **Turning Point:** Meiji's **Ryakujin contingency activates** (hidden programming triggers when fighting god-tier powers)
+- **Turning Point:** Meiji's **Ryakujin contingency activates** (hidden programming triggers **only against Kami's awake power**)
   - Massive strength/speed boost
   - Possible semi-transformation
   - Meiji attributes this to adrenaline, doesn't know he's a weapon
@@ -1072,7 +1072,7 @@ This section tracks **who knows what** to avoid continuity errors.
 
 **Meiji:**
 - When does he meet Arjan/Lopney?
-- Does his contingency activate when fighting them? (They carry Kami's power)
+- ~~Does his contingency activate when fighting them?~~ No: their share of Kami's power is dormant until Arc 5, and the contingency reacts only to Kami's awake power (2026-12-23)
 - When does he learn he's a Ryakujin weapon?
 - How does this shake his ideology?
 
