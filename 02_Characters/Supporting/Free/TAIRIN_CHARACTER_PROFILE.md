@@ -632,7 +632,7 @@ Joined Free as one of the very first members alongside:
 ### **Lopney (Arc 2):**
 
 **First Impression:**
-- **Taken for a Pristania agent.** **Not a deliberate frame by one person:** Free's paranoia after the attack five years ago makes every stranger a suspect. Lopney is arrested for knocking out Tased (who lured and attacked her), and "Kensuke" (Shiro) labels her "the Pristania agent", using the paranoia as his weapon. Cleared at the end of Arc 2 (ARC_2_SUMMARY, beats 2, 9, 11)
+- **Framed as a Pristania agent.** **Framed by Shiro** (author, 2026-12-23), the one responsible for almost all of Arc 2: Lopney is arrested for knocking out Tased (who lured and attacked her), and "Kensuke" (Shiro), as President, presents her to Free as "the Pristania agent just captured", using Free's paranoia as his weapon. Cleared at the end of Arc 2 (ARC_2_SUMMARY, beats 2, 9, 11)
 - Tairin's **hatred of Pristania clouds her judgment**
 - **Utter disgust** - sees Lopney as the enemy
 - Harsh, cold, unforgiving
@@ -895,7 +895,7 @@ Joined Free as one of the very first members alongside:
 1. **Gabriella in Vista Alegre:** RESOLVED (see Gabriella's profile): captive several months, escaped with Uragaeshi, could not find Free; dies in Arc 4 in front of Lyzander. Tairin learns when she arrives with Free (2026-12-23). Remaining: her reaction
 2. **Uragaeshi's survival:** RESOLVED (URAGAESHI_KEVIN_RAYNOR_CHARACTER_PROFILE.md). Arc 5 reunion with Tairin and Terror: warm, like old friends
 3. ~~**Cristopher incident (Arc 2)**~~ RESOLVED: the Arc 2 opening: Cristopher knocks Arjan out, accuses him of being a Pristania agent and keeps beating him after winning; Tairin intervenes, scolds him for his history of violence against children and takes Arjan to the infirmary (ARC_2_SUMMARY, beat 1)
-4. ~~**Lopney framing (Arc 2)**~~ RESOLVED: **Not a deliberate frame by one person:** Free's paranoia after the attack five years ago makes every stranger a suspect. Lopney is arrested for knocking out Tased (who lured and attacked her), and "Kensuke" (Shiro) labels her "the Pristania agent", using the paranoia as his weapon. Cleared at the end of Arc 2 (ARC_2_SUMMARY, beats 2, 9, 11)
+4. ~~**Lopney framing (Arc 2)**~~ RESOLVED: **Framed by Shiro** (author, 2026-12-23), the one responsible for almost all of Arc 2: Lopney is arrested for knocking out Tased (who lured and attacked her), and "Kensuke" (Shiro), as President, presents her to Free as "the Pristania agent just captured", using Free's paranoia as his weapon. Cleared at the end of Arc 2 (ARC_2_SUMMARY, beats 2, 9, 11)
 5. **Arc 5 specifics:** How exactly is she defeated? What leads to her finding peace?
 6. **Reconciliation with Terror:** RESOLVED (TERROR_EZEQUIEL_SERRANO_CHARACTER_PROFILE.md): Gabriella's wish to reunite them, relayed by Lyzander, brings them back together in Arc 4
 

@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Lopney framed by Shiro)
+**Files changed:** TAIRIN, CRISTOPHER profiles
+
+- **Who frames Lopney in Arc 2: Shiro** (as Kensuke), the one responsible for almost all of Arc 2. Replaces "no single framer"
+
 ## 2026-12-23 (Sadie's curse on Goro lifts after the fight)
 **Files changed:** GORO, MARIANA profiles, ARC_4_SUMMARY
 

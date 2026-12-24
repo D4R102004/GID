@@ -462,7 +462,7 @@ AGE_ARC_1: ~25
 ### **Lopney:**
 
 **Arc 2:**
-- Lopney is **taken for a Pristania agent** (Free's paranoia; "Kensuke"/Shiro labels her; ARC_2_SUMMARY)
+- Lopney is **framed as a Pristania agent by Shiro** (as "Kensuke", using Free's paranoia; ARC_2_SUMMARY)
 - Cristopher **hates her** (Pristania hatred + false accusation)
 - Very angry and hostile toward her
 - **End of Arc 2:** Lopney revealed as innocent
