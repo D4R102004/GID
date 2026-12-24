@@ -68,7 +68,7 @@ AGE_ARC_1: ~36
 | **Lukas** | Senses presence | Karauma contact (Arjan and Iris visit him about the trade) | Survives Goro (sent on) and Perlereina; Karauma's provisional boss |
 | **Rosalía** | Dust that regenerates spirits | TV news anchor | First to fall to Goro |
 | **García** | Monster form (costs him more than he expects) | Karauma's boss | Puts Perlereina on the ropes; knocked out by Glayne's ellipses |
-| **Sadie** | "Maldición": a curse that gives the target an illness (pain, coughing blood, exhaustion) that wears them down over time, like poison in an RPG. **Temporary**: it wears off with time, and does not end when Sadie falls (author, 2026-12-23) | Nun | Charges Goro in rage, **curses the real Goro**, and is taken out |
+| **Sadie** | "Maldición": a curse that gives the target an illness (pain, coughing blood, exhaustion) that wears them down over time, like poison in an RPG. **Temporary**: it wears off with time, and does not end when Sadie falls. On Goro it lifts after the fight (author, 2026-12-23) | Nun | Charges Goro in rage, **curses the real Goro**, and is taken out |
 | **Tadeo** | Wings | Shopkeeper | Dies saving Sadie |
 
 Source: ARC_4_SUMMARY (beats 4 and 5, and its notes). With Rosalía gone, nobody can restore the fallen spirits: **they are lost for good** (author, 2026-12-23).

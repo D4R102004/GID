@@ -255,7 +255,7 @@ Diominiciel arrives. Reminds Goro of his history with Pristania. Makes clear tha
 
 **During the Free/Pristania assault on the Vista Alegre police (author, 2026-10-12), Goro defeats Commander Mariana Caelestis and destroys almost all of her spirits**, leaving her in a coma; she survives (MARIANA_CAELESTIS_CHARACTER_PROFILE.md). Order: assault → Diominiciel delivers the beaten Ichiro to Goro → reconciliation → L411D → death.
 
-**Sadie's curse on Goro:** before she falls, Sadie curses the **real Goro**. From then on he carries the illness (pain, coughing blood, exhaustion) through his reconciliation with Ichiro, the L411D battle and his death (author, 2026-12-23)
+**Sadie's curse on Goro:** before she falls, Sadie curses the **real Goro**. It **lifts after the fight with Mariana**: from then on Goro is back to normal (his fight with Ichiro, Shiro, L411D and his death are untouched) (author, 2026-12-23)
 
 Arc 4 is a betrayal arc. Goro actively undermines the protagonists — but always engineering it so Ichiro is absent when the damage lands. He is protecting his son with the only tools he knows: violence and manipulation.
 

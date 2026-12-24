@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Sadie's curse on Goro lifts after the fight)
+**Files changed:** GORO, MARIANA profiles, ARC_4_SUMMARY
+
+- The curse on Goro **lifts after the Mariana fight**; Goro is back to normal afterwards. Replaces the earlier "carries it until his death"
+
 ## 2026-12-23 (Tairin's Arc 2 gaps closed from ARC_2_SUMMARY)
 **Files changed:** TAIRIN, CRISTOPHER profiles
 
