@@ -1,5 +1,16 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (author answers, round 2)
+**Files changed:** ARC_3/ARC_5_SUMMARY, ARC_5_WORKING_NOTES, SHIRO, MEIJI, GLAYNE profiles, Open_Questions
+
+- **Vista Alegre:** **Hirohiko frees it, with the police's help** (ARC_5 aligned with Quick Ref, Timeline, HIROHIKO, KOUJI)
+- **Goro:** dies **without knowing** Shiro is alive; Shiro watches and lets him go. SHIRO's three "Goro learns the truth" passages fixed
+- **Meiji learns he is a weapon in Arc 6** (Ryakujin archives). Rajin could not tell him in Arc 5: she never knew his origin. MEIJI aligned
+- **Ellipses:** Gallan doesn't recognize Glayne because he **never sees the ellipses**, only explosion marks. Open question closed
+- **Cristopher's death:** Meiji **does** tell Free (moment to place)
+- **Ichiro's knife:** he gives it to Lopney in Arc 3 (moment to place); beat noted in ARC_3_SUMMARY
+- STILL OPEN: Paladio's final technique; how Mariana and Lukas survive (author: they live)
+
 ## 2026-12-23 (author answers on open contradictions)
 **Files changed:** MARSELLA, PERLEREINA, AOI, AIR, GALLAN profiles, GID_QUICK_REF_FINAL.md, ARC_1_SUMMARY.md, Timeline.md, Critical_Secrets_Tracker.md
 

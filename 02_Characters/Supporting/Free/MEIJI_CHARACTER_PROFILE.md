@@ -743,7 +743,7 @@ AGE_ARC_1: ~34
 - **Rajin is Megami** (Kami's ex-wife, mother of the Kamigami)
 - **The Kamigami are his step-siblings** (through Rajin)
 - **His contingency is programming**, not natural ability
-- **Arjan and Lopney exist** and are Kami's reincarnations
+- **Arjan and Lopney** are Kami's reincarnations (he meets them in Arc 2; learns what they are in Arc 6)
 - **His beliefs were engineered** by Rajin/Kensuke for revenge
 
 ### **What the AUDIENCE Knows (That Meiji Doesn't):**
@@ -758,9 +758,8 @@ AGE_ARC_1: ~34
 ## **THE TRUTH REVEAL**
 
 ### **When He Learns:**
-- **During the final battle** (late story)
-- **Fighting Perlereina** (who absorbed Kami's 40%)
-- **Rajin tells him** before dying at Perlereina's hands
+- **Rajin is Megami:** Arc 5, before the Paladio fight; then she dies for him
+- **He's a weapon:** **Arc 6**, through the **Ryakujin archives** (read by the twins, Marsella and Policía). Rajin **can't** tell him: she never knew his origin (RAJIN profile). In Arc 5 everyone sees the chimera and nobody knows what it means (aligned with ARC_5/ARC_6_SUMMARY, 2026-12-23)
 
 ### **The Revelation:**
 - He's a Ryakujin weapon

@@ -37,7 +37,7 @@
 
 ## ARC 1 BLOCKERS
 
-- [ ] **Does Gallan realize it's Glayne behind Yurisha in Arc 1, or not until Arc 2?**
+- [x] **Does Gallan realize it's Glayne behind Yurisha in Arc 1?** RESOLVED (author, 2026-12-23): **no**. He doesn't see the ellipses, only explosion marks, which tell him nothing
   - Does he recognize the attack style?
   - Or does he stay in denial until confronted?
 

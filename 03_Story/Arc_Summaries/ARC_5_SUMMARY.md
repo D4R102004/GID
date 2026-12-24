@@ -114,7 +114,7 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 
 ### **PART 9 — CLOSING MONTAGE: THE CHARACTERS' ENDINGS**
 - **Peace** between Free, Pristania and Jitsumoto.
-- **Vista Alegre's police free the city** from Kamino's fanatics, **with Hirohiko's help**; **Kouji** is Chief of Police. The fanatics return to Kamino. Free, Pristania and Jitsumoto come to the city in peace and the police accept. **All the organizations now live in Vista Alegre, in harmony.**
+- **Hirohiko frees Vista Alegre** from Kamino's fanatics, **with the police's help** (author, 2026-12-23); **Kouji** is Chief of Police. The fanatics return to Kamino. Free, Pristania and Jitsumoto come to the city in peace and the police accept. **All the organizations now live in Vista Alegre, in harmony.**
 - **Hirohiko goes to Kamino**, reveals himself as Dr. Hero and Kami's son, and takes charge of the city.
 - **Ichiro and Shiro** bury Goro together.
 - **Lyzander confesses to Yonoa.**
@@ -204,7 +204,7 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 ## **CONSISTENCY PASS NEEDED** *(not done yet)*
 
 - **RAJIN_MEGAMI_MEI_DEI_CHARACTER_PROFILE.md:** "Free HQ" should be **Pristania HQ**; her reveal is at the **end of Arc 4**, not the start of Arc 5; her fight with Perlereina and her death as above.
-- **HIROHIKO_DEI:** "something complicated happens" → the Inverse World and the temporal scream; he **helps** the police free Vista Alegre (doesn't free it himself); takes charge of Kamino; the Arc 6 line saying the twins consume the 40% contradicts the Power System (Perlereina absorbed it).
+- **HIROHIKO_DEI:** "something complicated happens" → the Inverse World and the temporal scream; he **frees** Vista Alegre, with the police's help (author, 2026-12-23); takes charge of Kamino; the Arc 6 line saying the twins consume the 40% contradicts the Power System (Perlereina absorbed it).
 - **GALLAN / GLAYNE:** remove the Arc 3 confrontation; add the machine, Gloria, the simultaneous deaths.
 - **MARSELLA:** her final words to Yonoa ("You're too naive…") vs the new version (Yonoa defenseless, Lyon intervenes); the old beat where she examines the twins and deduces they are Kami.
 - **PERLEREINA, DIOMINICIEL:** Paladio and the transfer as above.
@@ -217,6 +217,6 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 ## **OPEN ITEMS**
 
 - **The final technique** against Paladio.
-- **Cristopher's death:** Meiji saw it (end of Arc 4) and Free doesn't know. Does Meiji tell them at the reunion, or wait?
+- ~~**Cristopher's death:** does Meiji tell Free?~~ **Yes** (author, 2026-12-23). Moment to place (the reunion is the natural one)
 - **Protos's sphere breaking** (Kensuke's last gift): a beat for Lyzander?
 - **The vision of the dying brothers:** as boys? With Gloria?

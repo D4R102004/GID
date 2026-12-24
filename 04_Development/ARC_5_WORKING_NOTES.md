@@ -59,7 +59,7 @@
 ## Closing montage: the characters' endings (end of the war)
 - Peace between the organizations.
 - The siblings and the reconciliations (Ichiro and Shiro bury Goro; Lyzander confesses to Yonoa).
-- Vista Alegre's police free the city from Kamino's fanatics **with Hirohiko's help**; **Kouji** is Chief of Police. Kamino's fanatics return home. Free, Pristania and Jitsumoto then come to the city in peace and the police accept. **All the organizations now live in Vista Alegre, in harmony.**
+- Hirohiko frees Vista Alegre from Kamino's fanatics **with the police's help** (author, 2026-12-23); **Kouji** is Chief of Police. Kamino's fanatics return home. Free, Pristania and Jitsumoto then come to the city in peace and the police accept. **All the organizations now live in Vista Alegre, in harmony.**
 - Hirohiko goes to Kamino, reveals himself as Dr. Hero and Kami's son, and takes charge of the city.
 - Claudia wakes. **Yonoa apologizes to Claudia.**
 - **Lopney visits Aoi** and tells her the news (Perlereina's death). Aoi ends up returning to Pristania.
