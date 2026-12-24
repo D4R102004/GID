@@ -68,7 +68,7 @@ AGE_ARC_1: ~36
 | **Lukas** | Senses presence | Karauma contact (Arjan and Iris visit him about the trade) | Survives Goro (sent on) and Perlereina; Karauma's provisional boss |
 | **Rosalía** | Dust that regenerates spirits | TV news anchor | First to fall to Goro |
 | **García** | Monster form (costs him more than he expects) | Karauma's boss | Puts Perlereina on the ropes; knocked out by Glayne's ellipses |
-| **Sadie** | "Maldición": a curse that gives the target an illness (pain, coughing blood, exhaustion) that wears them down over time, like poison in an RPG | Nun | Charges Goro in rage and is taken out |
+| **Sadie** | "Maldición": a curse that gives the target an illness (pain, coughing blood, exhaustion) that wears them down over time, like poison in an RPG. **Temporary**: it wears off with time, and does not end when Sadie falls (author, 2026-12-23) | Nun | Charges Goro in rage, **curses the real Goro**, and is taken out |
 | **Tadeo** | Wings | Shopkeeper | Dies saving Sadie |
 
 Source: ARC_4_SUMMARY (beats 4 and 5, and its notes). With Rosalía gone, nobody can restore the fallen spirits: **they are lost for good** (author, 2026-12-23).
@@ -197,7 +197,7 @@ Modeled on mafias and clandestine armies:
 
 ## **OPEN QUESTIONS**
 
-1. **The spirits:** personalities and looks of all. [TBD: does Sadie's curse end when she falls?]
+1. **The spirits:** personalities and looks of all
 7. ~~**The fallen spirits**~~ RESOLVED: lost for good; no happy-ending revival (author, 2026-12-23)
 2. ~~**Why Perlereina wants Marjenis' body.**~~ RESOLVED: **Why the body:** to build a **robot with Marjenis' ability (Devirtud)** to break the Protos Sphere around Meiji (the original idea, Shigo copying it, died with Shigo). **Free invades before anything is done** (author, 2026-12-23)
 3. **The spirits' rules in combat** (inside/outside, Rosalía): to be set when the Goro fight is written

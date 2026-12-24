@@ -1,5 +1,12 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Sadie curses Goro)
+**Files changed:** MARIANA, GORO profiles, ARC_4_SUMMARY
+
+- **Sadie's curse is temporary:** it wears off with time and does not end when she falls
+- **Sadie curses the real Goro** before she falls; he carries the illness through the reconciliation, L411D and his death
+- **GORO:** removed the stale "Mariana dies afterwards"; placed the Mariana fight before the reconciliation
+
 ## 2026-12-23 (Sadie's curse)
 **Files changed:** MARIANA
 
