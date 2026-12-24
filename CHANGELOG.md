@@ -1,5 +1,12 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Tairin's Arc 2 gaps closed from ARC_2_SUMMARY)
+**Files changed:** TAIRIN, CRISTOPHER profiles
+
+- **"Punching children":** the Arc 2 opening (Cristopher beats Arjan; Tairin scolds him for his history of violence against children)
+- **Lopney "framed":** no single framer; Free's paranoia, her arrest for knocking out Tased, and Shiro (as Kensuke) labelling her the Pristania agent
+- **Gabriella:** Tairin learns on arriving with Free (synced)
+
 ## 2026-12-23 (Sadie curses Goro)
 **Files changed:** MARIANA, GORO profiles, ARC_4_SUMMARY
 

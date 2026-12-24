@@ -601,7 +601,7 @@ Joined Free as one of the very first members alongside:
 **Relationship:**
 - Training under Elysia (but Tairin is his ultimate commander)
 - She catches him doing something dishonorable (Arc 2)
-- **"Punching children"** incident (context TBD in Arc 2)
+- **"Punching children":** the Arc 2 opening: Cristopher knocks Arjan out, accuses him of being a Pristania agent and keeps beating him after winning; Tairin intervenes, scolds him for his history of violence against children and takes Arjan to the infirmary (ARC_2_SUMMARY, beat 1)
 
 **Her Reaction:**
 - **Furious** - dishonor and cruelty trigger her rage
@@ -632,7 +632,7 @@ Joined Free as one of the very first members alongside:
 ### **Lopney (Arc 2):**
 
 **First Impression:**
-- **Framed as a Pristania agent** (by whom? TBD Arc 2)
+- **Taken for a Pristania agent.** **Not a deliberate frame by one person:** Free's paranoia after the attack five years ago makes every stranger a suspect. Lopney is arrested for knocking out Tased (who lured and attacked her), and "Kensuke" (Shiro) labels her "the Pristania agent", using the paranoia as his weapon. Cleared at the end of Arc 2 (ARC_2_SUMMARY, beats 2, 9, 11)
 - Tairin's **hatred of Pristania clouds her judgment**
 - **Utter disgust** - sees Lopney as the enemy
 - Harsh, cold, unforgiving
@@ -735,7 +735,7 @@ Joined Free as one of the very first members alongside:
 **Gabriella's Death:**
 - **Gabriella dies in Arc 4** — Tairin learns she is alive only to lose her again
 - Dies in front of Lyzander, killed by the Emperor Angel (see Gabriella's profile)
-- [TBD: how and when Tairin learns of it, her reaction — see Open Questions]
+- Tairin learns when she arrives with Free (2026-12-23)
 
 **Tairin's Reaction:**
 - Joy and devastation together
@@ -892,10 +892,10 @@ Joined Free as one of the very first members alongside:
 
 ## **OPEN QUESTIONS FOR FUTURE DEVELOPMENT:**
 
-1. **Gabriella in Vista Alegre:** RESOLVED (see Gabriella's profile): captive several months, escaped with Uragaeshi, could not find Free; dies in Arc 4 in front of Lyzander. Remaining: how and when does Tairin learn she was alive and then dead?
+1. **Gabriella in Vista Alegre:** RESOLVED (see Gabriella's profile): captive several months, escaped with Uragaeshi, could not find Free; dies in Arc 4 in front of Lyzander. Tairin learns when she arrives with Free (2026-12-23). Remaining: her reaction
 2. **Uragaeshi's survival:** RESOLVED (URAGAESHI_KEVIN_RAYNOR_CHARACTER_PROFILE.md). Arc 5 reunion with Tairin and Terror: warm, like old friends
-3. **Cristopher incident (Arc 2):** Full context of the "punching children" scene?
-4. **Lopney framing (Arc 2):** Who frames her? How is it resolved?
+3. ~~**Cristopher incident (Arc 2)**~~ RESOLVED: the Arc 2 opening: Cristopher knocks Arjan out, accuses him of being a Pristania agent and keeps beating him after winning; Tairin intervenes, scolds him for his history of violence against children and takes Arjan to the infirmary (ARC_2_SUMMARY, beat 1)
+4. ~~**Lopney framing (Arc 2)**~~ RESOLVED: **Not a deliberate frame by one person:** Free's paranoia after the attack five years ago makes every stranger a suspect. Lopney is arrested for knocking out Tased (who lured and attacked her), and "Kensuke" (Shiro) labels her "the Pristania agent", using the paranoia as his weapon. Cleared at the end of Arc 2 (ARC_2_SUMMARY, beats 2, 9, 11)
 5. **Arc 5 specifics:** How exactly is she defeated? What leads to her finding peace?
 6. **Reconciliation with Terror:** RESOLVED (TERROR_EZEQUIEL_SERRANO_CHARACTER_PROFILE.md): Gabriella's wish to reunite them, relayed by Lyzander, brings them back together in Arc 4
 
