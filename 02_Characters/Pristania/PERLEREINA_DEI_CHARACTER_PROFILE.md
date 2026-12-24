@@ -496,7 +496,7 @@ AGE_ARC_1: ~35
 - She sends him to **tail Derek Guzman**, a Vista Alegre police commander. When the protagonists arrive, he **tails them instead**, and she **grants him the title of 4th Emperor in secret**, so he can keep his undercover role
 - She **commissions Bellsaw** to build him a giant mecha (she gives the design, including its face; Bellsaw does not know who Angel is) and uses it to **destroy Vista Alegre out of hatred**, but **orders Angel not to destroy the hospital** where Claudia lies
 - She **orders him to lure Gabriella and Lyzander into a trap and kill both**, against Diominiciel's ceasefire
-- [TBD: how she feels about her father choosing an outsider over his own children; whether she knew about the romance; her reaction to Angel's death]
+- She **doesn't question her father's choice**. She **didn't know about the romance**. Angel's death makes her **very sad**: he was a devotee of Pristania (author, 2026-12-23)
 
 ### **Sea (Survey Unit S34 - Her Beloved Robot):**
 
@@ -590,10 +590,10 @@ AGE_ARC_1: ~35
 - [TBD: order relative to the Cristopher incident; her reaction to being overruled]
 
 **The trap and Vista Alegre (decided 2026-09-19):**
-- **After the assault and Marjenis' death (author, 2026-10-12): she comes for Marjenis' body.** **Lukas**, Mariana's last spirit, is guarding his grave; **Perlereina beats him but doesn't kill him** (she only wants the body); Mariana survives in a coma (author, 2026-12-23). [TBD: why she wants the body] (MARIANA_CAELESTIS_CHARACTER_PROFILE.md)
+- **After the assault and Marjenis' death (author, 2026-10-12): she comes for Marjenis' body.** **Lukas**, Mariana's last spirit, is guarding his grave; **Perlereina beats him but doesn't kill him** (she only wants the body); Mariana survives in a coma (author, 2026-12-23). **Why the body:** to build a **robot with Marjenis' ability (Devirtud)** to break the Protos Sphere around Meiji (the original idea, Shigo copying it, died with Shigo). **Free invades before anything is done** (author, 2026-12-23) (MARIANA_CAELESTIS_CHARACTER_PROFILE.md)
 - **She hates Vista Alegre**: for her everyone there is guilty of **not supporting Kami while he lived**, and she **hates its police department**
 - Against Diominiciel's ceasefire, she has Angel **lure Gabriella and Lyzander into a trap and kill both**, and uses the mecha Bellsaw built to **destroy a large part of the city**. She orders Angel **not to destroy the hospital** where Claudia lies
-- **Lyzander freezes the mecha and Angel** (Angel dies). [TBD: her reaction; whether she learns Lyzander knows everything about Angel and her role]
+- **Lyzander freezes the mecha and Angel** (Angel dies). Her reaction: **deep sadness** (Angel was a devotee of Pristania) (author, 2026-12-23). [TBD: whether she learns Lyzander knows everything about Angel and her role]
 
 ---
 

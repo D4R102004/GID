@@ -273,7 +273,7 @@ AGE_ARC_1: ~73 (comatose body); sealed at ~18
 **Who knows Jashin exists / survives:**
 - **Kami** (sealed him, moved and visited the body)
 - **Megami** believed he died (Kami's lie), until **Kami's confession** (~33 years before Arc 1): she learns he was sealed and buried alive, goes back to the grave to hug him, and **knows Kami took the body to Pristania** (author). She does **not** know Jashin is inside Gyrus. She dies in Arc 5, before he is freed
-- **The Kamigami:** [TBD: do Diominiciel and Perlereina know whose body is behind the wall?]
+- **The Kamigami:** Diominiciel and Perlereina **do not know** whose body is behind the wall (author, 2026-12-23)
 - **Gyrus:** completely unaware until Arc 6
 
 **Audience:** foreshadowed throughout (black eyes, convenient coincidences, urges, powers when needed), revealed in Arc 6 (Hirohiko's profile)

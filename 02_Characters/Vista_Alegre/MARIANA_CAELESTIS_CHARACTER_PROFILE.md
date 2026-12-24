@@ -187,7 +187,7 @@ Modeled on mafias and clandestine armies:
 ## **OPEN QUESTIONS**
 
 1. **The spirits:** personalities, looks, abilities, and the social roles of Lukas, Rosalía, Samuel and Teresa
-2. **Why Perlereina wants Marjenis' body.** The author is considering Pristania using Devirtud to break the Protos Sphere around Meiji (ARC_3_SUMMARY: Pristania's plan for Meiji). Undecided; the version where Shigo copies Devirtud was rejected (Pristania would not send its only key on missions)
+2. ~~**Why Perlereina wants Marjenis' body.**~~ RESOLVED: **Why the body:** to build a **robot with Marjenis' ability (Devirtud)** to break the Protos Sphere around Meiji (the original idea, Shigo copying it, died with Shigo). **Free invades before anything is done** (author, 2026-12-23)
 3. **The spirits' rules in combat** (inside/outside, Rosalía): to be set when the Goro fight is written
 4. **Iris:** her fate in Arc 4
 5. **Karauma after the assault** (Lukas in charge, Mariana in a coma): what remains of it under the Kamino occupation and in Arc 6
