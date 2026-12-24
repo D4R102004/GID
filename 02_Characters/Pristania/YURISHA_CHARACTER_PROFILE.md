@@ -4,7 +4,7 @@
 ROLE: Minor (Arc 1 antagonist)
 FACTION: None (freelance)
 STATUS: Dies Arc 1
-AGE_ARC_1: Middle-aged (TBD)
+AGE_ARC_1: Middle-aged (exact age not needed; author)
 ---
 
 ---
@@ -13,7 +13,7 @@ AGE_ARC_1: Middle-aged (TBD)
 
 **Full Name:** Shinichi Kyouhei
 **Nickname/Alias:** Yurisha
-**Age:** Middle-aged (exact age TBD)
+**Age:** Middle-aged (exact age not needed; author, 2026-12-23)
 **Occupation:** Professional Assassin (freelance)
 **Status:** Arc 1 main antagonist
 

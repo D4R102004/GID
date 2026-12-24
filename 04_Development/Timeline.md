@@ -345,12 +345,13 @@ All dates are calculated from these reference points.
 ### **Current Ages**
 - **Arjan:** 15 years old
 - **Lopney:** 15 years old
-- **Meiji:** 35 years old (born ~35 years before Arc 1)
-- **Diominiciel:** 45 years old
-- **Hirohiko/Gyrus:** 42 years old
-- **Perlereina:** 36 years old
-- **Gallan:** 40+ years old (veteran)
-- **Glayne:** ~35-40 years old (Gallan's brother)
+- **Meiji:** ~34 (Kami dies when he is 16, 18 years before Arc 1)
+- **Diominiciel:** ~40
+- **Hirohiko/Gyrus:** ~38
+- **Perlereina:** ~35
+- **Gallan:** ~35
+- **Glayne:** ~36
+*(Aligned with the profiles and Quick Ref, 2026-12-23)*
 
 ### **Current Status**
 - Gallan has raised Arjan and Lopney for 15 years on island

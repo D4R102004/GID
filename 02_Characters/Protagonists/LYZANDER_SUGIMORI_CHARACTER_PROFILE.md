@@ -586,15 +586,17 @@ AGE_ARC_1: ~19
 **No Contact:**
 - Don't stay in touch regularly
 - Free's base is hidden
-- Lyon doesn't know Gabriella is alive until Arc 4
+- Lyon doesn't know Gabriella was alive until **Arc 5**, when Lyzander tells him mid-battle (author, 2026-12-23)
 
 ---
 
-**Arc 4 Conflict:**
-- **Lyon has joined Pristania** (spoiler)
-- **Confrontation** between former friends turned enemies
-- **Gabriella dies** in Arc 4 - adds grief and tension to battle
-- **Lyzander must fight Lyon** - devastating
+**Arc 4:**
+- **Lyon has joined Pristania** (spoiler); Lyzander discovers it
+- Lyzander is captured by the police; **Lyon frees him** at the cell (ARC_4_SUMMARY), Lyzander doesn't see Gabriella take him out
+- **Gabriella dies** in Arc 4 - grief that weighs on the Arc 5 fight
+
+**Arc 5:**
+- **Lyzander and Lyon fight**, then **reconcile**: Lyzander tells him Gabriella was alive; Lyon: "That's what she would have wanted" (author, 2026-12-23)
 
 **Resolution:**
 - By series end: **Reconciles with Lyon**
@@ -1057,6 +1059,7 @@ AGE_ARC_1: ~19
 - **Lyzander's role:** Fight Lyon (former best friend)
 - **Confrontation** between friends turned enemies
 - Gabriella's death **adds grief and tension**
+- **Ends reconciled** with Lyon (author, 2026-12-23)
 
 **The Confession:**
 - End of Arc 5: Feelings emerge

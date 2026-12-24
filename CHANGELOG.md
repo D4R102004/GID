@@ -1,5 +1,15 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (profile review)
+**Files changed:** HIROHIKO, GLAYNE, LYZANDER, BELLSAW, YURISHA profiles, Timeline.md
+
+- HIROHIKO: removed "the twins consume Kami's 40% at the end of Arc 5" (Perlereina absorbs it; resurrection in Arc 6); his clinic is in **Kamino**, not Vista Alegre
+- GLAYNE: removed the **Arc 3 confrontation with Gallan** (doesn't exist); his death marked as decided (Arc 5)
+- LYZANDER: Arc 4 has no fight with Lyon (Lyon frees him); **they fight in Arc 5 and reconcile**; Lyon learns Gabriella was alive in **Arc 5**
+- Timeline "Current Ages" aligned with profiles/Quick Ref (Meiji ~34, Diominiciel ~40, Hirohiko ~38, Perlereina ~35, Gallan ~35, Glayne ~36)
+- BELLSAW: 61 confirmed. YURISHA: exact age not needed
+- Kept (author): Marsella's dirty attack and "You're too naive" don't contradict the Arc 5 forgiveness
+
 ## 2026-12-23 (Arc 3: Hirohiko, Ichiro and the Free secret)
 **Files changed:** ARC_3_SUMMARY, ICHIRO, HIROHIKO profiles
 

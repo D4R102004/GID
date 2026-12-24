@@ -4,7 +4,7 @@
 ROLE: Antagonist (Arc 4 main antagonist, with Dragoon and Shigo)
 FACTION: Pristania (Emperor) — infiltrated in Vista Alegre Police
 STATUS: Dies Arc 4
-AGE_ARC_1: 61 [CONFIRM — proposed; Shigeru is now ~62]
+AGE_ARC_1: 61 (confirmed (author, 2026-12-23))
 ---
 
 ---
@@ -14,7 +14,7 @@ AGE_ARC_1: 61 [CONFIRM — proposed; Shigeru is now ~62]
 **Full Name:** James Whannell
 **Codename:** Bellsaw
 **Public Identity:** Commander James Whannell, Vista Alegre Police Department
-**Age:** 61 (Arc 1) [CONFIRM]. Looks older than he is: reads as mid-to-late 60s, frail and worn down, while his contemporary Shigeru still looks robust.
+**Age:** 61 (Arc 1), confirmed: he is old. Looks older than he is: reads as mid-to-late 60s, frail and worn down, while his contemporary Shigeru still looks robust.
 **Occupation:**
 - Commander, Vista Alegre Police Department (one of three commanders; highest rank below Chief Marjenis)
 - Pristania Emperor (mission supervisor, reconnaissance, engineering support)

@@ -548,7 +548,8 @@ AGE_ARC_1: ~38
 
 **Long-Term Plan:**
 - Waiting for Kami's power to be fully destroyed
-- **Arc 5 end:** Arjan and Lopney consume Kami's 40% power, use resurrections, **Kami's power wiped out for good**
+- **Arc 5:** Perlereina absorbs Kami's 40% (Diominiciel as conduit) and dies with it
+- **Arc 6:** Arjan and Lopney use the resurrection on Gallan; **Kami's power wiped out for good** (ARC_6_SUMMARY)
 - **Seal breaks completely**
 - **Arc 6:** Jashin fully becomes free, confronts Gyrus directly
 - **Final antagonist reveal**
@@ -712,8 +713,7 @@ AGE_ARC_1: ~38
 ### **Arc 6 (The Dark God Arises):**
 
 **The Seal Breaks:**
-- Arjan and Lopney consume Kami's 40% power
-- Use resurrections (Gallan dies, they revive him)
+- Arc 6: Arjan and Lopney revive Gallan (Gallan died in Arc 5); the 40% had already died with Perlereina
 - **Kami's power wiped out for good**
 - Jashin's seal completely breaks
 
@@ -1022,7 +1022,7 @@ AGE_ARC_1: ~38
 ### **What Gyrus Knows (Post-Amnesia, Pre-Arc 4):**
 - **Almost nothing about his past**
 - He's a doctor named Yoshikage Araki
-- Lives in Ryakujin ruins, works in Vista Alegre
+- Lives and works in **Kamino** (his clinic); finds the Ryakujin facility on its outskirts
 - Can summon healing spear (doesn't know why)
 - Vaguely remembers having parents
 - Knows Pristania/Free exist, stays uninvolved
