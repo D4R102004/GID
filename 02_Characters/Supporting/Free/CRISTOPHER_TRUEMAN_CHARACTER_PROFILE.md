@@ -539,9 +539,10 @@ AGE_ARC_1: ~25
 - **Why she takes him alive:** Meiji is held inside the Protos Sphere Kensuke cast around him at the end of Arc 2. Perlereina **wrongly believes Meiji can break out of it**, and her plan to force him is to bring a member of Free before him
 - **The torture:** she throws Cristopher to the floor in front of the captive Meiji and **tortures him cruelly**
 - **She breaks:** partway through she realizes she **hates what she is doing**; tears come as she thinks of her father, and of Meiji. She **abruptly leaves the room**. She does not execute him
-- **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** to free Meiji. He succeeds
-- **The bombs:** at that moment it is revealed that Pristania had planted **a set of hidden bombs** in the room. They detonate and Cristopher is **blown to pieces in front of Meiji**
-- [TBD: who planted the bombs and why; whether Perlereina knew about them; whether the hole/explosion has any consequence for Meiji's captivity (he stays captive until Arc 5)]
+- **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** and tries to get Meiji out. **He does not make it in time** (author, 2026-12-23)
+- **The bombs:** **Pristania** had planted **hidden bombs** in the room. **The whole scene was a trap:** if they failed to make Meiji break out, they would blow Cristopher up in front of him (author, 2026-12-23). They detonate and Cristopher is **blown to pieces in front of Meiji**, mid-rescue
+- **Consequence:** none for the captivity. Meiji stays captive until Arc 5
+- [TBD: who in Pristania set the trap; whether Perlereina knew about it when she left the room; what triggers the detonation (timer, someone outside, the breach)]
 
 **His Final Moment:**
 - Heroic sacrifice (complete redemption)
