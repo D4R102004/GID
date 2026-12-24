@@ -216,9 +216,9 @@
 
 ### Arjan & Lopney
 - [ ] **Do they learn Gallan's past from him directly, or from Glayne?**
-- [ ] **Their reaction to learning they ARE the reason the conflict continues**
+- [x] **Their reaction to learning they ARE the reason the conflict continues** — **RESOLVED:** obsolete: the war ends in Arc 5 (author, 2026-12-23)
   - Does this break Arjan's conflict-aversion? Does it harden Lopney?
-- [ ] **Do they forgive Gallan? Timeline of forgiveness?**
+- [x] **Do they forgive Gallan? Timeline of forgiveness?** — **RESOLVED:** nothing to forgive (author, 2026-12-23)
   - Immediately, or after a period of anger and distance?
 
 ### Gallan
@@ -226,7 +226,7 @@
   - Coincidence?
   - Did he know about the cave?
   - Did he know (or suspect) Free would build HQ there?
-- [ ] **What is Gallan's condition during imprisonment?**
+- [x] **What is Gallan's condition during imprisonment?** — **RESOLVED:** long talks alone; Gallan tries to reach Glayne, Glayne only torments him; shown at the Arc 4 wall scene (author, 2026-12-23)
   - Tortured or psychologically tormented by Glayne?
   - Does Gallan try to reach Glayne emotionally during captivity?
 - [ ] **When/how does Gallan reveal his past to the kids — if he gets to do it voluntarily?**

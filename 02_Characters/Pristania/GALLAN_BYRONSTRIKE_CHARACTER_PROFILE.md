@@ -363,13 +363,12 @@ AGE_ARC_1: ~35
 
 ### **Glayne (His Brother):**
 
-**Current Status:** Alive. Pristania Apostle and Perlereina's boyfriend; blames Gallan for Gloria's death. Arc 1 shadow antagonist, confronts Gallan in Arc 3, dies in Arc 5 (see GLAYNE_BYRONSTRIKE profile)
+**Current Status:** Alive. Pristania Apostle and Perlereina's boyfriend; blames Gallan for Gloria's death. Arc 1 shadow antagonist, holds Gallan captive, dies in Arc 5 (no Arc 3 confrontation) (see GLAYNE_BYRONSTRIKE profile)
 
 **Gallan's Feelings:**
 - Guilt for leaving him to care for Gloria alone
 - Guilt for not being there when she died
-- Does he still think about Glayne? Try to contact him?
-- *[Needs development for potential later story beats]*
+- **In captivity:** they spend a lot of time talking alone. **Gallan tries to reach his brother; Glayne only wants to torment him** (author, 2026-12-23)
 
 ### **Aoi (Mizuki Kondo):**
 - Pristania Empress in Kami's time (~6 years older). **Close, with romantic sparks** once both were adults; both abhorred the war, and **stopped it together with Hirohiko**

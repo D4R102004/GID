@@ -1,5 +1,13 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Gallan's captivity; Glayne the uncle)
+**Files changed:** GALLAN, ARC_4_SUMMARY, Open_Questions
+
+- Captivity: long talks alone; Gallan tries to reach Glayne, Glayne only torments him
+- The twins work out Glayne is their uncle at the real Byronstrike mansion; at the wall scene they see the brothers interact
+- GALLAN: removed the stale "confronts Gallan in Arc 3"
+- Closed: forgiveness (nothing to forgive), "the reason the conflict continues" (obsolete)
+
 ## 2026-12-23 (End of Arc 4 order)
 **Files changed:** ARC_4_SUMMARY
 

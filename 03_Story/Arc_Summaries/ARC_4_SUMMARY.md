@@ -111,7 +111,7 @@ The five reach the city where Pristania hides, outnumbered and waiting for a tel
 - **Yonoa vs Bellsaw:** she subdues him; the interrogation ("Kill me." / "Go to hell"); she leaves him **half dead**.
 - **Gallan's captivity is hidden by Perlereina and Glayne**, even from Bellsaw. The address was **written in ink at the entrance**: this was not their house.
 
-**Claudia at the door; the real mansion; Gloria.** Claudia "passes by", knows the Emperor inside is **her father**, calls the paramedics, and stands guard. In the **real Byronstrike mansion** the twins find photos of Glayne, Gallan and Gloria, and the bed where Gloria died: **smoke rises and is gone**. *(Author-only secret: Gloria's spirit is released.)* The twins take the photos of their father as a boy.
+**Claudia at the door; the real mansion; Gloria.** Claudia "passes by", knows the Emperor inside is **her father**, calls the paramedics, and stands guard. In the **real Byronstrike mansion** the twins find photos of Glayne, Gallan and Gloria (**here they work out that Glayne is their uncle**: same surname, the family house (author, 2026-12-23)), and the bed where Gloria died: **smoke rises and is gone**. *(Author-only secret: Gloria's spirit is released.)* The twins take the photos of their father as a boy.
 
 **Bellsaw's death.** He dies on admission at **Claudia's hospital**, with her present, no last words. Claudia's turning point. **Dragoon (Claudia) tells Pristania** the twins were at the family house; that is how Glayne knows.
 
@@ -121,7 +121,7 @@ The five reach the city where Pristania hides, outnumbered and waiting for a tel
 
 **Uragaeshi meets the group** (Angel never hears his name). He spies on the Kamigami house without saying how; prison-like equipment lately; a possible prisoner. He asks them to wait. Lopney asks why he never tipped the police (any tip → the staff is cleared out and nothing is gained). Uragaeshi distrusts everyone.
 
-**The infiltration.** The twins, **Lyzander** (he thinks Meiji may be there) and **Ichiro** go behind his back at night. In Glayne's rooms they hear **Glayne telling Gallan, through a wall, that his children were at their family's house**. Glayne finds them; short clash with Lyzander; **all escape thanks to Lyzander**.
+**The infiltration.** The twins, **Lyzander** (he thinks Meiji may be there) and **Ichiro** go behind his back at night. In Glayne's rooms they hear **Glayne telling Gallan, through a wall, that his children were at their family's house**. The twins, who now know they are brothers, see how they deal with each other: **Gallan tries to reach him; Glayne only torments him**. It reads as something that happens every day (author, 2026-12-23). Glayne finds them; short clash with Lyzander; **all escape thanks to Lyzander**.
 
 **The Kamigami leave their father's house.** The house was **Kami's**. They tell the staff to leave; the staff, all **Kami devotees**, ask if it's Meiji, and stay. The Kamigami move to **another mansion with the same staff**; Ulises is saved by the others' devotion. **Gallan goes straight to Pristania HQ.** Pristania concludes the spy was external. "We'll come back when we win."
 
