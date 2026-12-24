@@ -75,9 +75,9 @@ This is the coda: the arc of the gods after the arc of the humans. The other pro
 
 ### **PART 5 — THE DARK GOD ARISES**
 - **Kami's power is destroyed.** The seal breaks. Perlereina's remains turn to dust.
-- **Jashin is free**, with 100% of his power, and manifests in his own body (~55).
+- **Jashin is free**, with 100% of his power, and manifests in his own body (~55). Until the Inverse World he gets used to his new powers (author, 2026-12-23).
 - **In that window he does almost nothing:** he only realizes he is free.
-- **Gyrus** sees the dust, understands, goes to find the twins, and finds **Gallan**, his best friend, freshly revived.
+- **Gyrus** sees the dust (Perlereina's corpse turns to dust because Kami's power is gone), understands, goes to find the twins, and finds **Gallan**, his best friend, freshly revived.
 - **Gallan goes to find Aoi.**
 
 ### **PART 6 — THE INVERSE WORLD**

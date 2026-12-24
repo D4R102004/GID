@@ -261,7 +261,7 @@
 ### Jashin
 - [ ] **Does Jashin still love Megami/Rajin after everything?**
   - Would he recognize her if they met?
-- [ ] **What are his goals post-awakening beyond freedom?**
+- [x] **What are his goals post-awakening beyond freedom?** — **RESOLVED:** take Gyrus's body and unleash chaos on the world (ARC_6)
 
 ### Minor Characters
 - [x] **Goro Kiryuin's exact Nouryoku name** — **RESOLVED:** Fukusei (GORO profile)
@@ -349,7 +349,7 @@
 
 - [ ] **Jashin's separation from Gyrus** — physical manifestation, visual moment (decided 2026-09-19: Jashin plans to take control of Gyrus's body to unleash chaos; scene to be developed later)
 - [x] **Gyrus vs. Jashin final confrontation** — RESOLVED (2026-10-06): Inverse World duel; Jashin wins, then spends both resurrections reviving Diominiciel and Perlereina (no memories) and dies. See JASHIN_CHARACTER_PROFILE.md
-- [ ] **Story ending** — Arc 6 climax decided (Arjan vs. Lopney duel, Gallan revived, Jashin freed, Jashin's sacrifice). Open: what Jashin does between release and the duel; the aftermath with the revived siblings
+- [ ] **Story ending** — Arc 6 climax decided (Arjan vs. Lopney duel, Gallan revived, Jashin freed, Jashin's sacrifice). Jashin is released after the duel; between his release and the Inverse World he gets used to his new powers (author, 2026-12-23). Open: the aftermath with the revived siblings
 - [x] **How does Gyrus discover what happened?** — He sees Perlereina's corpse turn to dust. He does not know Arjan and Lopney exist; Jashin may guide him — **RESOLVED:** he finds the twins and the freshly revived Gallan (ARC_6)
 - [x] **Whose Nouryoku is the possession of Gallan by Gloria's spirit (Arc 5)?** — No possession ability exists in the files. Glayne's is Ellipse Manipulation (and Arjan already defeated him). Another user? A real spirit? Lopney's nullification ends it — **RESOLVED:** not a Nouryoku: supernatural, Gloria is a vengeful spirit (author, 2026-12-23)
 - [x] **Gallan's resurrection logistics** — his body falls to the sea floor chained to the machine; the Resurrection restores him as he was before death (stabbed; the device reads his pulse). Where/how does he appear so Gyrus finds him? — **RESOLVED:** the resurrection doesn't need the body; he appears before his children (ARC_6; author 2026-12-23)

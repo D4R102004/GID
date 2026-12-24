@@ -1,5 +1,12 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Jashin's goal and window; the dust)
+**Files changed:** ARC_6_SUMMARY, Open_Questions
+
+- Jashin's goal closed from ARC_6: take Gyrus's body and unleash chaos
+- Between his release and the Inverse World, Jashin gets used to his new powers
+- The dust: Perlereina's corpse turns to dust because Kami's power is gone; that is what Gyrus sees
+
 ## 2026-12-23 (Open_Questions cleanup)
 **Files changed:** Open_Questions_REORGANIZED
 
