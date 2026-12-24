@@ -609,7 +609,8 @@ AGE_ARC_1: ~40
 - Sees him as **an asset**, but also **a little as what his father wanted** (Kami sought an outside successor), so he holds **some affection** for him. **An ally at the end of the day**
 - **He does not order the Arc 4 trap.** Perlereina does, through Angel, against his ceasefire, and Angel does not know the ceasefire exists
 - **He learns of it after Angel's death**, at Pristania's war council before Arc 5: the first crack between him and Perlereina (author, 2026-12-23)
-- [TBD: did he know about the mecha Bellsaw built for Perlereina? Does he learn Perlereina used Angel to break his order before his Arc 5 death?]
+- [TBD: did he know about the mecha Bellsaw built for Perlereina? ]
+- **He learns Perlereina used Angel to break his order**, at Pristania's war council after Angel's death (2026-12-23, ARC_4_SUMMARY)
 
 
 ### **The 4 Emperors (Bellsaw, Dragoon, Shigo):**

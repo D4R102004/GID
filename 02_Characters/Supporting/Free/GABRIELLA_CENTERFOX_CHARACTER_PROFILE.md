@@ -239,7 +239,7 @@ AGE_ARC_1: 20
 4. At Perlereina's meeting Pristania learns Gabriella is the Metal Knight. **Perlereina orders Claudia to finish her off; Claudia refuses.** Bellsaw and Diominiciel overrule Perlereina and give Claudia the task of persuading Gabriella to give up. **Diominiciel orders that nothing be done to Gabriella meanwhile**
 5. After the operation Gabriella tells Claudia everything about Free, her duty and her family, and apologizes. Claudia begs her to stop. Gabriella **refuses**
 6. **Perlereina breaks the ceasefire through Angel** (Diominiciel never does; Angel does not know the ceasefire exists); see Death
-[TBD: recovery time before the trap; where she recovers (with Free?)]
+Recovery: **about a week** (time skip 2), at the group's base, Gabriella's abandoned building (ARC_4_SUMMARY). Free has not arrived yet
 
 ### **Death (author-defined):**
 1. After the fall of the Vista Alegre police department, and **on Perlereina's order to kill both Gabriella and Lyzander** (Angel does not know of Diominiciel's ceasefire), **Angel** guides **Lyzander and Gabriella** to a building supposedly holding **intel on an Emperor of Pristania**. **On the way he disappears**, leaving them alone
@@ -258,7 +258,7 @@ AGE_ARC_1: 20
 ### **Aftermath:**
 - **Claudia** goes after Yonoa in revenge for her father's death, starts wanting to kill and doubts mid-fight, and ends up in a **coma**. She wakes **shortly after the Pristania assault** (end of Arc 5), when she learns **everything**: Gabriella's death and how it happened. **Angel is already dead** (he dies in the same Arc 4 finale, frozen by Lyzander)
 - **Lyzander** carries the loss (see his profile). Lyon learns in Arc 5
-- **Tairin** learns her daughter was alive only to lose her again [TBD: how and when she learns]
+- **Tairin** learns her daughter was alive only to lose her again: she arrives with Free through Goro's teleporter, finds her daughter dead and mourns her with Terror and Lyzander (ARC_4_SUMMARY, Part 12)
 - **Terror and Tairin** learn (through Lyzander) that she wished to reunite them. **They get back together, for her**
 
 ---
