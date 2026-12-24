@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Sadie's curse)
+**Files changed:** MARIANA
+
+- **Sadie's "Maldición":** gives the target an illness (pain, coughing blood, exhaustion) that wears them down over time, like RPG poison
+
 ## 2026-12-23 (Sadie, Tadeo, fallen spirits, Iris)
 **Files changed:** MARIANA, IRIS profiles
 
