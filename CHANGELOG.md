@@ -1,5 +1,15 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (author answers on open contradictions)
+**Files changed:** MARSELLA, PERLEREINA, AOI, AIR profiles, GID_QUICK_REF_FINAL.md, ARC_1_SUMMARY.md
+
+- **Nantes:** killed by **Shigeru in person** (SHIGERU version). MARSELLA rewritten: Shigeru stabs him at the door, sends two operatives after her, burns the house
+- **Marsella's stab:** **only to wound**, out of affection for Yonoa (SHIGERU version). Removed "feels genuine satisfaction" from MARSELLA
+- **Cemetery:** Perlereina **lies "No"** and Aoi catches the lie (ARC_4_SUMMARY version). PERLEREINA and AOI aligned
+- **Air:** defeated by **Lopney and Ichiro** (retcon). QUICK REF and AIR aligned
+- **Teleporter:** Gallan powers it **on the island itself**. Stale "away from island" lines in ARC_1_SUMMARY fixed
+- **Who knows about the twins:** no change needed. Pristania learns the kids exist while planning Meiji's capture (Diominiciel's deal with Gallan); what the Kamigami don't know is that they carry Kami's power
+
 ## 2026-12-23 (Cristopher's death)
 **Files changed:** CRISTOPHER, PERLEREINA, MEIJI profiles
 

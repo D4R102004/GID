@@ -166,7 +166,7 @@ AGE_ARC_1: ~41 (about 16 when a 10-year-old Perlereina became her student)
 - **Goro tells her** Shigo will be at the cemetery. She goes
 - Shigo ambushes Arjan and Lopney at a tombstone bearing Gallan's name. **Aoi intervenes and calls a cease-fire**
 - **Perlereina** intervenes too. **Aoi resolves to fight her former student** to stop her, while Shigo leaves with the twins
-- Aoi **does not see** the tombstone with Gallan's name. She **asks Perlereina what she did with Gallan**; Perlereina answers that **he is alive, and the tomb is fake**
+- Aoi **does not see** the tombstone with Gallan's name. She **asks Perlereina what she did with Gallan**; Is he alive? Perlereina **lies: "No."** Aoi **catches the lie** (author, 2026-12-23; matches ARC_4_SUMMARY)
 - **Aoi vs. Perlereina:** an **even fight**, but **Perlereina wins**. She **leaves her alive, unconscious**
 - **Why this fight matters (author):** a **breaking point**. Aoi **coming out of her confusion** and facing her daughter; Perlereina **confronted with the truth of her actions** by her teacher; Perlereina **surpassing her teacher**
 - Perlereina then arrives where Cristopher has just killed Shigo, and captures Cristopher (PERLEREINA_DEI_CHARACTER_PROFILE.md)

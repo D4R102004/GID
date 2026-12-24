@@ -974,7 +974,7 @@ Yurisha is sent specifically to kill Arjan and Lopney, not Gallan. Killing the k
 **End Point:**
 - Still loving father, but forced back into war
 - Made deal with Pristania to keep kids safe
-- Powering teleporter (away from island, with Glayne)
+- Powering teleporter (on the island itself; author 2026-10-09, confirmed 2026-12-23)
 - Kids think he's captured (dramatic irony)
 - Order of events (confirmed): first the deal and the teleporter; later, in Arc 2, Glayne betrays/captures him
 - **Character Question for Arc 2:** Will kids forgive him when truth comes out?
@@ -1127,7 +1127,7 @@ Yurisha is sent specifically to kill Arjan and Lopney, not Gallan. Killing the k
 
 **Character Positions:**
 - **Arjan & Lopney:** Entering Free HQ, think Gallan is prisoner
-- **Gallan:** Powering teleporter, away from island, with Glayne
+- **Gallan:** Powering teleporter, on the island itself
 - **Shiro (as Kensuke):** Inside Free HQ, orchestrating plan
 - **Glayne:** With Gallan, watching teleporter activation
 
@@ -1184,7 +1184,7 @@ Yurisha is sent specifically to kill Arjan and Lopney, not Gallan. Killing the k
 |-----------|--------|----------|-----------|
 | **Arjan** | Alive, entering Free HQ | Free HQ entrance | Thinks Dad captured |
 | **Lopney** | Alive, entering Free HQ | Free HQ entrance | Thinks Dad captured |
-| **Gallan** | Alive, powering teleporter | [Unknown location with Glayne] | Doesn't know kids followed stranger |
+| **Gallan** | Alive, powering teleporter | [Hidden spot on the island] | Doesn't know kids followed stranger |
 | **Yurisha** | Dead | Killed by Glayne | N/A |
 | **Glayne** | Alive, with Gallan | [Unknown location] | Knows kids exist, doesn't know they found Free |
 
