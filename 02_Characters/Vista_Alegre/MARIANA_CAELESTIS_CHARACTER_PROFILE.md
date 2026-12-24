@@ -68,10 +68,10 @@ AGE_ARC_1: ~36
 | **Lukas** | Senses presence | Karauma contact (Arjan and Iris visit him about the trade) | Survives Goro (sent on) and Perlereina; Karauma's provisional boss |
 | **Rosalía** | Dust that regenerates spirits | TV news anchor | First to fall to Goro |
 | **García** | Monster form (costs him more than he expects) | Karauma's boss | Puts Perlereina on the ropes; knocked out by Glayne's ellipses |
-| **Sadie** | "Maldición" | [TBD] | Charges Goro in rage and is taken out |
-| **Tadeo** | Wings | [TBD] | Dies saving Sadie |
+| **Sadie** | "Maldición" | Nun | Charges Goro in rage and is taken out |
+| **Tadeo** | Wings | Shopkeeper | Dies saving Sadie |
 
-Source: ARC_4_SUMMARY (beats 4 and 5, and its notes). With Rosalía gone, nobody can restore the fallen spirits.
+Source: ARC_4_SUMMARY (beats 4 and 5, and its notes). With Rosalía gone, nobody can restore the fallen spirits: **they are lost for good** (author, 2026-12-23).
 
 **What the spirits are:**
 - **Her power itself.** Parts of her, as if your powers had names and could talk to you. **They are not the dead** (unlike the spirits of Masaki or Gloria)
@@ -80,7 +80,7 @@ Source: ARC_4_SUMMARY (beats 4 and 5, and its notes). With Rosalía gone, nobody
 - **Inside her body:** they help her with their different abilities. She can be looking one way while a spirit inside her looks another
 - **Outside her body:** they take **human form**, with **their own personality** and some trait resembling Mariana
 - **Shared field of vision** across all six bodies
-- **Each body has a place in society**, and all serve Mariana. **García** is the boss of Karauma; **Mariana** is the police commander; **Rosalía** is a TV anchor; **Lukas** deals with Karauma's contacts [TBD: Sadie, Tadeo]
+- **Each body has a place in society**, and all serve Mariana. **García** is the boss of Karauma; **Mariana** is the police commander; **Rosalía** is a TV anchor; **Lukas** deals with Karauma's contacts; **Sadie** is a nun; **Tadeo** is a shopkeeper (author, 2026-12-23)
 - She tries to keep her spirits with her, for the advantages it gives
 - **Rosalía** spreads a **dust that regenerates the body of a spirit**. This is **not resurrection**: the spirit never died, it only lost its form. She **cannot revive Mariana**. (Distinct from the gods' Resurrection: Power_System.md)
 - **Death:** when **all** her spirits are gone, **Mariana dies**
@@ -197,8 +197,8 @@ Modeled on mafias and clandestine armies:
 
 ## **OPEN QUESTIONS**
 
-1. **The spirits:** personalities and looks of all; social roles of Sadie and Tadeo; what Sadie's "Maldición" does
-7. **The fallen spirits:** gone for good, or can they come back if Mariana wakes? (Rosalía, who regenerates them, is among the fallen)
+1. **The spirits:** personalities and looks of all; what Sadie's "Maldición" does
+7. ~~**The fallen spirits**~~ RESOLVED: lost for good; no happy-ending revival (author, 2026-12-23)
 2. ~~**Why Perlereina wants Marjenis' body.**~~ RESOLVED: **Why the body:** to build a **robot with Marjenis' ability (Devirtud)** to break the Protos Sphere around Meiji (the original idea, Shigo copying it, died with Shigo). **Free invades before anything is done** (author, 2026-12-23)
 3. **The spirits' rules in combat** (inside/outside, Rosalía): to be set when the Goro fight is written
 4. **Iris:** her fate in Arc 4
@@ -219,6 +219,7 @@ Modeled on mafias and clandestine armies:
 ❌ Revenge as a motive
 ❌ Suspecting Bellsaw
 ❌ Rosalía reviving Mariana or any person
+❌ The fallen spirits coming back (lost for good once Rosalía falls)
 ❌ Anyone knowing García is Mariana (before Arc 4)
 ❌ Karauma knowing DeathCake is Pristania
 

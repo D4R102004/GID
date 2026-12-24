@@ -1,5 +1,12 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Sadie, Tadeo, fallen spirits, Iris)
+**Files changed:** MARIANA, IRIS profiles
+
+- **Sadie** is a nun; **Tadeo** is a shopkeeper
+- **The fallen spirits are lost for good** (Rosalía, who regenerated them, fell); no happy-ending revival
+- **Iris** runs Karauma alongside Lukas
+
 ## 2026-12-23 (Mariana's spirits synced with Arc 4)
 **Files changed:** MARIANA, IRIS profiles, ARC_4_SUMMARY
 

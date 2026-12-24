@@ -3,7 +3,7 @@
 ---
 ROLE: Ally (Arc 4)
 FACTION: Vista Alegre Police (Lieutenant under Mariana) / Karauma (member; later its leader)
-STATUS: Survives; Commander under Chief Kouji Morales. [TBD: her place in Karauma now that Lukas lives and runs it] (2026-12-23)
+STATUS: Survives; Commander under Chief Kouji Morales. In Karauma she works **alongside Lukas** (author, 2026-12-23)
 AGE_ARC_4: ~17 (Ichiro's age)
 ---
 
