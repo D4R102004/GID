@@ -229,7 +229,7 @@ Yonoa recovers throughout (beat 12).
 
 **Lyzander:** Perlereina's capture target twice (S34, the clinic). Cares for Yonoa; through Kamino's eyes he begins to understand Kami and his father's pain. Hears his grandfather celebrated as a hero of Kami. Discovers Lyon is in Pristania.
 
-**Ichiro:** **Gives Lopney his knife** (author, 2026-12-23; exact moment to place; it becomes her modified knife in Arc 4). The team's trickster: feelings for Lopney, cat and mouse with Yonoa. Nearly killed shielding Lopney. Fails to sabotage Mauricio; holds Lyon at knifepoint; loses to his father and is told to come home.
+**Ichiro:** **Gives Lopney his knife** (author, 2026-12-23): **in Kamino, before the race**, so she has something to defend herself with; it becomes her modified knife in Arc 4. The team's trickster: feelings for Lopney, cat and mouse with Yonoa. Nearly killed shielding Lopney. Fails to sabotage Mauricio; holds Lyon at knifepoint; loses to his father and is told to come home.
 
 **Mauricio (arc boss):** The clean version of Kami's ideal. Grants the wish to his enemies because it's tradition, and dies for it at the hands of Kami's own organization, without his car.
 

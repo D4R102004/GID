@@ -92,7 +92,7 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 - Free captures **Diominiciel**, still shattered. Present: Meiji, Yonoa (recovering), Lyzander, Ichiro. The Land group is out of action.
 - Free calls Perlereina to surrender: **Diominiciel in exchange for Megami**, plus amnesty.
 - Perlereina accepts the exchange, then vanishes with Diominiciel.
-- While they are gone: **Meiji learns Rajin is Megami**, and **Meiji reunites with everyone**, Lyzander included. **The twins arrive.**
+- While they are gone: **Meiji learns Rajin is Megami**, and **Meiji reunites with everyone**, Lyzander included, and **tells them of Cristopher's death** (author, 2026-12-23). **The twins arrive.**
 
 ### **PART 7 — PALADIO**
 - Perlereina and Diominiciel reappear with **the machine and Kami's corpse**. Diominiciel acts as the bridge: **he dies and turns to dust; Kami's corpse also turns to dust**. The power passes to Perlereina.
@@ -217,6 +217,6 @@ Free, with the five protagonists and Gyrus, storms Pristania's hidden sanctuary 
 ## **OPEN ITEMS**
 
 - **The final technique** against Paladio.
-- ~~**Cristopher's death:** does Meiji tell Free?~~ **Yes** (author, 2026-12-23). Moment to place (the reunion is the natural one)
+- ~~**Cristopher's death:** does Meiji tell Free?~~ **Yes** (author, 2026-12-23). At the reunion, as he is freed (author, 2026-12-23)
 - **Protos's sphere breaking** (Kensuke's last gift): a beat for Lyzander?
 - **The vision of the dying brothers:** as boys? With Gloria?

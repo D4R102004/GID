@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Cristopher's news; the knife)
+**Files changed:** ARC_5_SUMMARY, ARC_3_SUMMARY
+
+- Meiji tells Free of Cristopher's death at the reunion, as he is freed
+- Ichiro gives Lopney his knife in Kamino, before the race
+
 ## 2026-12-23 (Open_Questions: 4 more resolved)
 **Files changed:** Open_Questions_REORGANIZED
 
