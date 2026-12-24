@@ -32,7 +32,7 @@
 
 ### **Core Premise**
 
-Arjan and Lopney (both 15) have lived their entire lives on an isolated tropical island with their adoptive father Gallan, unaware of his dark past as a Pristania Apostle or the supernatural faction war that once consumed the world. When a professional assassin named Yurisha attacks them, their island sanctuary is shattered, forcing them to confront deadly violence for the first time. 
+Arjan and Lopney (both 15) have lived their entire lives on an isolated tropical island with their adoptive father Gallan, unaware of his dark past as a Pristania Apostle (they know the world's general history: Pristania, Free, Kami, Meiji, the war; not their own place in it) or the supernatural faction war that once consumed the world. When a professional assassin named Yurisha attacks them, their island sanctuary is shattered, forcing them to confront deadly violence for the first time. 
 
 Months later, when Gallan mysteriously departs, the siblings discover a stranger searching their home and overhear a phone call suggesting their father has been captured. Following the stranger through the forest at night, they unwittingly discover Free's hidden headquarters built into the island's cliffs—entering a world of supernatural conflict they never knew existed.
 
@@ -974,7 +974,7 @@ Yurisha is sent specifically to kill Arjan and Lopney, not Gallan. Killing the k
 **End Point:**
 - Still loving father, but forced back into war
 - Made deal with Pristania to keep kids safe
-- Powering teleporter (away from island, with Glayne)
+- Powering teleporter (on the island itself; author 2026-10-09, confirmed 2026-12-23)
 - Kids think he's captured (dramatic irony)
 - Order of events (confirmed): first the deal and the teleporter; later, in Arc 2, Glayne betrays/captures him
 - **Character Question for Arc 2:** Will kids forgive him when truth comes out?
@@ -1127,7 +1127,7 @@ Yurisha is sent specifically to kill Arjan and Lopney, not Gallan. Killing the k
 
 **Character Positions:**
 - **Arjan & Lopney:** Entering Free HQ, think Gallan is prisoner
-- **Gallan:** Powering teleporter, away from island, with Glayne
+- **Gallan:** Powering teleporter, on the island itself
 - **Shiro (as Kensuke):** Inside Free HQ, orchestrating plan
 - **Glayne:** With Gallan, watching teleporter activation
 
@@ -1184,7 +1184,7 @@ Yurisha is sent specifically to kill Arjan and Lopney, not Gallan. Killing the k
 |-----------|--------|----------|-----------|
 | **Arjan** | Alive, entering Free HQ | Free HQ entrance | Thinks Dad captured |
 | **Lopney** | Alive, entering Free HQ | Free HQ entrance | Thinks Dad captured |
-| **Gallan** | Alive, powering teleporter | [Unknown location with Glayne] | Doesn't know kids followed stranger |
+| **Gallan** | Alive, powering teleporter | [Hidden spot on the island] | Doesn't know kids followed stranger |
 | **Yurisha** | Dead | Killed by Glayne | N/A |
 | **Glayne** | Alive, with Gallan | [Unknown location] | Knows kids exist, doesn't know they found Free |
 

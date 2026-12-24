@@ -156,7 +156,7 @@ AGE_ARC_1: An android; looks mid-to-late 20s. Built by Diominiciel after Sea and
 - Admires his idea of improving the world, known through Pristania and Diominiciel
 
 ### **Arjan and Ichiro Kiryuin:**
-- **Defeated by Arjan and Ichiro** after the assault on Vista Alegre. **Ichiro destroys him** (Arc 4). To Ichiro this is not murder: Air is not a person, and piercing the core is the only way to stop him
+- **Defeated by Lopney and Ichiro** (retcon, author 2026-12-23) after the assault on Vista Alegre. **Ichiro destroys him** (Arc 4). To Ichiro this is not murder: Air is not a person, and piercing the core is the only way to stop him
 
 ---
 
@@ -167,7 +167,7 @@ AGE_ARC_1: An android; looks mid-to-late 20s. Built by Diominiciel after Sea and
 
 ### **Arc 4 - "Into the City of the Misbegotten":**
 - **The assault on the Vista Alegre police:** he **infiltrates the headquarters**, **lets the rest of Pristania in**, and takes charge of **fighting the police officers**
-- **After the assault** (in the final stretch of Arc 4; details to come from the author): **defeated by Arjan and Ichiro**. **Ichiro destroys him** by piercing his core. **Not murder** (author): Air is not a person, and there is no other way to defeat him
+- **After the assault** (in the final stretch of Arc 4; details to come from the author): **defeated by Lopney and Ichiro**. **Ichiro destroys him** by piercing his core. **Not murder** (author): Air is not a person, and there is no other way to defeat him
 - Happens **just before Ichiro's evolution** (完全催眠; ICHIRO_KIRYUIN_CHARACTER_PROFILE.md)
 
 ---

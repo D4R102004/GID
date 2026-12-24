@@ -368,12 +368,11 @@ AGE_ARC_2: 38-40
 - Rumor reaches operatives: "A Bakuzoku hypnotized a woman, fathered a child"
 
 **The Attack - Nantes' Death:**
-- Two Jitsumoto operatives arrive at Marsella's house
+- **Shigeru himself** arrives at Marsella's house with his men (author, 2026-12-23; matches SHIGERU profile)
 - **Nantes answers the door** (could speak by then)
-- Operatives attack immediately
-- **Nantes mortally wounded**
-- Final words: Screams for Marsella and Lyon to flee
-- **Dies at his own doorstep**
+- Shigeru stabs him instantly with his Nouryoku (hand turned into a blade-like wing), without a word
+- Final words: Nantes screams for Marsella and Lyon to flee
+- Shigeru sends **two operatives** after "her", **finishes Nantes off** and burns the house down in his phoenix form
 
 **Marsella's Desperate Choice:**
 - Hearing Nantes' scream, grabs baby Lyon, runs
@@ -680,12 +679,11 @@ AGE_ARC_2: 38-40
 - Shows responsibility and seriousness
 - **No one suspects** her true feelings
 
-**The Kill (End of Arc 2):**
+**The Stab (End of Arc 2):**
 - **Stabs him in the back** (literal)
 - In front of Yonoa during climax
 - "That was for my husband."
-- **Feels genuine satisfaction**
-- Years of patient hatred finally released
+- **Only to wound, not to kill** (author, 2026-12-23): out of her real affection for Yonoa. She tells herself it's to avoid sinking to his level. Shigeru still dies, spending his last strength on the phoenix that saves Yonoa (SHIGERU profile)
 
 **After His Death:**
 - Satisfied, relieved

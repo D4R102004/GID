@@ -330,10 +330,11 @@ After Ichiro fled home at age 14:
 **The Rescue:**
 - **Meiji flew overhead**, saw him dying on the road
 - Took him to **Dr. Araki's clinic** (Kamino outskirts)
-- Ichiro was saved, they began talking
+- Ichiro was saved, they began talking. Meiji **came and went** (mostly at night, Kamino hates him) and **gave Araki no name** (author, 2026-12-21)
 - **Realized they had much in common**
 - Meiji invited him to Free HQ
 - Flew together to the island
+- **Arc 3:** Ichiro and Araki **recognize each other** at the clinic. Araki asks about "your friend, the one who came to see you"; Ichiro dodges (it was Meiji). Araki is Hirohiko, Kami's son: neither knows (ARC_3_SUMMARY, beat 5)
 
 **Their Bond:**
 - **What Ichiro Admires:** Meiji's fight for free will and self-determination

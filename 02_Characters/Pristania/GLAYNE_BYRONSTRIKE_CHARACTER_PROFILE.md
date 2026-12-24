@@ -469,8 +469,7 @@ Learning Gallan found happiness through the kids — "He doesn't get to rebuild 
 ### **Does Gallan Know?**
 
 **In Arc 1:**
-- Unclear if Gallan realizes **Glayne** is behind this
-- May recognize the **ellipse power** if he sees evidence
+- Gallan does **not** realize **Glayne** is behind this: he never sees the ellipses, only **explosion marks** (author, 2026-12-23)
 - May suspect but not confirm
 - [Your call - does Gallan put it together, or is he in the dark until Arc 3?]
 
@@ -637,7 +636,7 @@ Learning Gallan found happiness through the kids — "He doesn't get to rebuild 
 ## **OPEN QUESTIONS FOR LATER DEVELOPMENT:**
 
 1. **How did Glayne discover the island?** (Plot-relevant, complicated reason)
-2. **Does Gallan realize it's Glayne in Arc 1?** (Or does he not know until Arc 3?)
+2. ~~**Does Gallan realize it's Glayne in Arc 1?**~~ No: he only sees explosion marks (2026-12-23)
 3. **How much does Perlereina know about his vendetta?** (Supportive? Unaware? Concerned?)
 4. **Arc 3 confrontation details:** What happens when the brothers finally clash?
 5. **Arc 5 battle specifics:** Ellipse vs. Sphere - how does this play out?

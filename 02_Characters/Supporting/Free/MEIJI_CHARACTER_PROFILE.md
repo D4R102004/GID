@@ -11,7 +11,7 @@ AGE_ARC_1: ~34
 
 ## **BASIC INFO**
 
-**Full Name:** Meiji (芽生二 - "Second Sprout")
+**Full Name:** Meiji Sugimori (芽生二 - "Second Sprout"); surname from Kensuke Sugimori, who raised him. Lyzander carries it from him
 **Nickname:** Psycho (最高 - "Supreme")
 **Age:** ~34 years old (Arc 1 start)
 **Status:** Founder and leader of Free, Kami's killer, Ryakujin weapon (unaware)
@@ -48,7 +48,7 @@ AGE_ARC_1: ~34
 - Became a "god-killer" overnight
 - Immediate emotional aftermath: shock, horror, emptiness
 
-**Age 17-20:** The 3-Year War (Pristania vs. Free)
+**Age 16-19:** The 3-Year War (Pristania vs. Free)
 - Reluctant leader watching colleagues die
 - Witnessed brutal atrocities on both sides
 - Grew increasingly anguished and isolated
@@ -58,7 +58,7 @@ AGE_ARC_1: ~34
 - Influenced by Rajin's grief and his own exhaustion
 - Sees it as necessary, not defeat
 
-**Age 20-34:** 15 years of cold war peace
+**Age 19-34:** 15 years of cold war peace
 - Became increasingly reclusive and hermit-like
 - Found some happiness (boyfriend, adopted son, friends)
 - Secluded from best friend for 15 years (story-relevant)
@@ -267,7 +267,7 @@ AGE_ARC_1: ~34
 
 **Activation Trigger:**
 - Detects Kami's or Jashin's power signature
-- **Will activate against Arjan/Lopney** (they carry Kami's fragments)
+- **Reacts to Arjan/Lopney** (they carry Kami's fragments) **only when Kami's power is AWAKE in them** (Arc 5). Dormant in Arcs 1-4, so meeting them in Arc 2 triggers nothing (author, 2026-12-21)
 - **Will activate against Perlereina** (if she absorbs Kami's 40%)
 
 **Transformation:**
@@ -442,7 +442,7 @@ AGE_ARC_1: ~34
 - Meiji has been Pristania's captive since the end of Arc 2, held inside Kensuke's Protos Sphere (freed in Arc 5)
 - **Cristopher is captured holding off Perlereina so Arjan and Lopney can escape**
 - Perlereina, wrongly believing Meiji can break the sphere, brings Cristopher before him and **tortures him in front of Meiji**, then breaks down and leaves the room
-- Half dead, Cristopher **breaks a hole in the wall to free Meiji**; hidden Pristania bombs detonate and **he dies in front of Meiji**
+- Half dead, Cristopher **breaks a hole in the wall and tries to get Meiji out**; before he can, Pristania's **timed bombs** (a trap: if Meiji didn't break out, Cristopher would die in front of him) detonate and **he dies in front of Meiji**. Meiji stays captive
 - **One of the saddest moments in the story**
 - Compounds his existing grief (Kami, the war, now Cristopher)
 - *(Full scene: PERLEREINA_DEI_CHARACTER_PROFILE.md, "The Cristopher Incident")*
@@ -450,10 +450,10 @@ AGE_ARC_1: ~34
 
 ### **His Adopted Son:**
 
-**Identity:** One of the 5 main characters (to be profiled later)
+**Identity:** Lyzander Sugimori (LYZANDER_SUGIMORI_CHARACTER_PROFILE.md)
 
 **Background:**
-- **War victim** - adopted after the 3-Year War
+- **War victim** - found as a baby during the 3-Year War, in a town razed by a Free-Pristania battle (Lyzander profile)
 - Represents Meiji's attempt to do good after causing so much death
 - Parental relationship (not just symbolic)
 
@@ -608,7 +608,7 @@ AGE_ARC_1: ~34
 
 ### **His Role:**
 
-**As Leader (Age 17-20):**
+**As Leader (Age 16-19):**
 - **Reluctant participant** - didn't want war
 - **Witnessed colleagues die** - people he cared about
 - **Commanded forces** - many died under his orders
@@ -743,14 +743,14 @@ AGE_ARC_1: ~34
 - **Rajin is Megami** (Kami's ex-wife, mother of the Kamigami)
 - **The Kamigami are his step-siblings** (through Rajin)
 - **His contingency is programming**, not natural ability
-- **Arjan and Lopney exist** and are Kami's reincarnations
+- **Arjan and Lopney** are Kami's reincarnations (he meets them in Arc 2; learns what they are in Arc 6)
 - **His beliefs were engineered** by Rajin/Kensuke for revenge
 
 ### **What the AUDIENCE Knows (That Meiji Doesn't):**
 - His entire existence was designed to kill Kami
 - His ideology, while genuine to him, was cultivated
 - He's fighting for free will while being the ultimate puppet
-- Meeting Arjan/Lopney will trigger his contingency (foreshadowing)
+- Arjan/Lopney carry Kami's power: once it awakens (Arc 5), his contingency can react to them
 - His mother is Kami's widow (the irony is devastating)
 
 ---
@@ -758,9 +758,8 @@ AGE_ARC_1: ~34
 ## **THE TRUTH REVEAL**
 
 ### **When He Learns:**
-- **During the final battle** (late story)
-- **Fighting Perlereina** (who absorbed Kami's 40%)
-- **Rajin tells him** before dying at Perlereina's hands
+- **Rajin is Megami:** Arc 5, before the Paladio fight; then she dies for him
+- **He's a weapon:** **Arc 6**, through the **Ryakujin archives** (read by the twins, Marsella and Policía). Rajin **can't** tell him: she never knew his origin (RAJIN profile). In Arc 5 everyone sees the chimera and nobody knows what it means (aligned with ARC_5/ARC_6_SUMMARY, 2026-12-23)
 
 ### **The Revelation:**
 - He's a Ryakujin weapon
@@ -830,10 +829,8 @@ AGE_ARC_1: ~34
 
 ### **His Relationship to Arjan/Lopney:**
 
-**When They Meet:**
-- **His contingency will activate** (they carry Kami's power)
-- **Foreshadowing:** Reveals their true nature
-- **Meiji's confusion:** "Why is this happening again?"
+**When They Meet (Arc 2):**
+- **Nothing happens:** Kami's power is dormant in them, and the contingency only reacts to an awake god-tier power (author, 2026-12-21)
 - **Audience knows:** They're Kami's reincarnations
 
 **His Reaction:**

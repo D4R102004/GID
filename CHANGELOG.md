@@ -1,5 +1,57 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Arc 3: Hirohiko, Ichiro and the Free secret)
+**Files changed:** ARC_3_SUMMARY, ICHIRO, HIROHIKO profiles
+
+- FIXED: Ichiro was saved two years ago at Dr. Araki's (= Hirohiko's) clinic, but met "Dr. Hero" as a stranger in Arc 3. Now they **recognize each other**; Araki asks about "your friend, the one who came to see you" (Meiji, who visited at night and gave no name); Ichiro dodges
+- FIXED: "Hirohiko knows Lyzander is from Free" had no source. Now: on arrival the group gives a **half-truth** (attacked at sea, looking for their fathers); Hirohiko **adds up clues** (Ichiro's dodge, the twins seeing the facility, Lyzander's reactions) and asks Lyzander, who **confesses they're from Free** (not that he is Meiji's son). Hirohiko doesn't care. He does **not** know the twins' power is Kami's (amnesia)
+
+## 2026-12-23 (author answers, round 2)
+**Files changed:** ARC_3/ARC_5_SUMMARY, ARC_5_WORKING_NOTES, SHIRO, MEIJI, GLAYNE profiles, Open_Questions
+
+- **Vista Alegre:** **Hirohiko frees it, with the police's help** (ARC_5 aligned with Quick Ref, Timeline, HIROHIKO, KOUJI)
+- **Goro:** dies **without knowing** Shiro is alive; Shiro watches and lets him go. SHIRO's three "Goro learns the truth" passages fixed
+- **Meiji learns he is a weapon in Arc 6** (Ryakujin archives). Rajin could not tell him in Arc 5: she never knew his origin. MEIJI aligned
+- **Ellipses:** Gallan doesn't recognize Glayne because he **never sees the ellipses**, only explosion marks. Open question closed
+- **Cristopher's death:** Meiji **does** tell Free (moment to place)
+- **Ichiro's knife:** he gives it to Lopney in Arc 3 (moment to place); beat noted in ARC_3_SUMMARY
+- **Mariana and Lukas live** (too many deaths). Perlereina beats Lukas at Marjenis' grave but doesn't kill him (she only wants the body); Mariana survives in a coma; Lukas runs Karauma. Aligned: MARIANA, PERLEREINA, MARJENIS, IRIS, Quick Ref, Timeline, Factions, Open Questions, ARC_4. Iris's succession via a dying Lukas dropped
+- STILL OPEN: Paladio's final technique
+
+## 2026-12-23 (author answers on open contradictions)
+**Files changed:** MARSELLA, PERLEREINA, AOI, AIR, GALLAN profiles, GID_QUICK_REF_FINAL.md, ARC_1_SUMMARY.md, Timeline.md, Critical_Secrets_Tracker.md
+
+- **Nantes:** killed by **Shigeru in person** (SHIGERU version). MARSELLA rewritten: Shigeru stabs him at the door, sends two operatives after her, burns the house
+- **Marsella's stab:** **only to wound**, out of affection for Yonoa (SHIGERU version). Removed "feels genuine satisfaction" from MARSELLA
+- **Cemetery:** Perlereina **lies "No"** and Aoi catches the lie (ARC_4_SUMMARY version). PERLEREINA and AOI aligned
+- **Air:** defeated by **Lopney and Ichiro** (retcon). QUICK REF and AIR aligned
+- **Teleporter:** Gallan powers it **on the island itself**. Stale "away from island" lines in ARC_1_SUMMARY fixed
+- **What the twins know (author):** they know the **general history** (Pristania, Free, Kami, Meiji, the war), as Gallan names them in Ch. 2; they don't know **their own place in it** (Gallan's past, why they hide, who is after them). GALLAN's "never says Pristania" fixed; Timeline, Secrets Tracker and ARC_1 aligned. Ch. 2 prose unchanged
+- **Who knows about the twins:** no change needed. Pristania learns the kids exist while planning Meiji's capture (Diominiciel's deal with Gallan); what the Kamigami don't know is that they carry Kami's power
+
+## 2026-12-23 (Cristopher's death)
+**Files changed:** CRISTOPHER, PERLEREINA, MEIJI profiles
+
+- DECIDED (author): the bombs were **Pristania's trap**: if Meiji did not break out, Cristopher would be blown up in front of him
+- CORRECTED: Cristopher **does not free Meiji**. He opens a hole in the wall and tries to get him out; the bombs go off first. Meiji stays captive until Arc 5
+- DECIDED (author): the trap was set by **Pristania as a whole** (deliberately no single name). **Perlereina, Diominiciel and Glayne knew.** Trigger: **a timer**. Perlereina leaves because she can't bear torturing someone in front of another; she knows the bombs will go off
+
+## 2026-12-21 (Meiji's contingency rule)
+**Files changed:** MEIJI profile, Power_System.md, GID_MASTER_LORE.md
+
+- CLARIFIED (author): the contingency reacts only to an **awake** god-tier power. Kami's power is **dormant** in Arjan and Lopney until Arc 5, so meeting Meiji in Arc 2 triggers nothing. Removed "will activate when they meet / 'Why is this happening again?'"
+
+## 2026-12-21 (Free founding timeline)
+**Files changed:** URAGAESHI, ELYSIA, MEIJI, LYZANDER profiles, Timeline.md
+
+**Decisions (author):**
+- FIXED: Policia (21) was born before Free was founded (~19 years before Arc 1), but Elysia and Uragaeshi "met inside Free". Now **they met in Vista Alegre before Free existed** (he became interested in her power; a working relationship that escalated) and **joined Free together**. Policia born before Free, Suilan inside it
+- The original Elite stays old friends: **two couples who arrived at the founding** (Tairin–Terror, Elysia–Uragaeshi); the friendship of the four was born inside Free and the 3-Year War. Both couples break because of Pristania and reunite at the end (Arc 4 / Arc 5)
+- CORRECTED: Meiji's war ages 17-20 → **16-19** (Kami dies when he is 16; treaty at 19); peace 19-34 (Meiji profile, Timeline)
+- CHANGED: why Meiji adopts Lyzander. Removed "wanted a son / knew a biological child would be difficult (being gay)" (an adult's reasoning; Meiji was ~16). Now: he found him in the rubble and couldn't leave him there (Lyzander profile)
+- ADDED: Meiji's full name is **Meiji Sugimori** (from Kensuke, who raised him); Lyzander carries it from him
+- CORRECTED: Meiji's profile said Lyzander was adopted "after the 3-Year War"; Lyzander's profile has him found as a baby during it. Now "during"; adopted son named
+
 ## 2026-10-13 (Aoi profile)
 **Files changed:** AOI_MIZUKI_KONDO_CHARACTER_PROFILE.md (new, 02_Characters/Supporting/Vista_alegre/), Factions.md, SHIGO, PERLEREINA, GALLAN, HIROHIKO, GORO profiles, GID_QUICK_REF_FINAL.md
 

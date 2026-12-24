@@ -722,7 +722,7 @@ The Ryakujin send all three to different human cities to test their combat effec
 **Arc Question:**
 - What happens if he learns he's a weapon?
 - Will he meet the Kamigami (his adoptive step-siblings)?
-- Will Arjan/Lopney trigger his contingency power?
+- ~~Will Arjan/Lopney trigger his contingency power?~~ RESOLVED (2026-12-21): only once Kami's power awakens in them (Arc 5); dormant before, nothing happens
 
 ---
 

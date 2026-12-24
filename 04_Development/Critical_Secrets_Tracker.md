@@ -422,7 +422,7 @@
 ### **WHO DOESN'T KNOW:**
 - **Pristania** (searching for Free HQ, can't find it)
 - **Gallan** (lives on the island, unaware)
-- **Arjan & Lopney** (don't even know Free exists)
+- **Arjan & Lopney** (know Free exists as general history, not that its HQ is on their island)
 - **Jitsumoto** (neutral, but doesn't know the location)
 
 ### **WHO COULD DISCOVER IT:**

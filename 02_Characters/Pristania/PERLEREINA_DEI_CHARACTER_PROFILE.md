@@ -517,7 +517,7 @@ AGE_ARC_1: ~35
 - Kami put her under Aoi at **~10** (Aoi ~16, a dojo yaburi he had beaten and recruited). Aoi **trained her into the fighter she is**
 - Grudging at first, then **like mother and daughter**. Perlereina showed Aoi there was more to life than fighting; Aoi's Nouryoku awoke during their bond
 - **Fall-out after Kami's death**, over the war; Aoi stopped it with Gallan and Hirohiko and resigned. No contact since. Perlereina's lingering affection let Shigo rise to Emperor
-- **Arc 4, the cemetery:** Aoi asks what she did with Gallan; Perlereina tells her **he is alive and the tomb is fake**. An even fight; **Perlereina surpasses her teacher** and leaves her alive, unconscious. A breaking point: her teacher confronts her with the truth of her actions
+- **Arc 4, the cemetery:** Aoi asks what she did with Gallan; Is Gallan alive? Perlereina **lies: "No."** Aoi **catches the lie** (author, 2026-12-23; matches ARC_4_SUMMARY). An even fight; **Perlereina surpasses her teacher** and leaves her alive, unconscious. A breaking point: her teacher confronts her with the truth of her actions
 - Profile: 02_Characters/Supporting/Vista_alegre/AOI_MIZUKI_KONDO_CHARACTER_PROFILE.md
 
 ---
@@ -568,8 +568,9 @@ AGE_ARC_1: ~35
 - **Why she takes him alive:** Meiji is held inside the Protos Sphere Kensuke cast around him at the end of Arc 2. Perlereina **wrongly believes Meiji can break out of it**, and her plan to force him is to bring a member of Free before him
 - **The torture:** she throws Cristopher to the floor in front of the captive Meiji and **tortures him cruelly**
 - **She breaks:** partway through she realizes she **hates what she is doing**; tears come as she thinks of her father, and of Meiji. She **abruptly leaves the room**. She does not execute him
-- **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** to free Meiji. He succeeds
-- **The bombs:** at that moment it is revealed that Pristania had planted **a set of hidden bombs** in the room. They detonate and Cristopher is **blown to pieces in front of Meiji**
+- **Cristopher's last act:** half dead, he pulls himself up and uses his strength to **punch a hole in the wall** and tries to get Meiji out. **He does not make it in time**
+- **The bombs:** **timed bombs** hidden in the room. **The whole scene was Pristania's trap**: if Meiji did not break out, Cristopher would be blown up in front of him. Set by Pristania as a whole (deliberately no single name). **Perlereina, Diominiciel and Glayne knew.** They detonate and Cristopher is **blown to pieces in front of Meiji**, mid-rescue
+- **Her moment of humanity:** what she can't bear is **torturing a person in front of another**; that is why she leaves. She knows the bombs will go off (author, 2026-12-23)
 - [TBD: who planted the bombs and why; whether Perlereina knew about them; whether the hole/explosion has any consequence for Meiji's captivity (he stays captive until Arc 5)]
 
 **Impact:**
@@ -590,7 +591,7 @@ AGE_ARC_1: ~35
 - [TBD: order relative to the Cristopher incident; her reaction to being overruled]
 
 **The trap and Vista Alegre (decided 2026-09-19):**
-- **After the assault and Marjenis' death (author, 2026-10-12): she comes for Marjenis' body.** **Lukas**, Mariana's last spirit, is guarding his grave; **Perlereina kills him**, and Mariana dies. [TBD: why she wants the body] (MARIANA_CAELESTIS_CHARACTER_PROFILE.md)
+- **After the assault and Marjenis' death (author, 2026-10-12): she comes for Marjenis' body.** **Lukas**, Mariana's last spirit, is guarding his grave; **Perlereina beats him but doesn't kill him** (she only wants the body); Mariana survives in a coma (author, 2026-12-23). [TBD: why she wants the body] (MARIANA_CAELESTIS_CHARACTER_PROFILE.md)
 - **She hates Vista Alegre**: for her everyone there is guilty of **not supporting Kami while he lived**, and she **hates its police department**
 - Against Diominiciel's ceasefire, she has Angel **lure Gabriella and Lyzander into a trap and kill both**, and uses the mecha Bellsaw built to **destroy a large part of the city**. She orders Angel **not to destroy the hospital** where Claudia lies
 - **Lyzander freezes the mecha and Angel** (Angel dies). [TBD: her reaction; whether she learns Lyzander knows everything about Angel and her role]
@@ -800,7 +801,7 @@ AGE_ARC_1: ~35
 
 1. **Portal color/aesthetic** - What do her portals look like visually?
 2. **Arc 2 specifics** - What brings her into the plot initially?
-3. ~~**Cristopher's death method**~~ **RESOLVED 2026-10-02** (see The Cristopher Incident). Open: who planted the bombs, and whether she knew
+3. ~~**Cristopher's death method**~~ **RESOLVED 2026-10-02** (see The Cristopher Incident). Bombs: Pristania's timed trap; she, Diominiciel and Glayne knew (2026-12-23)
 4. **Meiji captivity** - How long does she hold him? What does she do?
 5. **Her final battle** - Who confronts her in her insane state?
 6. **Her death scene** - Who kills her? Final words? Or just madness?

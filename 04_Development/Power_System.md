@@ -318,7 +318,7 @@ Their power **fragments into 3 parts:**
 
 **Trigger:**
 - Activates when detecting god-tier powers (Kami or Jashin specifically)
-- Will activate against Arjan/Lopney (carry Kami's fragments)
+- Reacts to Arjan/Lopney (carry Kami's fragments) **only when Kami's power is AWAKE in them** (Arc 5). Dormant in Arcs 1-4, so meeting them in Arc 2 triggers nothing (author, 2026-12-21)
 - Will activate against anyone who absorbs Kami's 40%
 
 **Transformation:**

@@ -3,7 +3,7 @@
 ---
 ROLE: Supporting (Arc 4); secret mind behind Karauma
 FACTION: Vista Alegre Police (Commander) / Karauma (founder; secretly its boss through her spirit García)
-STATUS: Dies Arc 4 (spirits destroyed by Goro in the assault; her last spirit, Lukas, killed by Perlereina)
+STATUS: Survives Arc 4 in a coma (spirits destroyed by Goro in the assault; her last spirit, Lukas, survives Perlereina) (author, 2026-12-23)
 AGE_ARC_1: ~36
 ---
 
@@ -159,7 +159,7 @@ Modeled on mafias and clandestine armies:
 2. **The coalition:** after Marjenis' public reveal, Mariana believes him; **Karauma and the police unite**
 3. **The assault:** during the Free/Pristania attack on the police, **Goro defeats her and destroys almost all her spirits** (working for Pristania in his betrayal phase). The fight exists to show **Goro's efficacy as an assassin**. Mariana falls into a **coma**. *(Order in Goro's arc: assault → Diominiciel captures the beaten Ichiro and delivers him to Goro → reconciliation → L411D → Goro's death)*
 4. **After the assault Marjenis is buried.** **Lukas**, the only surviving spirit, stays to **guard Marjenis' body**, afraid Pristania will desecrate it again
-5. **Perlereina comes for the body.** **She kills Lukas.** With every spirit gone, **Mariana dies**
+5. **Perlereina comes for the body.** She **beats Lukas but doesn't kill him**: she only wants the body. With Lukas alive, **Mariana survives, in a coma**; Lukas is Karauma's provisional boss (author, 2026-12-23)
 
 ---
 
@@ -190,7 +190,7 @@ Modeled on mafias and clandestine armies:
 2. **Why Perlereina wants Marjenis' body.** The author is considering Pristania using Devirtud to break the Protos Sphere around Meiji (ARC_3_SUMMARY: Pristania's plan for Meiji). Undecided; the version where Shigo copies Devirtud was rejected (Pristania would not send its only key on missions)
 3. **The spirits' rules in combat** (inside/outside, Rosalía): to be set when the Goro fight is written
 4. **Iris:** her fate in Arc 4
-5. **Karauma after Mariana's death:** what remains of it under the Kamino occupation and in Arc 6
+5. **Karauma after the assault** (Lukas in charge, Mariana in a coma): what remains of it under the Kamino occupation and in Arc 6
 6. **Physical reference** for Mariana
 
 ---

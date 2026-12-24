@@ -347,7 +347,7 @@ Pristania strikes while Free is weakest. Its **teleporter detector** (a large de
 
 - **MARJENIS:** suspects Free from the commanders' meeting on; dies in Kouji's arms after Diominiciel's blow; the speech as written here; the fake map.
 - **KOUJI:** fights Lopney alone (not both twins); conscious after the climax; holds his dying father; reports the twins.
-- **MARIANA:** spirits' names, genders and powers; Goro's fight; status TBD (coma; Lukas alive).
+- **MARIANA:** spirits' names, genders and powers; Goro's fight; status: **survives in a coma; Lukas alive** (author, 2026-12-23).
 - **IRIS:** climax vs Arjan (not vs Perlereina); García vs Perlereina; wakes Kouji.
 - **GORO:** the deception discovered after the climax; enters the climax on his own; the teleporter; beaten by Ichiro; his death by his own hand through Ichiro's; never learns Zafiro is Shiro.
 - **SHIRO:** the Zafiro reveal moves past Goro's death; fights and spares Goro; shows Ichiro belongings, not the body.

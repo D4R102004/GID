@@ -336,12 +336,9 @@ AGE_ARC_1: ~19
 - **State:** Just a baby, helpless
 
 **Why Meiji Adopted Him:**
-- Felt compelled to save him
+- Meiji was **~16**, in the first year of the war he had just started
+- **No elaborate reason:** he found him in the rubble and **couldn't leave him there** (author, 2026-12-21)
 - **Good person** at heart
-- Wanted a son
-- Knew it'd be difficult to have biological child (being gay)
-- Wanted to make life happy for war orphan
-- **Multiple reasons** - all compassionate
 
 **What He Remembers:**
 - **Nothing** - was too young
@@ -829,12 +826,8 @@ AGE_ARC_1: ~19
 - **Adopted immediately** - saved his life
 
 **Why Meiji Chose Him:**
-- Multiple reasons (all compassionate):
-  - Felt **compelled** to save him
+- **No elaborate reason** (author, 2026-12-21): Meiji (~16) found him in the rubble and **couldn't leave him there**
   - **Good person** at heart
-  - **Wanted a son**
-  - Knew having biological child would be **difficult (being gay)**
-  - Wanted to **make life happy** for war orphan
 
 ---
 

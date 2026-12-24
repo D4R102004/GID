@@ -925,11 +925,8 @@ AGE_ARC_2: 35 years old
 - Focused on connecting with Ichiro instead
 
 **Arc 4 - Final Moments:**
-- **Goro learns truth** just before dying
-- Discovers Shiro is alive (as Zafiro)
-- **Reacts with happiness** - can make things right
-- **Entrusts Ichiro:** "Tell your brother I'm sorry"
-- **Dies before confronting Shiro**
+- **Goro dies without knowing** Shiro is alive (author, 2026-12-23; matches ARC_4_SUMMARY and GORO)
+- **Shiro watches from nearby and lets him go**
 
 **Shiro's Reaction:**
 - **Does feel regret** about Goro's death
@@ -1264,11 +1261,8 @@ AGE_ARC_2: 35 years old
 - Present in some capacity
 
 **Final Moments:**
-- **Goro learns truth** just before dying
-- Discovers Shiro is alive (as Zafiro)
-- **Reacts with happiness** - wants to make things right
-- **Entrusts Ichiro:** "Tell your brother I'm sorry"
-- **Dies before confronting Shiro directly**
+- **Goro dies without knowing** Shiro is alive (author, 2026-12-23)
+- Shiro watches from nearby and lets him go
 
 **Shiro's Reaction:**
 - **Does feel regret** despite hatred
@@ -1428,11 +1422,8 @@ AGE_ARC_2: 35 years old
 - Original body location
 - Full truth about everything
 
-**Goro Learns (Final Moments Before Death):**
-- Shiro is alive
-- Shiro is Zafiro
-- Dies before confronting him
-- Entrusts apology to Ichiro
+**Goro Never Learns:**
+- Dies without knowing Shiro is alive or that he is Zafiro (author, 2026-12-23)
 
 **Ichiro Learns (Arc 5):**
 - Zafiro is his brother Shiro

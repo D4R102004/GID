@@ -89,6 +89,8 @@ The five sail for Vista Alegre: the twins to save Gallan, the trio (Yonoa, Lyzan
 
 **5. Arrival: Dr. Hero**
 - **Dr. Hero** (Gyrus/Hirohiko, amnesiac) finds them on the beach (Jashin sensed Lopney and planted the urge) and takes them to his clinic. They distrust him but recognize he's a doctor. "Welcome to **Kamino**, the city founded by Kami."
+- **He asks who they are** (author, 2026-12-21). They give him a **half-truth**: they were sailing to Vista Alegre, were attacked at sea, and are looking for their fathers, who were taken. All true for the five (Gallan, Meiji); they only hide **Free**. He doesn't press: they are hurt and scared.
+- **Ichiro and Araki recognize each other** (author, 2026-12-21). Two years ago Meiji brought Ichiro, dying, to this clinic and visited him (mostly at night, giving no name) until he recovered, then flew him to Free. Araki: the boy who arrived half starved. Then, naturally: **"And your friend, the one who came to see you?"** Ichiro gets by ("we keep in touch..."); the group keeps quiet, knowing it was **Meiji**. Araki suspects nothing; the reader knows Ichiro is lying. The group trusts him a little more (he already saved one of them) but learns he remembers things that could expose them. *(Irony for the reader only: Kami's son spent days caring for the boy brought by his father's killer, and neither knew.)*
 - Bad luck: they know Kamino is Kami's town; instead of Vista Alegre they're trapped there with Yonoa half dead. The twins know Gallan is held by Pristania.
 - **Goals:** stay hidden; find a way to Vista Alegre.
 
@@ -128,7 +130,7 @@ Yonoa recovers throughout (beat 12).
 
 **8. The Clinic (Lyzander, Hirohiko, Yonoa)**
 - Lyzander and Hirohiko care for Yonoa. **The children come to see "Dr. Hero."**
-- **Kamino's history:** built on the **ruins of the city Jashin destroyed**, rebuilt by Kami; how he founded it, its first inhabitants, the cult, Kami's ideals, daily life. Lyzander begins to see **Kami may not have been such a bad person**, and understands a little of his father's pain as his killer. He learns Kamino's **visceral hatred of Meiji**. Hirohiko knows Lyzander is from Free and doesn't care.
+- **Kamino's history:** built on the **ruins of the city Jashin destroyed**, rebuilt by Kami; how he founded it, its first inhabitants, the cult, Kami's ideals, daily life. Lyzander begins to see **Kami may not have been such a bad person**, and understands a little of his father's pain as his killer. He learns Kamino's **visceral hatred of Meiji**.
 - **Pristania as myth:** Kami built his family into children's stories. The kids argue about them like superheroes, by **hero names only** (no real names, no surnames), and only figures from Kami's lifetime:
   - **Kamigami:** Paru, Dyoni, Gyrus
   - **Apostles:** Elipse (with Paru), Disappear (with Gyrus)
@@ -137,6 +139,7 @@ Yonoa recovers throughout (beat 12).
 - **Yonoa is awake** (gravely wounded) and **starts to bond with Lyzander** here.
 - **Lyzander and Yonoa react to "Protos" and "Fénix"** (his grandfather and her father, both dead days ago), idolized as heroes of Kami. Lyzander already knew Kensuke was an Emperor; Yonoa recognizes her father as a superhero of the stories, **without knowing of the genocide** (dramatic irony). Their shared grief is their first real bond. **This reaction is the misdirection** that lets "Disappear" and "Bellsaw" pass unmarked.
 - **Hirohiko hears "Gyrus" and just smiles.**
+- **The confession** (author, 2026-12-21). Hirohiko has added things up: Ichiro's evasive answer about his friend; the twins **seeing the facility** no one else in Kamino sees (they're not ordinary kids, and something ties them to him; he does **not** know their power is Kami's); Lyzander reacting to **Protos** and tensing at the hatred of **Meiji**. That night, caring for Yonoa, he tells Lyzander without accusing: their boat story doesn't quite fit; who are they really? Lyzander hesitates, then decides not to lie to the man saving Yonoa: **"We're from Free."** He does **not** say he is Meiji's son. Hirohiko: **he doesn't care; here they're his patients. But no one else in Kamino can hear it.**
 - For anyone in Kamino, seeing an Apostle or Emperor would be a dream come true.
 
 **9. Glayne & Perlereina at the Beach**
@@ -226,7 +229,7 @@ Yonoa recovers throughout (beat 12).
 
 **Lyzander:** Perlereina's capture target twice (S34, the clinic). Cares for Yonoa; through Kamino's eyes he begins to understand Kami and his father's pain. Hears his grandfather celebrated as a hero of Kami. Discovers Lyon is in Pristania.
 
-**Ichiro:** The team's trickster: feelings for Lopney, cat and mouse with Yonoa. Nearly killed shielding Lopney. Fails to sabotage Mauricio; holds Lyon at knifepoint; loses to his father and is told to come home.
+**Ichiro:** **Gives Lopney his knife** (author, 2026-12-23; exact moment to place; it becomes her modified knife in Arc 4). The team's trickster: feelings for Lopney, cat and mouse with Yonoa. Nearly killed shielding Lopney. Fails to sabotage Mauricio; holds Lyon at knifepoint; loses to his father and is told to come home.
 
 **Mauricio (arc boss):** The clean version of Kami's ideal. Grants the wish to his enemies because it's tradition, and dies for it at the hands of Kami's own organization, without his car.
 
@@ -236,7 +239,7 @@ Yonoa recovers throughout (beat 12).
 
 **Lyon:** Alive and with Marsella, finding his way in Pristania, not sure he belongs (Goro sees it). Fights Fukusei with a cold head. Unwittingly passes on the card that sends Goro after his old friends.
 
-**Hirohiko (Dr. Hero):** Helps without knowing why; drawn to Lopney; possessed by Jashin without knowing it; swept away by the crowd's hatred.
+**Hirohiko (Dr. Hero):** Recognized by Ichiro (he saved him two years ago); works out the group's story doesn't fit and gets the truth from Lyzander ("we're from Free"), and doesn't care. Helps without knowing why; drawn to Lopney; possessed by Jashin without knowing it; swept away by the crowd's hatred.
 
 ---
 
