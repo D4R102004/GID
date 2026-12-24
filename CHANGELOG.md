@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Bible rules)
+**Files changed:** BIBLE_RULES.md (new)
+
+- New rules file: each fact lives in one place; a character's profile holds only that character; existing text is not trimmed unless the author asks; no profile changes without the author's confirmation
+
 ## 2026-12-23 (Lopney framed by Shiro)
 **Files changed:** TAIRIN, CRISTOPHER profiles
 
