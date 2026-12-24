@@ -1,5 +1,11 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (Arc 3: Hirohiko, Ichiro and the Free secret)
+**Files changed:** ARC_3_SUMMARY, ICHIRO, HIROHIKO profiles
+
+- FIXED: Ichiro was saved two years ago at Dr. Araki's (= Hirohiko's) clinic, but met "Dr. Hero" as a stranger in Arc 3. Now they **recognize each other**; Araki asks about "your friend, the one who came to see you" (Meiji, who visited at night and gave no name); Ichiro dodges
+- FIXED: "Hirohiko knows Lyzander is from Free" had no source. Now: on arrival the group gives a **half-truth** (attacked at sea, looking for their fathers); Hirohiko **adds up clues** (Ichiro's dodge, the twins seeing the facility, Lyzander's reactions) and asks Lyzander, who **confesses they're from Free** (not that he is Meiji's son). Hirohiko doesn't care. He does **not** know the twins' power is Kami's (amnesia)
+
 ## 2026-12-23 (author answers, round 2)
 **Files changed:** ARC_3/ARC_5_SUMMARY, ARC_5_WORKING_NOTES, SHIRO, MEIJI, GLAYNE profiles, Open_Questions
 

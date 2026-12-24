@@ -645,6 +645,11 @@ AGE_ARC_1: ~38
 - Doesn't reveal his identity (doesn't know it himself)
 - Forms bond with them
 
+**With the group (author, 2026-12-21) (ARC_3_SUMMARY, beats 5 and 8):**
+- **Two years earlier** he saved **Ichiro**, brought by a flying man who visited at night and gave no name (**Meiji**, his father's killer; neither knew). In Arc 3 they **recognize each other**
+- Asks the group who they are on arrival; gets a **half-truth** (attacked at sea, looking for their fathers)
+- Adds up the clues (Ichiro's dodge, the twins seeing the facility, Lyzander's reactions) and asks Lyzander directly. Lyzander confesses **they're from Free**. He **doesn't care**: they're his patients. Asks them to keep it from Kamino
+
 **What Protagonists See:**
 - Kind, helpful doctor
 - Lives peacefully, uninvolved in conflict
