@@ -1,5 +1,10 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (End of Arc 4 order)
+**Files changed:** ARC_4_SUMMARY
+
+- Provisional: Pristania's war council comes before Free's planning (Mei's reveal, Gyrus's memories); Arc 4 closes on Free
+
 ## 2026-12-23 (Perlereina: Paladio section)
 **Files changed:** PERLEREINA
 
