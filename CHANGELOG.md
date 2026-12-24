@@ -1,5 +1,15 @@
 # GID LORE CHANGELOG
 
+## 2026-12-23 (profile gaps: Shigo, Karin, Diominiciel, Air, Gabriella)
+**Files changed:** SHIGO, KARIN, DIOMINICIEL, AIR, GABRIELLA profiles
+
+- SHIGO: does not appear in Arcs 1 and 3
+- KARIN/SPACE: relationship evolves over Arc 4. Space first dominates and ignores Karin, then Karin becomes her only concern; Space uses her as a shield but saves her at the last minute. Karin is innocent; Space is the one truly alive
+- DIOMINICIEL as Dragoon: wears Dragoon's mask and acts normally (Emperors are masked)
+- AIR: fought Free's forces in the attack 5 years before Arc 1; takes Sea's death with some resentment, without it changing his life
+- GABRIELLA: Hirohiko doesn't know she escaped (amnesiac and gone ~15 years before; she escaped ~4.5 years before Arc 1)
+- Also filled from ARC_4_SUMMARY: how Tairin learns of Gabriella's death; Gabriella's week of recovery at the base; Diominiciel learning of Angel's trap at the war council
+
 ## 2026-12-23 (Angel; Pristania's war council)
 **Files changed:** ANGEL, DIOMINICIEL profiles, ARC_4_SUMMARY, ARC_5_SUMMARY
 

@@ -194,9 +194,9 @@ AGE_ARC_1: 15
 
 ## **ARC ROLE**
 
-### **Arc 1:** [TBD — not yet confirmed whether/how he appears]
+### **Arc 1:** Does not appear (author, 2026-12-23)
 ### **Arc 2:** Already an Emperor. **Kills Tased** in the Arc 2 climax; Suilan witnesses it and fights him, and he kills her too *(cross-reference: TASED_CHARACTER_PROFILE.md)*. **Finishes off Light** after Claudia beats him. Takes all three's DNA *(cross-reference: LIGHT_RAYDEL_LINARES_CHARACTER_PROFILE.md)*
-### **Arc 3:** [TBD]
+### **Arc 3:** Does not appear (author, 2026-12-23)
 
 ### **Arc 4 — his final arc:**
 - Ambushes Arjan and Lopney at a cemetery (father Gallan's grave used as bait)

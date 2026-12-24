@@ -211,7 +211,7 @@ AGE_ARC_1: 20
 - **Arc 4 (decided 2026-09-19):** Perlereina defeats Gabriella and Claudia saves her life (see Arc 4). Claudia learns Gabriella is the Metal Knight at Perlereina's meeting, and is sent to persuade her to give up. **After waking from the operation, Gabriella decides Claudia should know everything and tells her about Free, her duty and her family, and sincerely apologizes.** Claudia asks her to stop ("I can't always be there to catch you"); Gabriella refuses. **Gabriella never learns Claudia is an Emperor**
 
 ### **Pristania:**
-- **Perlereina and Diominiciel** held her. They know she escaped. [TBD: whether Hirohiko knows]
+- **Perlereina and Diominiciel** held her. They know she escaped. **Hirohiko does not**: he lost his memory and left Pristania right after the treaty (~15 years before Arc 1); Gabriella escaped ~4.5 years before Arc 1 (author, 2026-12-23)
 - **Bellsaw** (Vista Alegre police commander) is silent about her presence to avoid suspicion. He learns at Perlereina's meeting in Arc 4 that his daughter's best friend is Gabriella
 - Pristania hunts her actively
 
@@ -279,7 +279,7 @@ Recovery: **about a week** (time skip 2), at the group's base, Gabriella's aband
 **Who knows she is alive:**
 - **Gabriella herself**
 - **Uragaeshi**
-- **Perlereina and Diominiciel** (her captors: they know she escaped) [Hirohiko: TBD]
+- **Perlereina and Diominiciel** (her captors: they know she escaped). Not Hirohiko: amnesiac and gone from Pristania long before
 - **Bellsaw** (aware, silent to protect his cover)
 - The Emperors know the matter exists but rarely discuss it
 - **Claudia did not know until Perlereina's meeting in Arc 4.** From that meeting on, **all of Pristania knows Gabriella is the Metal Knight** and she is the fugitive

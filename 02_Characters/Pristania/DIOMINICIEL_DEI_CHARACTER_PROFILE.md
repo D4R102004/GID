@@ -658,7 +658,7 @@ AGE_ARC_1: ~40
 - After Perlereina's fight with Gabriella and Claudia's rescue of her, Perlereina calls a meeting. Perlereina orders Emperor Claudia (Dragoon) to kill Gabriella; Claudia refuses; Perlereina accuses her of treason; Bellsaw intervenes
 - **Diominiciel agrees with Bellsaw** and, wisely, gives Claudia the task of **persuading Gabriella to abandon the fight, if she can**
 - He **orders that nothing be done to Gabriella** while Claudia tries. **He never breaks this order**; **Perlereina breaks it through her secret Emperor Angel** (who does not know of the order), who kills Gabriella in the Arc 4 finale
-- **He takes over the position of Dragoon** in the meantime [TBD: how, given that his Nouryoku is Time Flow Manipulation and he avoids direct combat: his Nouryoku, robots?]
+- **He takes over the position of Dragoon** in the meantime: he **puts on Dragoon's mask** and acts normally. Emperors wear masks as a rule, so nobody knows it's him (author, 2026-12-23)
 - Fits his pragmatic, measured side (contrast with Perlereina)
 
 ---

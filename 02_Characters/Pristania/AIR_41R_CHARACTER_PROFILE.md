@@ -101,7 +101,7 @@ AGE_ARC_1: An android; looks mid-to-late 20s. Built by Diominiciel after Sea and
 ### **The Attack on Free (5 years before Arc 1):**
 - **Helped the rest of Pristania attack Free** (the night Gabriella was captured)
 - The missile attack on Lyon and Gabriella that night was **Sea's**, not Air's
-- *[TBD: what exactly Air did that night]*
+- He **fought Free's forces** that night (author, 2026-12-23)
 
 ---
 
@@ -147,7 +147,7 @@ AGE_ARC_1: An android; looks mid-to-late 20s. Built by Diominiciel after Sea and
 - Close, but **opposite poles**: Land is a machine proud of being a machine; Air is a machine that believes he is human (LAND_L411D_CHARACTER_PROFILE.md)
 
 ### **Sea (S34):**
-- *[TBD: how he relates to Sea, and how he takes Sea's death]*
+- He takes **Sea's death with some resentment**, but it doesn't change his life the way it changes Perlereina's (author, 2026-12-23)
 
 ### **Space (5P4C3):**
 - **Never meets her**
@@ -163,7 +163,7 @@ AGE_ARC_1: An android; looks mid-to-late 20s. Built by Diominiciel after Sea and
 ## **ARC-BY-ARC ROLE**
 
 ### **Arc 2 - "The Land of the Free" (flashback):**
-- **The attack on Free 5 years before Arc 1:** helps Pristania attack Free [details TBD]
+- **The attack on Free 5 years before Arc 1:** helps Pristania attack Free: **fights Free's forces** (author, 2026-12-23)
 
 ### **Arc 4 - "Into the City of the Misbegotten":**
 - **The assault on the Vista Alegre police:** he **infiltrates the headquarters**, **lets the rest of Pristania in**, and takes charge of **fighting the police officers**

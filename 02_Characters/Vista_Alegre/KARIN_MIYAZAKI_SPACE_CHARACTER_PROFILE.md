@@ -68,7 +68,12 @@ AGE_ARC_4: About Yonoa's age (~33), perhaps a little older
 
 ### **How the two coexist:**
 - **Space dominates Karin.** Space **knows everything** that happens to Karin
-- **Karin knows Space exists** [TBD: since when, how much of what Space does she knows, and how the two relate]
+- **Karin knows Space exists**
+- **Their relationship evolves over Arc 4** (author, 2026-12-23):
+  - **At first** Space dominates Karin and doesn't care about her at all
+  - **Later they grow close.** Space is an **evil entity**, but **Karin becomes her only concern**
+  - **Space uses Karin as a shield, but saves her at the last minute**
+  - **Karin is innocent; Space is the one who is truly alive**
 - Space **surfaces from time to time**. Once she has appeared, she **lets Karin live the mundane life** while she **handles the fun things**
 - **Space carries the truth** of what was done to Karin
 
